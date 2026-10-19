@@ -7,6 +7,6 @@ Reading guide to the project documentation.
 - [[Requirements and use cases]]: functional requirements (RF), actors, use cases and diagrams.
 - [[Planification]]: phases, iterations, costs, dates and versions.
 - [[Decisions]]: link to DECISIONS.md with the rationale behind project decisions.
-- [[Self-assessment and experience]]: compulsory, one per team member.
+- [[Self‐assessment and experience]]: compulsory, one per team member.
 
 Repository: https://github.com/hatimbenayad/2026-ISO2-A.05
