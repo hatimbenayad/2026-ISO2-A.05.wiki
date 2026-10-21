@@ -50,9 +50,9 @@ The general use case diagram will be created by a selected group member (later o
 | Task | Responsible member | Deadline | GitHub Issue |
 |------|--------------------|----------|--------------|
 | Use case diagram of the System administrators functional requierement  | FELIPE DIONISIO BECERRA SANGEORZAN | 27/10/2026 |https://github.com/hatimbenayad/2026-ISO2-A.05/issues/10 |
-| Use case diagram of the Patients functional requierement  | MINA ÖZDOGAN | 27/10/2026  |  |
-| Use case diagram of the Administrative/admissions personnel functional requierement  | HATIM BEN AYAD | 27/10/2026  | [Link] |
-| Use case diagram of the Physicians  functional requierement  | AYÇA GÖRGÜLÜ | 27/10/2026  | [Link] |
+| Use case diagram of the Patients functional requierement  | MINA ÖZDOGAN | 27/10/2026  | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/7 |
+| Use case diagram of the Administrative/admissions personnel functional requierement  | HATIM BEN AYAD | 27/10/2026  | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/9 |
+| Use case diagram of the Physicians  functional requierement  | AYÇA GÖRGÜLÜ | 27/10/2026  | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/8 |
 
 
 ## 7. Pending matters
