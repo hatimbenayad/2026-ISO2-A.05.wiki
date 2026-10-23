@@ -48,8 +48,16 @@ Responsible member: Felipe
 DECISIONS.md. --> 
 ## 4. Requirement-to-use-case mapping 
 Status: To be prepared. 
-| Requirement ID | Use-case ID | Use-case name | 
-|---|---|---| 
+| Requirement ID | Use-case ID | Use-case Name |
+|----------------|-------------|---------------|
+| RF19 | CU19 | Manage patient demographics |
+| RF20 | CU20 | Allocate appointment slots and finalize bookings |
+| RF21 | CU21 | Reschedule appointment |
+| RF22 | CU22 | Cancel appointment |
+| RF23 | CU23 | Manage daily schedules and worklists |
+| RF24 | CU24 | Manage waiting lists and triage priorities |
+| RF25 | CU25 | Manage calendar schedule openings |
+| RF26 | CU26 | Generate operational reports |
 ## 5. General use-case diagrams 
 ### 5.1 Client diagram 
 Status: To be prepared. 
