@@ -8,7 +8,12 @@
 | A03 | Administrative/Admissions Personnel | Manage patient demographics, finalize appointment bookings, manage schedules and waiting lists, and generate operational reports. |
 | A04 | System Administrator | Configure the system, manage roles and permissions, audit activity, manage external integrations, and generate global statistics. |
 ### 1.2 External system actors 
-<!-- Add the table for E01–E04. --> 
+| ID  | External Actor | Interaction Described in the Specification |
+|------|---------------|-------------------------------------------|
+| E01 | Corporate SSO Service | Supports corporate sign-on integration. |
+| E02 | Electronic Health Records (EHR) System | Exchanges clinical information with the application. |
+| E03 | Patient Administration/Admissions System | Integrates with patient administration and admission services. |
+| E04 | RIS/PACS Platform | Integrates departmental radiology information and medical imaging services. |
 ## 2. Functional requirements 
 ### 2.1 Patient 
 Responsible member: Mina 
