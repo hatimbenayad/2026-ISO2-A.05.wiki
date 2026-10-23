@@ -27,8 +27,16 @@ Responsible member: Ayça
 <!-- Add RF10–RF18. --> 
 ### 2.3 Administrative / Admissions Personnel 
 Responsible member: Hatim 
-| ID | Description | Actor | 
-|---|---|---| 
+| ID | Functional Requirement | Actor |
+|----|------------------------|--------|
+| RF19 | The system shall allow administrative personnel to register, modify, and discharge patients within the system. | Administrative/Admissions Personnel |
+| RF20 | The system shall allow administrative personnel to allocate appointment slots and finalize bookings for physician-ordered procedures. | Administrative/Admissions Personnel |
+| RF21 | The system shall allow administrative personnel to reschedule appointments. | Administrative/Admissions Personnel |
+| RF22 | The system shall allow administrative personnel to cancel appointments. | Administrative/Admissions Personnel |
+| RF23 | The system shall allow administrative personnel to manage daily schedules and worklists for medical staff. | Administrative/Admissions Personnel |
+| RF24 | The system shall allow administrative personnel to manage patient waiting lists and triage priority tiers. | Administrative/Admissions Personnel |
+| RF25 | The system shall allow administrative personnel to manage calendar schedule openings. | Administrative/Admissions Personnel |
+| RF26 | The system shall allow administrative personnel to generate operational reports on schedule occupancy, patient waiting times, and appointment cancellations. | Administrative/Admissions Personnel |
 <!-- Add RF19–RF26. --> 
 ### 2.4 System Administrator 
 Responsible member: Felipe 
