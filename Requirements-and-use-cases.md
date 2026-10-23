@@ -1,7 +1,12 @@
 # Requirements and use cases 
 ## 1. Actors 
 ### 1.1 Human actors 
-<!-- Add the table for A01–A04. --> 
+| ID  | Actor | Responsibilities |
+|------|--------|------------------|
+| A01 | Patient | Consult and manage their appointments, receive notifications, consult procedure history, submit incidents and surveys, and access follow-up information. |
+| A02 | Physician | Order diagnostic procedures and follow-ups, track orders, manage diagnostic reports and images for assigned patients, record execution details, and consult metrics. Also has applicable patient functionality. |
+| A03 | Administrative/Admissions Personnel | Manage patient demographics, finalize appointment bookings, manage schedules and waiting lists, and generate operational reports. |
+| A04 | System Administrator | Configure the system, manage roles and permissions, audit activity, manage external integrations, and generate global statistics. |
 ### 1.2 External system actors 
 <!-- Add the table for E01–E04. --> 
 ## 2. Functional requirements 
