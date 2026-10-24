@@ -45,7 +45,7 @@ Responsible member: Felipe
 |RF27|The system shall allow administrators to maintain the examination-type catalogue, including modality, required equipment/room, estimated duration, preparation instructions, contrast requirements, informed consent protocols, safety constraints, clinical priority, and follow-up eligibility.|System administrator| 
 |RF28|The system shall allow administrators to configure protocols, schedules, appointment-booking policies, and priorities. |System administrator| 
 |RF29|The system shall allow administrators to manage user roles and permissions.|System administrator| 
-|RF30|The system shall provide auditing of activities and access to clinical data. |---| 
+|RF30|The system shall provide auditing of activities and access to clinical data. |System administrator| 
 |RF31|The system shall support administrator management of integrations with SSO, EHR, admissions, and RIS/PACS. |System administrator; relevant external systems | 
 |RF32|The system shall allow administrators to generate global statistics and usage reports. |System administrator | 
 <!-- Add RF27–RF32. --> 
