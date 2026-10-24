@@ -42,6 +42,8 @@ Responsible member: Hatim
 Responsible member: Felipe 
 | ID | Description | Actor | 
 |---|---|---| 
+|---|---|---| 
+|---|---|---| 
 <!-- Add RF27–RF32. --> 
 ## 3. Requirement identification decisions 
 <!-- Explain splitting/grouping decisions and link to 
