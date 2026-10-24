@@ -40,7 +40,8 @@ Responsible member: Hatim
 <!-- Add RF19–RF26. --> 
 ### 2.4 System Administrator 
 Responsible member: Felipe 
-| ID | Description | Actor | 
+| ID | Description | Actor |
+|---|---|---|  
 |RF27|The system shall allow administrators to maintain the examination-type catalogue, including modality, required equipment/room, estimated duration, preparation instructions, contrast requirements, informed consent protocols, safety constraints, clinical priority, and follow-up eligibility. |---| 
 |RF28|---|---| 
 |RF29|---|---| 
