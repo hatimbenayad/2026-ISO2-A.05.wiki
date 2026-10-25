@@ -64,6 +64,12 @@ Status: To be prepared.
 | RF24 | CU24 | Manage waiting lists and triage priorities |
 | RF25 | CU25 | Manage calendar schedule openings |
 | RF26 | CU26 | Generate operational reports |
+| RF27 | CU27 | Maintain examination-type catalogue |
+| RF28 | CU28 | Configure protocols, schedules and booking policies |
+| RF29 | CU29 | Manage user roles and permissions |
+| RF30 | CU30 | Audit activity and clinical data access |
+| RF31 | CU31 | Manage external system integrations |
+| RF32 | CU32 | Manage external system integrations |
 ## 5. General use-case diagrams 
 ### 5.1 Client diagram 
 Status: To be prepared. 
