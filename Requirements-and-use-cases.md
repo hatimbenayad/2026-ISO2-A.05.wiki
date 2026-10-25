@@ -68,6 +68,40 @@ Status: To be prepared.
 ### 5.1 Client diagram 
 Status: To be prepared. 
 <!-- Add the diagram and links to editable source files. --> 
-### 5.2 Server diagram 
-Status: To be prepared. 
+### 5.2 Server diagram
+Status: Draft ready for review.
+Responsible member: Berke
+
+#### 1. Verification of External System Actors (E01–E04) and Server Context Actors
+| Actor ID / Name | Role in the Server Use-Case Diagram |
+|---|---|
+| **Client Application** | Front-end client application mediating requests from human actors (A01–A04) to the server. |
+| **Timer** | Time-based trigger for automated patient notifications/reminders (RF05) and automatic generation of periodic follow-up scheduling requirements (RF11). |
+| **E01 — Corporate SSO Service** | Supports corporate single sign-on authentication and integration management (RF29, RF31). |
+| **E02 — Electronic Health Records (EHR) System** | Exchanges clinical information, diagnostic orders, and diagnostic reports with the server (RF10, RF11, RF12, RF14, RF16, RF31). |
+| **E03 — Patient Administration/Admissions System** | Integrates patient demographics, admissions, appointments, and scheduling/waiting list services (RF01–RF04, RF19–RF25, RF31). |
+| **E04 — RIS/PACS Platform** | Integrates departmental radiology execution/reporting data and medical imaging retrieval (RF14, RF15, RF16, RF31). |
+
+#### 2. Server Use-Case to Functional Requirement (RF01–RF32) Mapping
+| Server Use-Case ID | Server Use-Case Name | Linked Functional Requirements (RF IDs) | Participating External / Server Actors |
+|---|---|---|---|
+| **SCU01** | Authenticate and authorize user | RF29, RF31 | Client Application, E01 (Corporate SSO Service) |
+| **SCU02** | Manage patient demographics and admissions | RF19 | Client Application, E03 (Patient Administration/Admissions System) |
+| **SCU03** | Process appointment bookings and changes | RF01, RF02, RF03, RF04, RF20, RF21, RF22 | Client Application, E03 (Patient Administration/Admissions System) |
+| **SCU04** | Send automated notifications and reminders | RF05 | Timer, Client Application |
+| **SCU05** | Manage diagnostic orders and periodic follow-ups | RF09, RF10, RF11, RF12 | Client Application, E02 (Electronic Health Records System), Timer |
+| **SCU06** | Manage schedules, worklists, and waiting lists | RF13, RF23, RF24, RF25 | Client Application, E03 (Patient Administration/Admissions System) |
+| **SCU07** | Manage diagnostic reports and procedure execution | RF06, RF14, RF16 | Client Application, E02 (Electronic Health Records System), E04 (RIS/PACS Platform) |
+| **SCU08** | Retrieve and consult medical images | RF15 | Client Application, E04 (RIS/PACS Platform) |
+| **SCU09** | Record incidents and satisfaction surveys | RF07, RF08, RF17 | Client Application |
+| **SCU10** | Generate operational, clinical, and global reports | RF18, RF26, RF32 | Client Application |
+| **SCU11** | Configure catalogue, protocols, and policies | RF27, RF28 | Client Application |
+| **SCU12** | Audit clinical data access and system activity | RF30 | Client Application |
+| **SCU13** | Manage external system integrations | RF31 | Client Application, E01, E02, E03, E04 |
+
+#### 3. SESCAM Radiodiagnostics Server Use-Case Diagram
+![SESCAM Radiodiagnostics Server Use-Case Diagram](https://github.com/user-attachments/assets/ed50c516-53c4-460f-b8fc-2fcf2a6b303b)
+
+- **Editable Visual Paradigm Source (`.vpp`):** [server-use-case-diagram.zip](https://github.com/user-attachments/files/33927425/server-use-case-diagram.zip)
+- **Readable Diagram Export (`.png`):** [server-use-case-diagram.png](https://github.com/user-attachments/assets/ed50c516-53c4-460f-b8fc-2fcf2a6b303b)
 <!-- Add the diagram and links to editable source files. -->
