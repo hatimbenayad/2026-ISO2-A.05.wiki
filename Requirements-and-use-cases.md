@@ -69,7 +69,6 @@ Status: To be prepared.
 Status: To be prepared. 
 <!-- Add the diagram and links to editable source files. --> 
 ### 5.2 Server diagram
-Status: Draft ready for review.
 Responsible member: Berke
 
 #### 1. Verification of External System Actors (E01–E04) and Server Context Actors
