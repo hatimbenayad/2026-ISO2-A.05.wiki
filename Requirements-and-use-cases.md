@@ -18,7 +18,16 @@
 ### 2.1 Patient 
 Responsible member: Mina 
 | ID | Description | Actor | 
-|---|---|---| 
+|----|-------------|-------| 
+| RF01 | The system shall allow patients to consult their scheduled appointments. | Patient |
+| RF02 | The system shall allow patients to confirm scheduled appointments. | Patient |
+| RF03 | The system shall allow patients to request appointment rescheduling. | Patient |
+| RF04 | The system shall allow patients to cancel scheduled appointments. | Patient |
+| RF05 | The system shall automatically notify patients about appointments, preparation instructions, and diagnostic report availability, including appointment reminders. | Patient |
+| RF06 | The system shall allow patients to consult the history of their completed diagnostic procedures. | Patient |
+| RF07 | The system shall allow patients to submit incident reports. | Patient |
+| RF08 | The system shall allow patients to complete and submit satisfaction surveys. | Patient |
+| RF09 | The system shall allow patients to access clinical guidelines and scheduling information for follow-up examinations and periodic checkups. | Patient |
 <!-- Add RF01–RF09. --> 
 ### 2.2 Physician 
 Responsible member: Ayça 
@@ -65,6 +74,15 @@ DECISIONS.md. -->
 Status: To be prepared. 
 | Requirement ID | Use-case ID | Use-case Name |
 |----------------|-------------|---------------|
+| RF01 | CU01 | Consult scheduled appointments |
+| RF02 | CU02 | Confirm appointment |
+| RF03 | CU03 | Request appointment rescheduling |
+| RF04 | CU04 | Cancel appointment |
+| RF05 | CU05 | Receive notifications and reminders |
+| RF06 | CU06 | Consult procedure history |
+| RF07 | CU07 | Submit incident report |
+| RF08 | CU08 | Complete satisfaction survey |
+| RF09 | CU09 | Consult follow-up information and guidelines |
 | RF19 | CU19 | Manage patient demographics |
 | RF20 | CU20 | Allocate appointment slots and finalize bookings |
 | RF21 | CU21 | Reschedule appointment |
