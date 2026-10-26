@@ -23,7 +23,15 @@ Responsible member: Mina
 ### 2.2 Physician 
 Responsible member: Ayça 
 | ID | Description | Actor | 
-|---|---|---| 
+|RF10|The system shall allow physicians to order diagnostic procedures, specifying clinical indication, clinical justification, and priority level (urgent/stat, preferential, routine).|Physician| 
+|RF11|The system shall allow physicians to order periodic follow-up procedures with defined recurrence intervals, and shall automatically generate the corresponding future scheduling requirements.|Physician|
+|RF12|The system shall allow physicians to manage and track the fulfillment status of their procedure orders.|Physician|
+|RF13|The system shall allow physicians to consult available clinical execution schedules.|Physician|
+|RF14|The system shall allow physicians to create, edit, and review diagnostic reports for their assigned patients.|Physician|
+|RF15|The system shall allow physicians to view the medical images associated with a diagnostic report of their assigned patients.|Physician; RIS/PACS (E04) as secondary actor|
+|RF16|The system shall allow physicians to record procedure execution details.|Physician|
+|RF17|The system shall allow physicians to document clinical or operational incidents.|Physician|
+|RF18|The system shall allow physicians to consult metrics about their orders, including waiting times, technical resource utilization, and follow-up protocol adherence.|Physician|
 <!-- Add RF10–RF18. --> 
 ### 2.3 Administrative / Admissions Personnel 
 Responsible member: Hatim 
