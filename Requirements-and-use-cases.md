@@ -23,6 +23,7 @@ Responsible member: Mina
 ### 2.2 Physician 
 Responsible member: Ayça 
 | ID | Description | Actor | 
+|----|-------------|-------|
 |RF10|The system shall allow physicians to order diagnostic procedures, specifying clinical indication, clinical justification, and priority level (urgent/stat, preferential, routine).|Physician| 
 |RF11|The system shall allow physicians to order periodic follow-up procedures with defined recurrence intervals, and shall automatically generate the corresponding future scheduling requirements.|Physician|
 |RF12|The system shall allow physicians to manage and track the fulfillment status of their procedure orders.|Physician|
