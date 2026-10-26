@@ -34,7 +34,7 @@ Responsible member: Ayça
 | ID | Description | Actor | 
 |----|-------------|-------|
 |RF10|The system shall allow physicians to order diagnostic procedures, specifying clinical indication, clinical justification, and priority level (urgent/stat, preferential, routine).|Physician| 
-|RF11|The system shall allow physicians to order periodic follow-up procedures with defined recurrence intervals, and shall automatically generate the corresponding future scheduling requirements.|Physician|
+|RF11|The system shall allow physicians to order periodic follow-up procedures with defined recurrence intervals, from which the system automatically generates the corresponding future scheduling requirements.|Physician|
 |RF12|The system shall allow physicians to manage and track the fulfillment status of their procedure orders.|Physician|
 |RF13|The system shall allow physicians to consult available clinical execution schedules.|Physician|
 |RF14|The system shall allow physicians to create, edit, and review diagnostic reports for their assigned patients.|Physician|
@@ -83,6 +83,15 @@ Status: To be prepared.
 | RF07 | CU07 | Submit incident report |
 | RF08 | CU08 | Complete satisfaction survey |
 | RF09 | CU09 | Consult follow-up information and guidelines |
+| RF10 | CU10 | Order diagnostic procedure |
+| RF11 | CU11 | Order periodic follow-up |
+| RF12 | CU12 | Manage procedure orders |
+| RF13 | CU13 | Consult execution schedules |
+| RF14 | CU14 | Manage diagnostic report |
+| RF15 | CU15 | View medical images |
+| RF16 | CU16 | Record procedure execution |
+| RF17 | CU17 | Document incident |
+| RF18 | CU18 | Consult order metrics |
 | RF19 | CU19 | Manage patient demographics |
 | RF20 | CU20 | Allocate appointment slots and finalize bookings |
 | RF21 | CU21 | Reschedule appointment |
