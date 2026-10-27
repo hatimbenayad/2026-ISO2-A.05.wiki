@@ -107,9 +107,33 @@ Status: To be prepared.
 | RF31 | CU31 | Manage external system integrations |
 | RF32 | CU32 | Manage external system integrations |
 ## 5. General use-case diagrams 
-### 5.1 Client diagram 
-Status: To be prepared. 
-<!-- Add the diagram and links to editable source files. --> 
+### 5.1 Client diagrams
+
+#### General client diagram
+Status: Pending assembly and team review.
+
+#### Patient
+Responsible member: Mina
+Status: Pending
+
+#### Physician
+Responsible member: Ayça
+Status: Pending
+
+#### Administrative / Admissions Personnel
+Responsible member: Hatim
+Coverage: RF19–RF26 / CU19–CU26
+Status: Uploaded to working branch — pending PR review and merge.
+
+- Diagram export: [[Add the actual PNG file link]](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/feature/admin-use-case-diagram/docs/diagrams/use-cases/client/administrative/administrative-use-cases.png)
+- Editable Visual Paradigm project: [[Add the actual VPP file link]](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/feature/admin-use-case-diagram/docs/diagrams/use-cases/client/administrative/administrative-use-cases.vpp)
+- Related issue: [[Add the issue link]](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/13)
+- Pull request: [[Add the PR link when created]](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/19)
+
+#### System Administrator
+Responsible member: Felipe
+Status: Pending
+
 ### 5.2 Server diagram
 Responsible member: Berke
 
