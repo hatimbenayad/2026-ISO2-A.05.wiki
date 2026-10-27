@@ -125,10 +125,10 @@ Responsible member: Hatim
 Coverage: RF19–RF26 / CU19–CU26
 Status: Uploaded to working branch — pending PR review and merge.
 
-- Diagram export: [[Add the actual PNG file link]](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/feature/admin-use-case-diagram/docs/diagrams/use-cases/client/administrative/administrative-use-cases.png)
-- Editable Visual Paradigm project: [[Add the actual VPP file link]](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/feature/admin-use-case-diagram/docs/diagrams/use-cases/client/administrative/administrative-use-cases.vpp)
-- Related issue: [[Add the issue link]](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/13)
-- Pull request: [[Add the PR link when created]](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/19)
+- Diagram export: [[Diagram Image]](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/feature/admin-use-case-diagram/docs/diagrams/use-cases/client/administrative/administrative-use-cases.png)
+- Editable Visual Paradigm project: [[Diagram Vpp file]](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/feature/admin-use-case-diagram/docs/diagrams/use-cases/client/administrative/administrative-use-cases.vpp)
+- Related issue: [[Diagram issue link for hatim]](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/13)
+- Pull request: [[Diagram PR done by hatim]](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/19)
 
 #### System Administrator
 Responsible member: Felipe
