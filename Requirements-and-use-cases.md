@@ -114,7 +114,13 @@ Status: Pending assembly and team review.
 
 #### Patient
 Responsible member: Mina
-Status: Pending
+Coverage: RF01–RF09 / CU01–CU09
+Status: Uploaded to working branch — pending PR review and merge.
+
+- Diagram export: [[Diagram Image]](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/feature/patient-use-case-diagram/docs/diagrams/use-cases/client/patient/patient-use-cases.png)
+- Editable Visual Paradigm project: [[Diagram Vpp file]](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/feature/patient-use-case-diagram/docs/diagrams/use-cases/client/patient/patient-use-cases.vpp)
+- Related issue: [[Diagram issue link for mina]](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/14)
+- Pull request: [[Diagram PR done by mina]](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/20)
 
 #### Physician
 Responsible member: Ayça
