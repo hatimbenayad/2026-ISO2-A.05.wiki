@@ -67,7 +67,38 @@ Responsible member: Felipe
 |RF31|The system shall support administrator management of integrations with SSO, EHR, admissions, and RIS/PACS. |System administrator; relevant external systems | 
 |RF32|The system shall allow administrators to generate global statistics and usage reports. |System administrator | 
 <!-- Add RF27–RF32. --> 
-## 3. Requirement identification decisions 
+## 3. Requirement identification decisions
+
+The identification, structuring, and granularity of the project's requirements were guided by the official course specification and formalized through team decisions documented in [DECISIONS.md](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/DECISIONS.md):
+
+### 3.1 Source and Granularity (32 Functional Requirements)
+- **Direct Extraction from Specification:** The 32 functional requirements (RF01–RF32) were directly derived from the course specification (pages 1–3), treating each individual bullet point under the actor interaction sections as an independent functional requirement.
+- **Scope & Boundaries:** Requirements are strictly focused on functional interactions within the SESCAM Radiodiagnostics system. Non-functional and quality constraints (ISO/IEC 25010 compliance, response times, security standards) are separated into project constraints and assumptions.
+
+### 3.2 1:1 Mapping between Requirements and Use Cases (Assumption A01)
+- **Principle:** In accordance with course guidelines (Spec p.5) and project planning assumption **A01**, each functional requirement maps to exactly one client use case (1:1):  
+  `RF(i) ⟷ CU(i)` for all `i ∈ {01, ..., 32}`.
+- **Justification:** Prevents scope ambiguity, guarantees bidirectional traceability from requirements to code and test cases, and establishes a predictable baseline for effort estimation (RADIT).
+
+### 3.3 Work Partitioning by Actor (Decision D-001)
+- **Decision:** As agreed in [Meeting 01](https://github.com/hatimbenayad/2026-ISO2-A.05/wiki/Minutes-of-meetings) (Decision [D-001](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/DECISIONS.md#d-001--division-of-functional-requirements-and-use-case-diagrams-by-actor-mina-ay%C3%A7a-hatim-felipe)), both the requirements review and the use-case modeling were divided among four team members by user profile:
+  - **Mina:** Patient requirements (RF01–RF09) and Patient use case diagram ([Issue #7](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/7)).
+  - **Ayça:** Physician requirements (RF10–RF18) and Physician use case diagram ([Issue #8](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/8)).
+  - **Hatim:** Administrative/Admissions requirements (RF19–RF26) and Administrative use case diagram ([Issue #9](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/9)).
+  - **Felipe:** System Administrator requirements (RF27–RF32) and System Administrator use case diagram ([Issue #10](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/10)).
+- **Justification:** Enables parallel progress so the team finishes both requirements validation and diagramming much faster while establishing clear individual ownership.
+
+### 3.4 Actor Inheritance and Functional Reuse (Decision D-007)
+- **Decision:** To eliminate duplicate use cases between physicians and patients (such as consulting history and viewing reports), the `Physician` actor inherits from (specializes) the `Patient` actor in the client use case diagram (Decision [D-007](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/DECISIONS.md#d-007--actor-inheritance-physician-specializes-patient), tracked in [Issue #28](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/28)).
+- **Justification:** Accurately models clinical access hierarchies and prevents visual clutter and functional duplication.
+
+### 3.5 Separation of Client and Server Concerns (Decisions D-006 & D-008)
+- **Decision:** The team established a strict architectural separation between client UI interactions (CU01–CU32) and backend server orchestrations (SCU01–SCU13) (Decisions [D-006](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/DECISIONS.md#d-006--separate-client-and-server-use-case-diagrams) and [D-008](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/DECISIONS.md#d-008--server-system-boundary-and-external-system-actors-e01e04)).
+- **External Integration:** Interactions with external hospital platforms (E01 Corporate SSO, E02 EHR, E03 Admissions, E04 RIS/PACS) and the automated background Timer are encapsulated within the server boundary, keeping client interfaces lightweight and decoupled from backend healthcare protocol adaptations.
+
+### 3.6 Non-Destructive Operations & Audit Traceability (Decision D-015)
+- **Decision:** In accordance with clinical compliance (Decision [D-015](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/DECISIONS.md#d-015--clinical-records-deactivation-and-cancellation-instead-of-destructive-deletion)), cancellation and patient discharge requirements (RF04, RF19, RF22) are modeled as logical status updates (`CANCELLED`, `INACTIVE`) rather than permanent database deletions.
+- **Justification:** Complies with Spanish and European healthcare regulations (LOPD/GDPR) and SESCAM clinical audit logging requirements (RF30 / CU30).
 <!-- Explain splitting/grouping decisions and link to 
 DECISIONS.md. --> 
 ## 4. Requirement-to-use-case mapping 
