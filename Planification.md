@@ -44,8 +44,15 @@ The team adopts a **Disciplined Unified Process (UP)** combined with **time-boxe
 | A09 | Assumption | Cost of the intermediate (use-case) iterations: method ... | Team-dependent. The Spec fixes only the costs of Iteration 0 and Iteration N (p.5). | Needed to compute the total project cost. | To confirm |
 ## 3. Team availability
 
-| Member | Available hours per week | Availability limitations |
-|---|---|---|
+| Member | Role | Weekly hours | Notes / blackout dates |
+|--------|------|-------------:|------------------------|
+| Hatim | Coordinator | 12 h/w | Coordinator duties |
+| Felipe | Secretary | 10 h/w | Secretary duties, travel Nov 20–22 |
+| Berke | Git expert | 12 h/w | Midterm exam Nov 18 |
+| Beyzanur | Git expert | 12 h/w | Midterm exam Nov 19 |
+| Mina | Maven expert | 10 h/w | Assignment Nov 21 |
+| Ayça | Maven expert | 10 h/w | travel Nov 7-17 |
+| **Total** | | **66 h/w** | Excluding Santa Tecla Nov 23–27: 0 hours |
 
 ## 4. Use-case priorities and dependencies
 
