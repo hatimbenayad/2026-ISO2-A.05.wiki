@@ -188,9 +188,11 @@ Planned project completion date: **15 December 2026**
 
 ## 12. Risks and contingency
 
-| Risk | Planning impact | Mitigation / contingency | Responsible member |
-|---|---|---|---|
-
+| R01 · AI interface mismatch | Severity: High · Probability: Medium. AI-generated code may not match the agreed interfaces, causing rework and delaying integration. | Define interfaces in writing before generation; review AI output against them before merging. | Berke Taha Özdemir |
+| R02 · Exam congestion | Severity: High · Probability: High. Exams, assignments and travel in late November reduce the available hours in §3, and the Santa Tecla week (23/11–27/11) provides 0 billable hours. | Schedule critical tasks before the exam period; assign work according to the availability in §3; keep a buffer for the Santa Tecla week. | Hatim Ben Ayad |
+| R03 · Code coverage below target | Severity: Medium · Probability: Medium. Low coverage may block acceptance of an iteration. | Set a coverage threshold in CI; write tests together with the code. | Mina Özdoğan |
+| R04 · PR review latency | Severity: Medium · Probability: High. Pending reviews leave AI agents waiting for human approval and delay merges. | Agree on a 24-hour review target; the two Git experts alternate as reviewers. | Beyzanur Balota |
+| R05 · Mock adapter divergence | Severity: Medium · Probability: Medium. Mocks of external hospital systems may drift from the real behavior and break integration late. | Add contract tests; compare mocks against the real interface at each iteration. | Ayça Görgülü |
 ## 13. Progress and changes
 
 | Date | Planned result | Actual result / deviation | Reason | Corrective action | Related record |
