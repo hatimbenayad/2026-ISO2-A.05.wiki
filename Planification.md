@@ -200,8 +200,8 @@ Planned project completion date: **15 December 2026**
 
 ## 14. Supporting documents
 
-- Requirements and use cases: [Link]
-- Estimation spreadsheet: [Link]
-- Meeting minutes: [Links]
-- Planning decisions: [Links]
-- GitHub milestones: [Links]
+* Requirements and use cases: [Use case diagrams](https://github.com/hatimbenayad/2026-ISO2-A.05/tree/develop/docs/diagrams/use-cases)
+* Estimation spreadsheet: [Link]
+* Meeting minutes: [Links]
+* Planning decisions: [DECISIONS.md](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/DECISIONS.md)
+* GitHub milestones: [Milestones](https://github.com/hatimbenayad/2026-ISO2-A.05/milestones)
