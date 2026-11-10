@@ -101,75 +101,90 @@ The identification, structuring, and granularity of the project's requirements w
 - **Justification:** Complies with Spanish and European healthcare regulations (LOPD/GDPR) and SESCAM clinical audit logging requirements (RF30 / CU30).
 <!-- Explain splitting/grouping decisions and link to 
 DECISIONS.md. --> 
+```markdown
 ## 4. Requirement-to-use-case mapping 
-Status: To be prepared. 
-| Requirement ID | Use-case ID | Use-case Name |
-|----------------|-------------|---------------|
-| RF01 | CU01 | Consult scheduled appointments |
-| RF02 | CU02 | Confirm appointment |
-| RF03 | CU03 | Request appointment rescheduling |
-| RF04 | CU04 | Cancel appointment |
-| RF05 | CU05 | Receive notifications and reminders |
-| RF06 | CU06 | Consult procedure history |
-| RF07 | CU07 | Submit incident report |
-| RF08 | CU08 | Complete satisfaction survey |
-| RF09 | CU09 | Consult follow-up information and guidelines |
-| RF10 | CU10 | Order diagnostic procedure |
-| RF11 | CU11 | Order periodic follow-up |
-| RF12 | CU12 | Manage procedure orders |
-| RF13 | CU13 | Consult execution schedules |
-| RF14 | CU14 | Manage diagnostic report |
-| RF15 | CU15 | View medical images |
-| RF16 | CU16 | Record procedure execution |
-| RF17 | CU17 | Document incident |
-| RF18 | CU18 | Consult order metrics |
-| RF19 | CU19 | Manage patient demographics |
-| RF20 | CU20 | Allocate appointment slots and finalize bookings |
-| RF21 | CU21 | Reschedule appointment |
-| RF22 | CU22 | Cancel appointment |
-| RF23 | CU23 | Manage daily schedules and worklists |
-| RF24 | CU24 | Manage waiting lists and triage priorities |
-| RF25 | CU25 | Manage calendar schedule openings |
-| RF26 | CU26 | Generate operational reports |
-| RF27 | CU27 | Maintain examination-type catalogue |
-| RF28 | CU28 | Configure protocols, schedules and booking policies |
-| RF29 | CU29 | Manage user roles and permissions |
-| RF30 | CU30 | Audit activity and clinical data access |
-| RF31 | CU31 | Manage external system integrations |
-| RF32 | CU32 | Manage external system integrations |
+
+Status: Completed (`RF01–RF32` mapped 1:1 to `CU01–CU32` per Assumption A01).
+
+| Requirement ID | Use-case ID | Use-case Name | Actor |
+|----------------|-------------|---------------|-------|
+| RF01 | CU01 | Consult scheduled appointments | Patient (inherited by Physician for own care, D-018) |
+| RF02 | CU02 | Confirm appointment | Patient |
+| RF03 | CU03 | Request appointment rescheduling | Patient |
+| RF04 | CU04 | Cancel appointment | Patient |
+| RF05 | CU05 | Receive notifications and reminders | Patient (shared alert mechanism, D-018) |
+| RF06 | CU06 | Consult procedure history | Patient (inherited by Physician for own care, D-018) |
+| RF07 | CU07 | Submit incident report | Patient |
+| RF08 | CU08 | Complete satisfaction survey | Patient |
+| RF09 | CU09 | Consult follow-up information and guidelines | Patient (inherited by Physician, D-018) |
+| RF10 | CU10 | Order diagnostic procedure | Physician |
+| RF11 | CU11 | Order periodic follow-up | Physician |
+| RF12 | CU12 | Manage procedure orders | Physician |
+| RF13 | CU13 | Consult execution schedules | Physician |
+| RF14 | CU14 | Manage diagnostic report | Physician |
+| RF15 | CU15 | View medical images | Physician |
+| RF16 | CU16 | Record procedure execution | Physician |
+| RF17 | CU17 | Document incident | Physician |
+| RF18 | CU18 | Consult order metrics | Physician |
+| RF19 | CU19 | Manage patient demographics | Administrative/Admissions Personnel |
+| RF20 | CU20 | Allocate appointment slots and finalize bookings | Administrative/Admissions Personnel |
+| RF21 | CU21 | Reschedule appointment | Administrative/Admissions Personnel |
+| RF22 | CU22 | Cancel appointment | Administrative/Admissions Personnel |
+| RF23 | CU23 | Manage daily schedules and worklists | Administrative/Admissions Personnel |
+| RF24 | CU24 | Manage waiting lists and triage priorities | Administrative/Admissions Personnel |
+| RF25 | CU25 | Manage calendar schedule openings | Administrative/Admissions Personnel |
+| RF26 | CU26 | Generate operational reports | Administrative/Admissions Personnel |
+| RF27 | CU27 | Maintain examination-type catalogue | System Administrator |
+| RF28 | CU28 | Configure protocols, schedules and booking policies | System Administrator |
+| RF29 | CU29 | Manage user roles and permissions | System Administrator |
+| RF30 | CU30 | Audit activity and clinical data access | System Administrator |
+| RF31 | CU31 | Manage external system integrations | System Administrator |
+| RF32 | CU32 | Generate global statistics and usage reports | System Administrator |
+```
 ## 5. General use-case diagrams 
+```markdown
 ### 5.1 Client diagrams
 
-#### General client diagram
-Status: Pending assembly and team review.
-
 #### Patient
-Responsible member: Mina
-Coverage: RF01–RF09 / CU01–CU09
-Status: Uploaded to working branch — pending PR review and merge.
+Responsible member: Mina  
+Coverage: `RF01–RF09` / `CU01–CU09`  
+Status: Merged into `develop` (Issue [#14](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/14), PR [#20](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/20)).
 
-- Diagram export: [[Diagram Image]](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/feature/patient-use-case-diagram/docs/diagrams/use-cases/client/patient/patient-use-cases.png)
-- Editable Visual Paradigm project: [[Diagram Vpp file]](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/feature/patient-use-case-diagram/docs/diagrams/use-cases/client/patient/patient-use-cases.vpp)
-- Related issue: [[Diagram issue link for mina]](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/14)
-- Pull request: [[Diagram PR done by mina]](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/20)
+- Diagram export: [patient-use-cases.png](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/diagrams/use-cases/client/patient/patient-use-cases.png)
+- Editable Visual Paradigm project: [patient-use-cases.vpp](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/diagrams/use-cases/client/patient/patient-use-cases.vpp)
 
 #### Physician
-Responsible member: Ayça
-Status: Pending
+Responsible member: Ayça  
+Coverage: `RF10–RF18` / `CU10–CU18`  
+Status: Merged into `develop` (Issue [#15](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/15), PR [#21](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/21)).
+
+- Diagram export: [physician-use-cases-diagram.jpg](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/diagrams/use-cases/client/Physician/physician-use-cases-diagram.jpg)
+- Editable Visual Paradigm project: [physician-use-cases-diagram.vpp](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/diagrams/use-cases/client/Physician/physician-use-cases-diagram.vpp)
+
+#### Combined Patient & Physician Client Diagram (Actor Inheritance)
+Responsible members: Mina & Ayça  
+Coverage: `CU01–CU18` with UML Generalization (`Physician ──▷ Patient`, per D-007 & D-018)  
+Status: Initial diagram merged in PR [#33](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/33) (Issue [#28](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/28)); generalization fix submitted in PR [#51](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/51) (Issue [#36](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/36)).
+
+- Diagram export: [patient-physician-use-cases.png](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/diagrams/use-cases/client/patient-physician/patient-physician-use-cases.png)
+- Editable Visual Paradigm project: [patient-physician-use-cases.vpp](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/diagrams/use-cases/client/patient-physician/patient-physician-use-cases.vpp)
 
 #### Administrative / Admissions Personnel
-Responsible member: Hatim
-Coverage: RF19–RF26 / CU19–CU26
-Status: Uploaded to working branch — pending PR review and merge.
+Responsible member: Hatim  
+Coverage: `RF19–RF26` / `CU19–CU26`  
+Status: Merged into `develop` (Issue [#13](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/13), PR [#19](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/19)).
 
-- Diagram export: [[Diagram Image]](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/feature/admin-use-case-diagram/docs/diagrams/use-cases/client/administrative/administrative-use-cases.png)
-- Editable Visual Paradigm project: [[Diagram Vpp file]](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/feature/admin-use-case-diagram/docs/diagrams/use-cases/client/administrative/administrative-use-cases.vpp)
-- Related issue: [[Diagram issue link for hatim]](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/13)
-- Pull request: [[Diagram PR done by hatim]](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/19)
+- Diagram export: [administrative-use-cases.png](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/diagrams/use-cases/client/administrative/administrative-use-cases.png)
+- Editable Visual Paradigm project: [administrative-use-cases.vpp](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/diagrams/use-cases/client/administrative/administrative-use-cases.vpp)
 
 #### System Administrator
-Responsible member: Felipe
-Status: Pending
+Responsible member: Felipe  
+Coverage: `RF27–RF32` / `CU27–CU32`  
+Status: Merged into `develop` (Issues [#16](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/16), [#30](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/30)).
+
+- Diagram export: [Screenshot_1.png](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/diagrams/use-cases/client/System%20Administrator/Screenshot_1.png)
+- Editable Visual Paradigm project: [diagram.vpp](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/diagrams/use-cases/client/System%20Administrator/diagram.vpp)
+```
 
 ### 5.2 Server diagram
 Responsible member: Berke
