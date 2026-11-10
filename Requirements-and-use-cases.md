@@ -1,24 +1,33 @@
-# Requirements and use cases 
-## 1. Actors 
-### 1.1 Human actors 
-| ID  | Actor | Responsibilities |
-|------|--------|------------------|
+# Requirements and use cases
+
+## 1. Actors
+
+### 1.1 Human actors
+
+| ID | Actor | Responsibilities |
+|---|---|---|
 | A01 | Patient | Consult and manage their appointments, receive notifications, consult procedure history, submit incidents and surveys, and access follow-up information. |
-| A02 | Physician | Order diagnostic procedures and follow-ups, track orders, manage diagnostic reports and images for assigned patients, record execution details, and consult metrics. Also has applicable patient functionality. |
+| A02 | Physician | Order diagnostic procedures and follow-ups, track orders, manage diagnostic reports and images for assigned patients, record execution details, and consult metrics. Also has applicable patient functionality (`D-007`, `D-018`). |
 | A03 | Administrative/Admissions Personnel | Manage patient demographics, finalize appointment bookings, manage schedules and waiting lists, and generate operational reports. |
 | A04 | System Administrator | Configure the system, manage roles and permissions, audit activity, manage external integrations, and generate global statistics. |
-### 1.2 External system actors 
-| ID  | External Actor | Interaction Described in the Specification |
-|------|---------------|-------------------------------------------|
+
+### 1.2 External system actors
+
+| ID | External Actor | Interaction Described in the Specification |
+|---|---|---|
 | E01 | Corporate SSO Service | Supports corporate sign-on integration. |
 | E02 | Electronic Health Records (EHR) System | Exchanges clinical information with the application. |
 | E03 | Patient Administration/Admissions System | Integrates with patient administration and admission services. |
 | E04 | RIS/PACS Platform | Integrates departmental radiology information and medical imaging services. |
-## 2. Functional requirements 
-### 2.1 Patient 
-Responsible member: Mina 
-| ID | Description | Actor | 
-|----|-------------|-------| 
+
+## 2. Functional requirements
+
+### 2.1 Patient
+
+Responsible member: Mina
+
+| ID | Description | Actor |
+|----|-------------|-------|
 | RF01 | The system shall allow patients to consult their scheduled appointments. | Patient |
 | RF02 | The system shall allow patients to confirm scheduled appointments. | Patient |
 | RF03 | The system shall allow patients to request appointment rescheduling. | Patient |
@@ -28,25 +37,29 @@ Responsible member: Mina
 | RF07 | The system shall allow patients to submit incident reports. | Patient |
 | RF08 | The system shall allow patients to complete and submit satisfaction surveys. | Patient |
 | RF09 | The system shall allow patients to access clinical guidelines and scheduling information for follow-up examinations and periodic checkups. | Patient |
-<!-- Add RF01–RF09. --> 
-### 2.2 Physician 
-Responsible member: Ayça 
-| ID | Description | Actor | 
+
+### 2.2 Physician
+
+Responsible member: Ayça
+
+| ID | Description | Actor |
 |----|-------------|-------|
-|RF10|The system shall allow physicians to order diagnostic procedures, specifying clinical indication, clinical justification, and priority level (urgent/stat, preferential, routine).|Physician| 
-|RF11|The system shall allow physicians to order periodic follow-up procedures with defined recurrence intervals, from which the system automatically generates the corresponding future scheduling requirements.|Physician|
-|RF12|The system shall allow physicians to manage and track the fulfillment status of their procedure orders.|Physician|
-|RF13|The system shall allow physicians to consult available clinical execution schedules.|Physician|
-|RF14|The system shall allow physicians to create, edit, and review diagnostic reports for their assigned patients.|Physician|
-|RF15|The system shall allow physicians to view the medical images associated with a diagnostic report of their assigned patients.|Physician|
-|RF16|The system shall allow physicians to record procedure execution details.|Physician|
-|RF17|The system shall allow physicians to document clinical or operational incidents.|Physician|
-|RF18|The system shall allow physicians to consult metrics about their orders, including waiting times, technical resource utilization, and follow-up protocol adherence.|Physician|
-<!-- Add RF10–RF18. --> 
-### 2.3 Administrative / Admissions Personnel 
-Responsible member: Hatim 
+| RF10 | The system shall allow physicians to order diagnostic procedures, specifying clinical indication, clinical justification, and priority level (urgent/stat, preferential, routine). | Physician |
+| RF11 | The system shall allow physicians to order periodic follow-up procedures with defined recurrence intervals, from which the system automatically generates the corresponding future scheduling requirements. | Physician |
+| RF12 | The system shall allow physicians to manage and track the fulfillment status of their procedure orders. | Physician |
+| RF13 | The system shall allow physicians to consult available clinical execution schedules. | Physician |
+| RF14 | The system shall allow physicians to create, edit, and review diagnostic reports for their assigned patients. | Physician |
+| RF15 | The system shall allow physicians to view the medical images associated with a diagnostic report of their assigned patients. | Physician |
+| RF16 | The system shall allow physicians to record procedure execution details. | Physician |
+| RF17 | The system shall allow physicians to document clinical or operational incidents. | Physician |
+| RF18 | The system shall allow physicians to consult metrics about their orders, including waiting times, technical resource utilization, and follow-up protocol adherence. | Physician |
+
+### 2.3 Administrative / Admissions Personnel
+
+Responsible member: Hatim
+
 | ID | Functional Requirement | Actor |
-|----|------------------------|--------|
+|----|------------------------|-------|
 | RF19 | The system shall allow administrative personnel to register, modify, and discharge patients within the system. | Administrative/Admissions Personnel |
 | RF20 | The system shall allow administrative personnel to allocate appointment slots and finalize bookings for physician-ordered procedures. | Administrative/Admissions Personnel |
 | RF21 | The system shall allow administrative personnel to reschedule appointments. | Administrative/Admissions Personnel |
@@ -55,18 +68,20 @@ Responsible member: Hatim
 | RF24 | The system shall allow administrative personnel to manage patient waiting lists and triage priority tiers. | Administrative/Admissions Personnel |
 | RF25 | The system shall allow administrative personnel to manage calendar schedule openings. | Administrative/Admissions Personnel |
 | RF26 | The system shall allow administrative personnel to generate operational reports on schedule occupancy, patient waiting times, and appointment cancellations. | Administrative/Admissions Personnel |
-<!-- Add RF19–RF26. --> 
-### 2.4 System Administrator 
-Responsible member: Felipe 
+
+### 2.4 System Administrator
+
+Responsible member: Felipe
+
 | ID | Description | Actor |
-|---|---|---|  
-|RF27|The system shall allow administrators to maintain the examination-type catalogue, including modality, required equipment/room, estimated duration, preparation instructions, contrast requirements, informed consent protocols, safety constraints, clinical priority, and follow-up eligibility.|System administrator| 
-|RF28|The system shall allow administrators to configure protocols, schedules, appointment-booking policies, and priorities. |System administrator| 
-|RF29|The system shall allow administrators to manage user roles and permissions.|System administrator| 
-|RF30|The system shall provide auditing of activities and access to clinical data. |System administrator| 
-|RF31|The system shall support administrator management of integrations with SSO, EHR, admissions, and RIS/PACS. |System administrator; relevant external systems | 
-|RF32|The system shall allow administrators to generate global statistics and usage reports. |System administrator | 
-<!-- Add RF27–RF32. --> 
+|----|-------------|-------|
+| RF27 | The system shall allow administrators to maintain the examination-type catalogue, including modality, required equipment/room, estimated duration, preparation instructions, contrast requirements, informed consent protocols, safety constraints, clinical priority, and follow-up eligibility. | System administrator |
+| RF28 | The system shall allow administrators to configure protocols, schedules, appointment-booking policies, and priorities. | System administrator |
+| RF29 | The system shall allow administrators to manage user roles and permissions. | System administrator |
+| RF30 | The system shall provide auditing of activities and access to clinical data. | System administrator |
+| RF31 | The system shall support administrator management of integrations with SSO, EHR, admissions, and RIS/PACS. | System administrator; relevant external systems |
+| RF32 | The system shall allow administrators to generate global statistics and usage reports. | System administrator |
+
 ## 3. Requirement identification decisions
 
 The identification, structuring, and granularity of the project's requirements were guided by the official course specification and formalized through team decisions documented in [DECISIONS.md](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/DECISIONS.md):
@@ -88,9 +103,9 @@ The identification, structuring, and granularity of the project's requirements w
   - **Felipe:** System Administrator requirements (RF27–RF32) and System Administrator use case diagram ([Issue #10](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/10)).
 - **Justification:** Enables parallel progress so the team finishes both requirements validation and diagramming much faster while establishing clear individual ownership.
 
-### 3.4 Actor Inheritance and Functional Reuse (Decision D-007)
-- **Decision:** To eliminate duplicate use cases between physicians and patients (such as consulting history and viewing reports), the `Physician` actor inherits from (specializes) the `Patient` actor in the client use case diagram (Decision [D-007](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/DECISIONS.md#d-007--actor-inheritance-physician-specializes-patient), tracked in [Issue #28](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/28)).
-- **Justification:** Accurately models clinical access hierarchies and prevents visual clutter and functional duplication.
+### 3.4 Actor Inheritance and Functional Reuse (Decisions D-007 & D-018)
+- **Decision:** To model the specification rule granting physicians *"all applicable Patient features"* (Spec p. 2) without visual duplication, the `Physician` actor inherits from (`specializes`) the `Patient` actor in the combined client use-case diagram (Decisions [D-007](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/DECISIONS.md#d-007--actor-inheritance-physician-specializes-patient) and **D-018**, tracked in [Issue #28](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/28) and [Issue #36](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/36)).
+- **Scope & Exclusions:** Inherited `CU01–CU09` apply strictly to the physician's **own personal care as a patient** (plus shared notifications `CU05` and follow-up guidelines `CU09`), whereas patient-exclusive clinical flows (`CU02–CU04`, `CU07` replaced by `CU17`, and `CU08` Satisfaction survey) are excluded from the physician's professional workflow; assigned patient clinical access uses `CU12–CU15`.
 
 ### 3.5 Separation of Client and Server Concerns (Decisions D-006 & D-008)
 - **Decision:** The team established a strict architectural separation between client UI interactions (CU01–CU32) and backend server orchestrations (SCU01–SCU13) (Decisions [D-006](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/DECISIONS.md#d-006--separate-client-and-server-use-case-diagrams) and [D-008](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/DECISIONS.md#d-008--server-system-boundary-and-external-system-actors-e01e04)).
@@ -99,15 +114,13 @@ The identification, structuring, and granularity of the project's requirements w
 ### 3.6 Non-Destructive Operations & Audit Traceability (Decision D-015)
 - **Decision:** In accordance with clinical compliance (Decision [D-015](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/DECISIONS.md#d-015--clinical-records-deactivation-and-cancellation-instead-of-destructive-deletion)), cancellation and patient discharge requirements (RF04, RF19, RF22) are modeled as logical status updates (`CANCELLED`, `INACTIVE`) rather than permanent database deletions.
 - **Justification:** Complies with Spanish and European healthcare regulations (LOPD/GDPR) and SESCAM clinical audit logging requirements (RF30 / CU30).
-<!-- Explain splitting/grouping decisions and link to 
-DECISIONS.md. --> 
-```markdown
-## 4. Requirement-to-use-case mapping 
+
+## 4. Requirement-to-use-case mapping
 
 Status: Completed (`RF01–RF32` mapped 1:1 to `CU01–CU32` per Assumption A01).
 
 | Requirement ID | Use-case ID | Use-case Name | Actor |
-|----------------|-------------|---------------|-------|
+|---|---|---|---|
 | RF01 | CU01 | Consult scheduled appointments | Patient (inherited by Physician for own care, D-018) |
 | RF02 | CU02 | Confirm appointment | Patient |
 | RF03 | CU03 | Request appointment rescheduling | Patient |
@@ -140,9 +153,9 @@ Status: Completed (`RF01–RF32` mapped 1:1 to `CU01–CU32` per Assumption A01)
 | RF30 | CU30 | Audit activity and clinical data access | System Administrator |
 | RF31 | CU31 | Manage external system integrations | System Administrator |
 | RF32 | CU32 | Generate global statistics and usage reports | System Administrator |
-```
-## 5. General use-case diagrams 
-```markdown
+
+## 5. General use-case diagrams
+
 ### 5.1 Client diagrams
 
 #### Patient
@@ -164,7 +177,7 @@ Status: Merged into `develop` (Issue [#15](https://github.com/hatimbenayad/2026-
 #### Combined Patient & Physician Client Diagram (Actor Inheritance)
 Responsible members: Mina & Ayça  
 Coverage: `CU01–CU18` with UML Generalization (`Physician ──▷ Patient`, per D-007 & D-018)  
-Status: Initial diagram merged in PR [#33](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/33) (Issue [#28](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/28)); generalization fix submitted in PR [#51](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/51) (Issue [#36](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/36)).
+Status: Initial diagram merged in PR [#33](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/33) (Issue [#28](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/28)); generalization fix merged via PR [#51](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/51) (Issue [#36](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/36)).
 
 - Diagram export: [patient-physician-use-cases.png](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/diagrams/use-cases/client/patient-physician/patient-physician-use-cases.png)
 - Editable Visual Paradigm project: [patient-physician-use-cases.vpp](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/diagrams/use-cases/client/patient-physician/patient-physician-use-cases.vpp)
@@ -184,7 +197,6 @@ Status: Merged into `develop` (Issues [#16](https://github.com/hatimbenayad/2026
 
 - Diagram export: [Screenshot_1.png](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/diagrams/use-cases/client/System%20Administrator/Screenshot_1.png)
 - Editable Visual Paradigm project: [diagram.vpp](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/diagrams/use-cases/client/System%20Administrator/diagram.vpp)
-```
 
 ### 5.2 Server diagram
 Responsible member: Berke
@@ -221,4 +233,4 @@ Responsible member: Berke
 
 - **Editable Visual Paradigm Source (`.vpp`):** [server-use-case-diagram.zip](https://github.com/user-attachments/files/33927425/server-use-case-diagram.zip)
 - **Readable Diagram Export (`.png`):** [server-use-case-diagram.png](https://github.com/user-attachments/assets/ed50c516-53c4-460f-b8fc-2fcf2a6b303b)
-<!-- Add the diagram and links to editable source files. -->
+
