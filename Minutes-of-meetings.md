@@ -353,7 +353,6 @@ which is on 13/11/2026.
 | Interfaces and mock adapters for SSO, EHR, Admissions and RIS/PACS | Berke | Friday 13/11/2026 | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/46 |
 
 ## 7. Pending matters
-- Hatim and Felipe still have to review each other's diagrams (https://github.com/hatimbenayad/2026-ISO2-A.05/issues/30).
 - Mina's PR with the Physician → Patient generalization has to be reviewed and merged (https://github.com/hatimbenayad/2026-ISO2-A.05/pull/51).
 
 ## 8. Next meeting
