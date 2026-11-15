@@ -1,1 +1,291 @@
-Self-assessment and experience
+# Self-assessment and experience
+
+Each team member writes their own section (first person). Contributions are
+backed by evidence in the repository (commits, pull requests, issues, wiki
+pages, minutes) and can be checked in GitHub Insights.
+
+**Status:** Progressive Baseline — Iteration 0 (Inception) & Iteration 1 (Elaboration)  
+**Last updated:** 15/11/2026  
+*(Will be complemented with Construction and Transition reflections on 15/12/2026).*
+
+---
+
+## Index
+
+1. [Hatim Ben Ayad (Coordinator)](#1-hatim-ben-ayad--coordinator)
+2. [Felipe Dionisio (Secretary & SQA Lead)](#2-felipe-dionisio--secretary--sqa-lead)
+3. [Berke Taha Özdemir (Git expert)](#3-berke-taha-özdemir--git-expert)
+4. [Beyzanur Balota (Git expert)](#4-beyzanur-balota--git-expert)
+5. [Mina Özdoğan (Maven expert)](#5-mina-özdoğan--maven-expert)
+6. [Ayça Görgülü (Maven expert)](#6-ayça-görgülü--maven-expert)
+7. [Team-level reflection](#7-team-level-reflection)
+
+---
+
+## 1. Hatim Ben Ayad — Coordinator
+
+### 1.1 Role and responsibilities
+Team coordinator, SCM manager, and software architect. I initialized and configured the repository (collaborators, Git Flow branching model, `develop` as the default branch, and strict branch protection rules with zero bypasses). I established our Pull Request review gates, managed releases and versioning, authored the multi-module Maven structure, and led the assembly and submission of Theoretical Assignment 1.
+
+### 1.2 Contributions (with evidence)
+| Area | What I did | Evidence |
+|---|---|---|
+| Repository and Git Flow | Repo initialization, branch protection rules on `develop`/`main`, authoring PR template | [PR #5](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/5), [PR #11](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/11), commit `4d92727` |
+| Requirements and use cases | Administrative/Admissions requirements (RF19–RF26) review and use case diagram | [Issue #9](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/9), [PR #19](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/19), `docs/diagrams/use-cases/client/administrative/` |
+| Architecture and build | Root aggregator POM and multi-module Maven skeleton (`server`, `client`) | commit `58d5651`, [PR #49](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/49), [PR #53](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/53) |
+| Release management | Release 0.1.0 and tag `v0.1.0` (`ab48ec0`); version bump to `0.2.0-SNAPSHOT` for It2 | commits `ab48ec0`, `20c08ce`, [PR #58](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/58) |
+| Decisions and planning | Maintained `DECISIONS.md` (D-001 through D-020), coordinated `Planification.md` | [DECISIONS.md](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/DECISIONS.md), [Planification](https://github.com/hatimbenayad/2026-ISO2-A.05/wiki/Planification) |
+| Deliverable 1 Lead | Assembled and coordinated Theoretical Assignment 1 LaTeX report and submission | `THEORY_ASSIGNMENT_1_REPORT.tex`, submitted on Moodle 13/11/2026 |
+| PR Reviews & Merges | Peer-reviewed and merged team pull requests | [PR #1], [PR #4], [PR #19], [PR #20], [PR #21], [PR #32], [PR #33], [PR #50], [PR #51], [PR #54] |
+
+### 1.3 What went well
+- Setting up branch protection on `develop` and `main` right from Day 1 prevented accidental direct pushes and ensured every contribution went through peer review.
+- Partitioning functional requirements by user actor (D-001) allowed all 6 members to work concurrently without blocking each other.
+- Delivered Theoretical Assignment 1 on time on November 13 with full alignment across planning, SCM, and quality assurance.
+
+### 1.4 What went wrong or was difficult
+- Visual Paradigm binary `.vpp` files cannot be merged automatically via Git diffs. Combining individual actor diagrams into `GeneralClientDiagram.vpp` created an assembly bottleneck that required manual consolidation.
+- Managing early commit email attribution when working across multiple IDE environments required re-linking accounts to ensure clean contributor graphs.
+
+### 1.5 What I learned
+- **Software configuration management:** How to configure robust GitHub branch protection rules, manage multi-module Maven version increments, and enforce conventional commit conventions across a team.
+- **Unified Process / planning:** How to structure iterations around risk and use-case criticality, and how to calibrate planned effort against real member availability and university exam schedules.
+- **Working with AI agents under human control:** The necessity of Spec-Driven Development (D-014): generative AI must only be used to implement pre-designed contracts and tests, never to invent architecture or domain boundaries autonomously.
+- **Teamwork and coordination:** As coordinator, setting clear expectations, maintaining active milestone boards, and conducting daily asynchronous check-ins are critical to keeping 6 engineers synchronized.
+
+### 1.6 What I would do differently
+- Modularize Visual Paradigm diagrams into smaller, isolated package files earlier in Inception to avoid single-file merging bottlenecks.
+- Integrate the JaCoCo test coverage plugin into the CI workflow from the very first commit of Elaboration.
+
+### 1.7 Self-grade of my contribution
+**9.5 / 10** — Led project governance and planning, established the entire SCM and multi-module build architecture, authored the administrative requirements, reviewed and merged 10+ PRs, and successfully delivered Deliverable 1 on time.
+
+---
+
+## 2. Felipe Dionisio — Secretary & SQA Lead
+
+### 2.1 Role and responsibilities
+Team secretary and SQA lead. I was responsible for authoring and maintaining official meeting minutes for all team sessions, creating the initial project decisions log (`DECISIONS.md`), defining use case issue templates, modeling the System Administrator client interface, and implementing the core architectural baseline entities, DTOs, and the complete CU19 patient demographic registry service in `common-contracts` and `server`.
+
+### 2.2 Contributions (with evidence)
+| Area | What I did | Evidence |
+|---|---|---|
+| Project Governance | Documented official meeting minutes for Meetings 1 through 8 | [Minutes-of-meetings Wiki](https://github.com/hatimbenayad/2026-ISO2-A.05/wiki/Minutes-of-meetings) |
+| Architecture & Contracts | Authored core domain POJOs (`User`, `Role`, `Patient`, `MedicalRecord`, `ExaminationOrder`) | [PR #52](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/52), `common-contracts/src/main/java/...` |
+| Implementation (CU19) | Implemented `PatientRegistryService`, `InMemoryPatientRepository`, DTOs | [PR #52](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/52), `server/src/main/java/...` |
+| Unit Testing | Authored 85+ unit tests with fixed clocks, test doubles, and parameterized edge cases | `PatientRegistryServiceTest.java`, `InMemoryPatientRepositoryTest.java` in [PR #52] |
+| Analysis & Design Models | Modeled `CU19-register-patient-communication` and `It1-baseline-design` | `docs/diagrams/design/CU19-register-patient-communication.vpp`, `It1-baseline-design.vpp` |
+| Decisions Log | Created initial `DECISIONS.md` file and maintained iterative entries | commits `b872e7b`, `7bba446`, `ba1dfa8`, `bdd0e32`, `24afe80` |
+| Templates & Requirements | Authored use case issue template and SysAdmin requirements (RF27–RF32) | commit `a54ec6b`, [PR #4], [PR #11], [Issue #10], [PR #30] |
+
+### 2.3 What went well
+- Writing unit tests using `Clock.fixed()` and hand-written fake repositories allowed testing complex clinical validation rules (future dates, duplicate DNI, whitespace trimming) with 100% deterministic reproducibility.
+- Strictly enforcing Decision D-015 (non-destructive deactivation/discharge) in code ensured patients are never deleted from system memory.
+- Maintaining detailed meeting minutes ensured all technical decisions were recorded with explicit rationale.
+
+### 2.4 What went wrong or was difficult
+- Bundling multiple domain models, DTOs, and the CU19 service into a single large pull request (PR #52) created a review bottleneck. It should have been partitioned into smaller, atomic PRs.
+- Clarifying the exact domain semantics of `Role.PHYSICIAN` inheriting `Role.PATIENT` required multiple iterations to ensure physicians cannot bypass administrative workflows.
+
+### 2.5 What I learned
+- **Software configuration management:** How to maintain clean PR scope and the importance of cross-reviewing pull requests before merging.
+- **Unified Process / planning:** How domain modeling in Elaboration creates the contract foundation that all subsequent Construction iterations rely upon.
+- **Working with AI agents under human control:** AI is effective at generating boilerplate getters/setters and test cases, but human engineering is required to define validation constraints and immutability rules.
+- **Teamwork and coordination:** The value of structured meeting agendas and immediate documentation of agreed decisions.
+
+### 2.6 What I would do differently
+- Split large architectural contributions into smaller, incremental pull requests (e.g. domain entities first, DTOs second, service and persistence third).
+
+### 2.7 Self-grade of my contribution
+**9.5 / 10** — Maintained all meeting minutes and project decisions, authored the full core domain model and 85+ passing unit tests, implemented the first complete service (CU19), and modeled both analysis and design diagrams.
+
+---
+
+## 3. Berke Taha Özdemir — Git expert
+
+### 3.1 Role and responsibilities
+Git expert and backend integration engineer. I modeled the comprehensive server use case diagram in Visual Paradigm, co-authored the project planning constraints and release calendar in `Planification.md`, defined the mock healthcare platform adapter architecture (SSO, EHR, Admissions, PACS), and assisted team members with Git Flow operations and pull request reviews.
+
+### 3.2 Contributions (with evidence)
+| Area | What I did | Evidence |
+|---|---|---|
+| Server Modeling | Modeled Server Use Case Diagram (SCU01–SCU13, external platform actors E01–E04) | [PR #32](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/32), [PR #50](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/50), `docs/diagrams/use-cases/server/` |
+| Planning & SCM | Authored §1 Planning Approach, §4/§5 Priorities/Phases, and §11 Release Calendar | [Planification Wiki](https://github.com/hatimbenayad/2026-ISO2-A.05/wiki/Planification), [Issue #17] |
+| Project Constraints | Co-authored system constraints C01–C18 and SCM branching specifications | [Issue #18](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/18), [Issue #31](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/31) |
+| Architecture (Adapters) | Authored specification for simulated external healthcare mock adapters (D-012) | [Issue #46](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/46) |
+| Deliverable 1 Support | Contributed SCM release schedules and RADIT effort tables to Theoretical Report 1 | `THEORY_ASSIGNMENT_1_REPORT.tex`, `fixeddecisions.md` |
+
+### 3.3 What went well
+- Decoupling the 13 server orchestrations from client UI interactions provided clear architectural separation of concerns.
+- Successfully aligned the release calendar with university examination blackout periods and the Santa Tecla holiday break.
+
+### 3.4 What went wrong or was difficult
+- Formatting 13 server use cases and 4 external system actors in Visual Paradigm without overlapping connector lines required substantial layout refactoring.
+- Resolving Git branch tracking across multiple feature branches required careful rebasing against `develop`.
+
+### 3.5 What I learned
+- **Software configuration management:** Advanced Git Flow management, resolving branch divergency, and configuring CI workflow checks.
+- **Unified Process / planning:** How to align RADIT effort allocations across iterations and maintain critical paths.
+- **Working with AI agents under human control:** Using AI to validate model consistency and check traceability between functional requirements and use cases.
+- **Teamwork and coordination:** Collaborating closely with the planning team to ensure constraints and availability tables aligned.
+
+### 3.6 What I would do differently
+- Scaffold the mock adapter interfaces in code earlier in Elaboration so backend test suites could link against them sooner.
+
+### 3.7 Self-grade of my contribution
+**9.0 / 10** — Authored the entire server use case model, defined planning constraints and release calendars, specified external adapter architectures, and ensured Git Flow compliance.
+
+---
+
+## 4. Beyzanur Balota — Git expert
+
+### 4.1 Role and responsibilities
+Git expert, data modeling, and planning analyst. I was responsible for drafting the team constraints, authoring the full Team Availability and capacity model (calculating the 66 person-hours/week capacity and blackout dates), defining the project Risk Matrix, and validating the Unified Process phase allocations for Theoretical Assignment 1.
+
+### 4.2 Contributions (with evidence)
+| Area | What I did | Evidence |
+|---|---|---|
+| Team Availability | Authored §3 Team Availability table (66 h/week aggregate, exam & travel blackout dates) | [Planification Wiki §3](https://github.com/hatimbenayad/2026-ISO2-A.05/wiki/Planification) |
+| Constraints Formulation | Co-authored constraints C01–C18 on GitHub Wiki and project plan | [Issue #18](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/18), [Issue #31](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/31) |
+| Risk Management | Formulated §12 Risk Matrix identifying risks R01–R05 with concrete mitigations | [Planification Wiki §12](https://github.com/hatimbenayad/2026-ISO2-A.05/wiki/Planification) |
+| Assumptions Validation | Reviewed and confirmed assumptions A01–A09 (tooling costs, human rates, licensing) | `fixeddecisions.md`, [DECISIONS.md] |
+| Deliverable 1 Audit | Audited RADIT calculations to ensure Santa Tecla zero-hour compliance (D-016) | `THEORY_ASSIGNMENT_1_REPORT_REVISED.md` |
+
+### 4.3 What went well
+- Establishing individual availability limits early prevented the team from over-committing during heavy midterm exam weeks (Nov 18–21).
+- The risk mitigation strategy for AI interface drift provided clear guidelines for our peer review checklist.
+
+### 4.4 What went wrong or was difficult
+- Distinguishing between calendar days and working days required recalculating iteration capacity to ensure iteration deadlines remained mathematically feasible.
+- Synchronizing changes between Markdown draft files and the live GitHub Wiki required careful manual tracking.
+
+### 4.5 What I learned
+- **Software configuration management:** How documentation artifacts (Wiki, Markdown) must be governed with the same rigor as source code.
+- **Unified Process / planning:** The mathematical relationship between team velocity, availability constraints, and iteration scope.
+- **Working with AI agents under human control:** AI models tend to produce over-optimistic project schedules; human validation is essential to enforce realistic constraints.
+- **Teamwork and coordination:** The importance of transparent communication regarding academic deadlines and exam conflicts.
+
+### 4.6 What I would do differently
+- Create a visual Gantt chart earlier in Inception to help team members visualize individual capacity deductions.
+
+### 4.7 Self-grade of my contribution
+**8.5 / 10** — Authored the complete team availability and capacity model, established the project risk matrix, co-authored core planning constraints, and ensured academic compliance.
+
+---
+
+## 5. Mina Özdoğan — Maven expert
+
+### 5.1 Role and responsibilities
+Maven expert, analysis, and architecture lead. I analyzed the Patient actor functional requirements (`RF01–RF09`), authored the Patient client use case diagram, assembled the master `GeneralClientDiagram.vpp`, resolved the central Physician–Patient actor generalization (Issue #28), and verified cross-platform Maven Wrapper execution.
+
+### 5.2 Contributions (with evidence)
+| Area | What I did | Evidence |
+|---|---|---|
+| Patient Use Cases | Analyzed RF01–RF09 and authored Patient client use case diagram | [PR #20](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/20), [Issue #7](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/7), `docs/diagrams/use-cases/client/patient/` |
+| Master Diagram Assembly | Assembled master `GeneralClientDiagram.vpp` consolidating all 4 actor packages | [PR #54](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/54), `docs/diagrams/GeneralClientDiagram.png` |
+| Actor Generalization | Modeled Physician specializing Patient (`Physician ──▷ Patient`) resolving Issue #28 | [PR #51](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/51), [Issue #28](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/28) |
+| Maven Wrapper Tooling | Tested multi-platform Maven build and verified `mvnw` execution across OS environments | [PR #53](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/53), `.mvn/wrapper/` |
+| Peer Review | Conducted peer reviews of Administrative and Physician use case models | [PR #19], [PR #21] |
+
+### 5.3 What went well
+- Applying UML actor generalization (`Physician ──▷ Patient`) eliminated redundant use case duplication across the client model.
+- The Maven Wrapper setup ensured all team members could build and test the project without local Maven version mismatches.
+
+### 5.4 What went wrong or was difficult
+- Consolidating four independently created `.vpp` models into one master diagram caused connector overlapping that required manual tidying.
+- Balancing patient appointment management use cases against administrative scheduling workflows required iterative boundary definition.
+
+### 5.5 What I learned
+- **Software configuration management:** How the Maven Wrapper guarantees reproducible build environments across developer machines.
+- **Unified Process / planning:** How use case package structuring in Analysis prevents complexity explosions in large systems.
+- **Working with AI agents under human control:** AI assistants help format UML stereotypes and verify package namespaces, but human spatial reasoning is required for clean diagram layouts.
+- **Teamwork and coordination:** The value of collaborative modeling sessions to agree on actor boundaries before individual drafting.
+
+### 5.6 What I would do differently
+- Define standardized Visual Paradigm styling templates (font sizes, box dimensions) before individual modeling begins.
+
+### 5.7 Self-grade of my contribution
+**9.0 / 10** — Authored the patient use case model, assembled the master client diagram, successfully resolved the actor generalization challenge (Issue #28), and validated the Maven build infrastructure.
+
+---
+
+## 6. Ayça Görgülü — Maven expert
+
+### 6.1 Role and responsibilities
+Maven expert, requirements, and testing lead. I was responsible for analyzing the Physician functional requirements (`RF10–RF18`), authoring the Physician client use case diagram, decoupling external system boundaries (removing RIS/PACS from the client tier), writing the official justification table resolving Issue #28, and defining JUnit 6 test case design standards.
+
+### 6.2 Contributions (with evidence)
+| Area | What I did | Evidence |
+|---|---|---|
+| Physician Use Cases | Analyzed RF10–RF18 and authored Physician client use case diagram | [PR #21](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/21), [Issue #8](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/8), `docs/diagrams/use-cases/client/Physician/` |
+| Architectural Refactoring | Removed external RIS/PACS actor from client interface to enforce server boundary | commit `a8be6f2`, [PR #21] |
+| Inheritance Justification | Authored the comprehensive Physician–Patient inheritance justification table | [Issue #28 Comment](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/28#issuecomment) |
+| Test Case Design Standards | Formulated test partition strategies based on Lab S.04.01 (BVA & Equivalence) | `07-junit.md`, `fixeddecisions.md` |
+| Quality Assurance Review | Reviewed and approved master client assembly and generalization integration | [PR #51], [PR #54] |
+
+### 6.3 What went well
+- The inheritance justification table provided definitive evidence for why physicians specialize patients, saving the project from maintaining 9 duplicate use cases.
+- Removing RIS/PACS from the client diagram enforced clean architectural layering early in Inception.
+
+### 6.4 What went wrong or was difficult
+- Reviewing clinical workflows to confirm that physicians only inherit patient rights for their *own* medical appointments required careful reading of the SESCAM specification.
+- Travel constraints during early November required strictly asynchronous coordination.
+
+### 6.5 What I learned
+- **Software configuration management:** How branch naming conventions (`feature/name`) streamline automated PR tracking.
+- **Unified Process / planning:** How black-box test design (Equivalence Partitioning and Boundary Value Analysis) must precede implementation.
+- **Working with AI agents under human control:** AI can rapidly generate test boilerplate, but humans must establish the input partition boundaries and expected outcomes.
+- **Teamwork and coordination:** Effective use of GitHub issue comments to resolve architectural debates with formal evidence.
+
+### 6.6 What I would do differently
+- Author black-box test matrices simultaneously with use case specification tables to accelerate the testing phase.
+
+### 6.7 Self-grade of my contribution
+**9.0 / 10** — Authored the physician use case model, decoupled external client boundaries, wrote the justification table resolving Issue #28, and established JUnit 6 test design standards.
+
+---
+
+## 7. Team-level reflection
+
+### 7.1 Planning: plan vs. reality
+| Planned Milestone | Target Date | Actual Completion | Cause of Deviation | Corrective Action Taken |
+|---|---|---|---|---|
+| Inception Scope & Models (`v0.0.1`) | 08/11/2026 | 08/11/2026 | None — completed on schedule | Work divided concurrently by actor (D-001) |
+| Elaboration Baseline & Mocks (`v0.1.0`) | 13/11/2026 | 13/11/2026 | None — Deliverable 1 submitted | Synchronized PR #52 with report delivery |
+| Construction I Scope (`v0.2.0`) | 22/11/2026 | *Active (In Progress)* | Midterm exams (Nov 18–21) & travel | Scoped It2 to 60h, deferring non-core UCs to post-break (D-016) |
+| Santa Tecla Holiday Break | 23–27/11/2026 | *Scheduled* | University holiday | Strictly 0 billable hours budgeted to prevent burnout |
+| Final QA & Evaluation (`v1.0.0`) | 15/12/2026 | *Scheduled* | N/A | Target final lab deliverable on track |
+
+### 7.2 Use of AI agents
+- **Tasks delegated to AI agents:** Generating Maven POM boilerplate, scaffolding DTO records, generating repetitive unit test assertion patterns (AAA layout), drafting initial LaTeX tables, and cross-checking requirements-to-use-case traceability.
+- **Tasks kept strictly for humans:** System boundary definitions, architectural layer partitioning, clinical domain validation, security and privilege scoping (e.g. physician own-care constraint), test boundary value design, and formal PR approval/merge authority.
+- **Errors or hallucinations caught in review:**
+  - AI proposed implementing SQL databases and JPA entities; human engineers rejected this in favor of in-memory data structures (Decision D-030).
+  - AI generated destructive `DELETE` methods for patient records; human engineers corrected this to non-destructive soft cancellation/deactivation (Decision D-015).
+  - AI initially allowed unrestricted patient operations under `Role.PHYSICIAN`; human engineers restricted this strictly to own personal care (Decision D-018).
+- **Effort comparison:** Traditional unassisted effort was estimated at **770 person-hours** (€19,250); with disciplined AI assistance, planned effort was reduced to **360 person-hours** (€9,060), representing a **53.2% effort savings** while maintaining full human oversight.
+
+### 7.3 Git Flow and Maven in practice
+- **What worked:**
+  - Mandatory branch protection on `develop` and `main` with two-person peer reviews eliminated regressions.
+  - Maven multi-module architecture cleanly decoupled contracts (`common-contracts`) from business logic (`server`) and interfaces (`client`).
+  - Maven Wrapper (`mvnw`) enabled uniform build execution across diverse developer environments (Windows, macOS, Linux).
+- **Problems encountered:**
+  - Visual Paradigm binary files (`.vpp`) caused merge conflicts when multiple members edited the same canvas; solved by assigning one owner per actor diagram.
+  - Git commit attribution confusion when committing from secondary IDE accounts was resolved by re-linking email addresses and updating local git configurations.
+
+### 7.4 Testing and quality
+- **Test strategy and coverage obtained:**
+  - Adopted JUnit 6 Jupiter test architecture with descriptive `@DisplayName`, parameterized testing (`@ParameterizedTest`), and Arrange-Act-Assert structure.
+  - Configured `jacoco-maven-plugin` (0.8.14) in the root POM enforcing a strict quality gate of **≥75% line coverage** and **≥70% branch coverage** on `mvn clean verify`.
+  - Over 85 unit tests currently passing in CI with zero failures.
+- **Quality attributes (ISO/IEC 25010) prioritised:**
+  1. **Functional Suitability:** Strict 1:1 mapping between all 32 SESCAM requirements and system use cases.
+  2. **Reliability:** Non-destructive cancellation and status tracking (D-015) preventing clinical data loss.
+  3. **Maintainability:** Modular Maven architecture, high unit test coverage, and clear interface decoupling.
+
+### 7.5 Main lessons for a future project
+1. **Enforce Automated SQA on Day One:** Setting up automated coverage gates (JaCoCo) and CI workflows early prevents technical debt from accumulating during Construction.
+2. **Modularize Modeling Assets:** Binary UML files (`.vpp`) must be decomposed into independent sub-models by package from the start to prevent integration bottlenecks.
+3. **Spec-Driven AI Governance:** Generative AI is a massive productivity multiplier for implementation and test scaffolding, but only when guided by unambiguous human specifications, rigorous contract definitions, and mandatory peer-review gates.
+
