@@ -1,4 +1,4 @@
-[Meeting 01](Meeting-01)
+- [[Meeting 01|Meeting-01]]
 # Meeting 01 — Initial Project Discussion
 
 ## 1. Meeting details
