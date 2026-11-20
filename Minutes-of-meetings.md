@@ -307,8 +307,8 @@ which ends with Theoretical Assignment 1 on 13/11/2026.
 - Date: 08/11/2026
 - Time: 9:00 pm - 9:30 pm
 - Platform: Microsoft Teams
-- Attendees:  BERKE TAHA ÖZDEMIR, MINA ÖZDOGAN, HATIM BEN AYAD, FELIPE DIONISIO BECERRA SANGEORZAN, BEYZANUR BALOTA.
-- Absents: AYÇA GÖRGÜLÜ
+- Attendees:   MINA ÖZDOGAN, HATIM BEN AYAD, FELIPE DIONISIO BECERRA SANGEORZAN, BEYZANUR BALOTA.
+- Absents: AYÇA GÖRGÜLÜ , BERKE TAHA ÖZDEMIR.
 - Minutes prepared by: HATIM BEN AYAD
 
 ## 2. Meeting objective
