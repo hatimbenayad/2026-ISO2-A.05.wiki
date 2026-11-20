@@ -1,5 +1,5 @@
 - [[Meeting 01|Meeting-01]]
-
+- [[Meeting 02|Meeting-02]]
 
 # Meeting 2 — Clarifications about the use case diagrams
 
