@@ -4,6 +4,7 @@
 > **Repository:** [hatimbenayad/2026-ISO2-A.05](https://github.com/hatimbenayad/2026-ISO2-A.05)  
 > **Course:** Software Engineering II (ISO2) · Academic Year 2026/2027  
 > **Lab Reference:** S.04.02 (Test Report Automation with Maven)  
+> **Audit Status:** Continuous Quality Gate Verification (Iteration 2 — Construction I)
 
 ---
 
