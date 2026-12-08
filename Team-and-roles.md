@@ -6,10 +6,10 @@
 |---          |---|---|
 | Hatim Ben Ayad | Coordinator | Coordinate meetings, follow up on tasks and deadlines, and ensure that project documentation and progress remain aligned with team agreements. |
 | Felipe Dionisio Becerra Sangeorzan | Secretary | Record meeting minutes, document decisions and commitments, and link the minutes to the corresponding issues. |
-| Berke Taha Ozdemir | Git expert | Support Git Flow, branch management, pull requests, merge conflict resolution, and repository configuration. |
+| Berke Taha Özdemir | Git expert | Support Git Flow, branch management, pull requests, merge conflict resolution, and repository configuration. |
 | Beyzanur Balota | Git expert |  Support Git Flow, branch management, pull requests, merge conflict resolution, and repository configuration |
-| Mina Ozdogan | Maven expert | Support Maven configuration, module organization, dependency management, and build troubleshooting. Assist with Git-related tasks when needed. |
-| Aysa Gorgulu | Maven expert | Support Maven configuration, module organization, dependency management, and build troubleshooting. Assist with Git-related tasks when needed. |
+| Mina Özdoğan | Maven expert | Support Maven configuration, module organization, dependency management, and build troubleshooting. Assist with Git-related tasks when needed. |
+| Ayça Görgülü | Maven expert | Support Maven configuration, module organization, dependency management, and build troubleshooting. Assist with Git-related tasks when needed. |
 
 ## Shared responsibilities
 
