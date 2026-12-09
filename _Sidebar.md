@@ -1,5 +1,7 @@
 [[Home]]
 
+[[Testing Part|Home#testing-part]]
+
 [[Team and roles]]
 
 [[Minutes of meetings]]
@@ -10,9 +12,9 @@
 - [[Meeting 05|Meeting-05]]
 - [[Meeting 06|Meeting-06]]
 - [[Meeting 07|Meeting-07]]
-- [[Meeting 08|Meeting-05]]
-- [[Meeting 09|Meeting-06]]
-- [[Meeting 10|Meeting-07]]
+- [[Meeting 08|Meeting-08]]
+- [[Meeting 09|Meeting-09]]
+- [[Meeting 10|Meeting-10]]
 
 [[Requirements and use cases]]
 
@@ -20,6 +22,6 @@
 
 [[Decisions]]
 
-[[Self‐assessment and experience]]
-
 [[Test Reports]]
+
+[[Self‐assessment and experience]]
