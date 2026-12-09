@@ -252,9 +252,10 @@ Maven expert, requirements, and testing lead. I was responsible for analyzing th
 |---|---|---|---|---|
 | Inception Scope & Models (`v0.0.1`) | 08/11/2026 | 08/11/2026 | None — completed on schedule | Work divided concurrently by actor (D-001) |
 | Elaboration Baseline & Mocks (`v0.1.0`) | 13/11/2026 | 13/11/2026 | None — Deliverable 1 submitted | Synchronized PR #52 with report delivery |
-| Construction I Scope (`v0.2.0`) | 22/11/2026 | *Active (In Progress)* | Midterm exams (Nov 18–21) & travel | Scoped It2 to 60h, deferring non-core UCs to post-break (D-016) |
-| Santa Tecla Holiday Break | 23–27/11/2026 | *Scheduled* | University holiday | Strictly 0 billable hours budgeted to prevent burnout |
-| Final QA & Evaluation (`v1.0.0`) | 15/12/2026 | *Scheduled* | N/A | Target final lab deliverable on track |
+| Construction I Scope (`v0.2.0`) | 22/11/2026 | 24/11/2026 (Released) | Midterm exams (Nov 18–21) & travel | Scoped It2 to 60h, deferring non-core UCs to It3 (D-016) |
+| Santa Tecla Holiday Break | 23–27/11/2026 | 27/11/2026 (Completed) | University holiday | Strictly 0 billable hours budgeted to prevent burnout |
+| Construction II Scope (`v0.3.0`) | 08/12/2026 | *Active (~95% Complete)* | CU30–CU32 UI & audit tests in final PRs | Resolving PR #206, `#163`, and `#164` before `v0.3.0` tag |
+| Final QA & Evaluation (`v1.0.0`) | 15/12/2026 | *Scheduled* | N/A | Target final lab deliverable & Delivery 2 ZIP on track |
 
 ### 7.2 Use of AI agents
 - **Tasks delegated to AI agents:** Generating Maven POM boilerplate, scaffolding DTO records, generating repetitive unit test assertion patterns (AAA layout), drafting initial LaTeX tables, and cross-checking requirements-to-use-case traceability.
@@ -278,7 +279,7 @@ Maven expert, requirements, and testing lead. I was responsible for analyzing th
 - **Test strategy and coverage obtained:**
   - Adopted JUnit 6 Jupiter test architecture with descriptive `@DisplayName`, parameterized testing (`@ParameterizedTest`), and Arrange-Act-Assert structure.
   - Configured `jacoco-maven-plugin` (0.8.14) in the root POM enforcing a strict quality gate of **≥75% line coverage** and **≥70% branch coverage** on `mvn clean verify`.
-  - Over 85 unit tests currently passing in CI with zero failures.
+  - **757 JUnit 6 unit tests** currently passing in headless CI across all 3 modules with zero failures (`88.57%`–`98.81%` line coverage, `89.11%`–`93.69%` branch coverage).
 - **Quality attributes (ISO/IEC 25010) prioritised:**
   1. **Functional Suitability:** Strict 1:1 mapping between all 32 SESCAM requirements and system use cases.
   2. **Reliability:** Non-destructive cancellation and status tracking (D-015) preventing clinical data loss.
