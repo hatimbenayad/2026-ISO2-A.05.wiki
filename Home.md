@@ -23,17 +23,17 @@ development evidence.
 
 ## Current progress
 
-Last updated: 09 December 2026
+Last updated: 12 December 2026
 
 | Area | Current position |
 |---|---|
-| Repository and workflow | Git Flow enforced on `develop` and `main`; `85` PRs merged; Releases `v0.0.1`, `v0.1.0`, and `v0.2.0` published (`v0.3.0` & `v1.0.0` pending). |
-| Project documentation | Wiki structure, Meeting Minutes (`01–10`), `DECISIONS.md` (`D-001`–`D-022`), issue templates, and project board active. |
+| Repository and workflow | Git Flow enforced on `develop` and `main`; Releases `v0.0.1`, `v0.1.0`, `v0.2.0`, and **`v0.3.0`** published (`v1.0.0` pending). |
+| Project documentation | Wiki structure, Meeting Minutes (`01–10`), `DECISIONS.md`, issue templates, and `it4-Transition` board active. |
 | Requirements & Use Cases | `RF01–RF32` and `CU01–CU32` mapped across 4 human roles and 4 external actors (`E01–E04`). |
-| Analysis & Design | BCE communication diagrams (`CU01–CU32`) and component design models published in `docs/diagrams/`. |
-| Implementation | `common-contracts`, `server`, and `client` implemented for `CU01–CU29` + `CU30–CU32` server (`#162` client UI in final PR). |
-| Testing & Quality Gate | **757 JUnit 6 tests** passing across `105` suites; JaCoCo line coverage **88.57% – 98.81%** (exceeding the $\ge 75\%$ line / $\ge 70\%$ branch gates). |
-| Delivery 2 (Testing Part) | All 3 Maven repositories (`develop`) and all 3 Theory PDFs completed; Step 3 JUnit suites on `hotfix` in progress (`Testing-P2` PR #6 merged). |
+| Analysis & Design | All BCE communication diagrams (`CU01–CU32`) and `It1`/`It2`/`It3` component design diagrams completed. |
+| Implementation | `common-contracts`, `server`, and `client` implemented across all `CU01–CU32` and tagged in `v0.3.0`. |
+| Testing & Quality Gate | **833 JUnit 6 tests** passing across `112` suites; JaCoCo line coverage **88.57% – 98.81%** (exceeding $\ge 75\%$ line / $\ge 70\%$ branch gates). |
+| Delivery 2 (Testing Part) | All 3 Maven repos (`develop` & `hotfix`) and all 3 Theory PDFs **completed & verified** (`84`, `120`, and `31` tests; `96.88%–100%` line coverage). |
 
 ## Testing Part
 

@@ -77,6 +77,25 @@ target/staging/
 
 > **Note:** As specified in Lab S.04.02 (Slide 13), do not open `target/site/index.html` directly, as relative module links are only resolved inside `target/staging/`.
 
+### Staged Report Screenshots (`v0.3.0` / `0.4.0-SNAPSHOT` — Verified 12/12/2026)
+
+#### Unified Staging Portal (`target/staging/index.html`)
+![Maven Site Staging Portal](images/01-staging-home.png)
+
+#### Surefire Test Execution Reports (`833` Tests · `0` Failures · `0` Errors · `0` Skipped)
+| Module | Surefire Report (`surefire-report.html`) |
+| :--- | :--- |
+| **`common-contracts` (90 tests)** | ![common-contracts Surefire](images/05-common-contracts-surefire.png) |
+| **`server` (612 tests)** | ![server Surefire](images/06-server-surefire.png) |
+| **`client` (131 tests)** | ![client Surefire](images/07-client-surefire.png) |
+
+#### JaCoCo Coverage Reports (`jacoco/index.html` — Gate $\ge 75\%$ Line / $\ge 70\%$ Branch)
+| Module | JaCoCo Coverage Report |
+| :--- | :--- |
+| **`common-contracts` (88.57% line · 91.86% branch)** | ![common-contracts JaCoCo](images/02-common-contracts-jacoco.png) |
+| **`server` (98.81% line · 93.81% branch)** | ![server JaCoCo](images/03-server-jacoco.png) |
+| **`client` (95.38% line · 89.46% branch)** | ![client JaCoCo](images/04-client-jacoco.png) |
+
 ---
 
 ## 5. Failed Test Incidents & Bug Tracking
