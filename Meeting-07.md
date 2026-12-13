@@ -40,7 +40,7 @@ and the implementation tasks that are still open.
 
 - Status: Resolved.
 - Answer / conclusion: The coverage gate, the server design class diagram and the order test suite are merged, and the communication diagrams and the test report configuration are in review. What is left is the order service, the Swing client, the diagnostic report service, the mock PACS and EHR adapters, the PACS and report tests, the client design diagram, and the final check before tagging v0.2.0.
-- Related issues: https://github.com/hatimbenayad/2026-ISO2-A.05/pull/80, https://github.com/hatimbenayad/2026-ISO2-A.05/issues/82, https://github.com/hatimbenayad/2026-ISO2-A.05/issues/83, https://github.com/hatimbenayad/2026-ISO2-A.05/issues/84, https://github.com/hatimbenayad/2026-ISO2-A.05/issues/85
+- Related issues: [PR #80](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/80) (`It2 diagram`), [Issue #71](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/71), [Issue #82](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/82), [Issue #83](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/83), [Issue #84](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/84), [Issue #85](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/85)
 
 ## 5. Decisions made
 - The second delivery is done in three pairs that rotate between coding, test design and JUnit testing, so no pair tests its own code.
