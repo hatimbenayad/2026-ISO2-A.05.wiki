@@ -4,7 +4,7 @@
 > **Repository:** [hatimbenayad/2026-ISO2-A.05](https://github.com/hatimbenayad/2026-ISO2-A.05)  
 > **Course:** Software Engineering II (ISO2) · Academic Year 2026/2027  
 > **Lab Reference:** S.04.02 (Test Report Automation with Maven)  
-> **Audit Status:** Continuous Quality Gate Verification (Iteration 3 — Construction II, `09/12/2026`)
+> **Audit Status:** Release `v0.3.0` Verified (`It4 — Transition`, `12/12/2026`)
 
 ---
 
@@ -29,23 +29,24 @@ This table is updated in every iteration to demonstrate continuous testing quali
 | **13/11/2026** | **It1 — Elaboration (`v0.1.0`)** | [`ce341aa`](https://github.com/hatimbenayad/2026-ISO2-A.05/commit/ce341aa) (PR #52) | `common-contracts`<br>`server`<br>`client` | 55<br>29<br>1 | 0<br>0<br>0 | 0<br>0<br>0 | 85.1%<br>98.7%<br>0.0% | 88.9%<br>97.6%<br>0.0% | **PASSED** |
 | **20/11/2026** | **It2 — Construction I (Mid-Sprint)** | [`7c6b745`](https://github.com/hatimbenayad/2026-ISO2-A.05/commit/7c6b745) (PR #79, #80) | `common-contracts`<br>`server`<br>`client` | 56<br>29<br>1 | 0<br>0<br>0 | 0<br>0<br>0 | 85.4%<br>98.7%<br>0.0% | 88.9%<br>97.6%<br>0.0% | **PASSED** |
 | **24/11/2026** | **It2 — Construction I (Release `v0.2.0`)** | [`v0.2.0`](https://github.com/hatimbenayad/2026-ISO2-A.05/releases/tag/v0.2.0) (PR #118) | `common-contracts`<br>`server`<br>`client` | All It2 Suites | 0 | 0 | $\ge 75.0\%$ | $\ge 70.0\%$ | **RELEASED** |
-| **09/12/2026** | **It3 — Construction II (`develop`)** | [`4a69673`](https://github.com/hatimbenayad/2026-ISO2-A.05/commit/4a69673) (PR #205) | `common-contracts`<br>`server`<br>`client` | 90<br>557<br>110 | 0<br>0<br>0 | 0<br>0<br>0 | **88.57%**<br>**98.81%**<br>**94.83%** | **91.86%**<br>**93.69%**<br>**89.11%** | **PASSED** |
-| **15/12/2026** | **It4 — Transition (Final `v1.0.0`)** | Final Submission 2 | All Modules | 757+ | 0 | 0 | $\ge 80.0\%$ | $\ge 75.0\%$ | *TARGET* |
+| **11/12/2026** | **It3 — Construction II (Release `v0.3.0`)** | [`8fbe24e`](https://github.com/hatimbenayad/2026-ISO2-A.05/releases/tag/v0.3.0) (PR #215) | `common-contracts`<br>`server`<br>`client` | 90<br>612<br>131 | 0<br>0<br>0 | 0<br>0<br>0 | **88.57%**<br>**98.81%**<br>**95.38%** | **91.86%**<br>**93.81%**<br>**89.46%** | **RELEASED** |
+| **15/12/2026** | **It4 — Transition (Final `v1.0.0`)** | Final Submission 2 | All Modules | 833+ | 0 | 0 | $\ge 80.0\%$ | $\ge 75.0\%$ | *TARGET* |
 
 ---
 
-## 3. Current Test Execution Summary (As of 09/12/2026 on `develop`)
+## 3. Current Test Execution Summary (As of `v0.3.0` Release — 11/12/2026)
 
-* **Total Tests Executed:** **757 tests** across **105 test suites**
+* **Total Tests Executed:** **833 tests** across **112 test suites**
   * `common-contracts`: **90 tests** across 18 suites (Domain entities, DTOs, access roles, admissions, appointments, billing, admin/audit contracts).
-  * `server`: **557 tests** across 71 suites (`PatientRegistryService`, `ExaminationOrderService`, `DiagnosticReportService`, `AppointmentService`, `AdmissionsService`, `BillingService`, `AuditLogService`, mock adapters).
-  * `client`: **110 tests** across 16 suites (`MultiRoleNavigationContainer`, `PhysicianWorkspacePanel`, `BillingWorkspacePanel`, `AdmissionsWorkspacePanel`, `ClinicalHistoryPanel`, `PdfExportViewerPanel`, `SystemAdminWorkspacePanel`).
-* **Failures / Errors:** **0 Failures · 0 Errors · 0 Skipped** (100% Success Rate in headless CI).
-* **Execution Time:** ~11.1 seconds total.
-* **Live Coverage Breakdown (Verified via JaCoCo CSV):**
+  * `server`: **612 tests** across 76 suites (`PatientRegistryService`, `ExaminationOrderService`, `DiagnosticReportService`, `AppointmentService`, `AdmissionsService`, `BillingService`, `AdminService`, `AuditLogService`, mock adapters).
+  * `client`: **131 tests** across 18 suites (`MultiRoleNavigationContainer`, `PhysicianWorkspacePanel`, `BillingWorkspacePanel`, `AdmissionsWorkspacePanel`, `PatientAppointmentPanel`, `ClinicalHistoryPanel`, `PdfExportViewerPanel`, `SystemAdminWorkspacePanel`, `AuditDashboardPanel`).
+* **Failures / Errors:** **0 Failures · 0 Errors · 0 Skipped** (100% Success Rate).
+* **Execution Time:** ~19.3 seconds total (`mvn clean verify`).
+* **Live Coverage Breakdown (Verified via JaCoCo CSV on `0.3.0`):**
   * `common-contracts`: **88.57% Line Coverage** (`403 / 455` lines) · **91.86% Branch Coverage** (`79 / 86` branches).
-  * `server`: **98.81% Line Coverage** (`1,829 / 1,851` lines) · **93.69% Branch Coverage** (`727 / 776` branches).
-  * `client`: **94.83% Line Coverage** (`1,468 / 1,548` lines) · **89.11% Branch Coverage** (`319 / 358` branches).
+  * `server`: **98.81% Line Coverage** (`1,829 / 1,851` lines) · **93.81% Branch Coverage** (`728 / 776` branches).
+  * `client`: **95.38% Line Coverage** (`1,630 / 1,709` lines) · **89.46% Branch Coverage** (`365 / 408` branches).
+  * **Overall Bundle:** **96.19% Line Coverage** (`3,862 / 4,015`) · **92.28% Branch Coverage** (`1,172 / 1,270`).
 * **Quality Gate Verdict:** All three modules exceed the course requirement ($\ge 75\%$ line, $\ge 70\%$ branch).
 
 ---
@@ -64,13 +65,13 @@ mvn clean install site site:stage
 target/staging/
 ├── index.html                    <-- OPEN THIS FILE (Unified portal)
 ├── common-contracts/
-│   ├── surefire.html             <-- Detailed JUnit test execution report
+│   ├── surefire-report.html      <-- Detailed JUnit test execution report
 │   └── jacoco/index.html         <-- Submodule coverage report
 ├── server/
-│   ├── surefire.html
+│   ├── surefire-report.html
 │   └── jacoco/index.html
 └── client/
-    ├── surefire.html
+    ├── surefire-report.html
     └── jacoco/index.html
 ```
 
@@ -102,7 +103,7 @@ target/staging/
 ### Branching & Quality Gates in Testing Repositories
 * **Program Implementation:** Developed on branch `develop` (completed for P1, P2, and P3).
 * **Test Design Reports:** Theory PDFs (TW.02.01 Questions 1–10) completed for P1, P2, and P3.
-* **JUnit Test Suites:** Implemented on a dedicated branch named **`hotfix`** branched off `develop` (`Testing-P2` PR #6 merged; `Testing-P1` & `Testing-P3` in progress).
+* **JUnit Test Suites (`hotfix`):** **Completed & Verified** across all 3 repositories (`Testing-P1`: **84 tests, 100% line/branch**; `Testing-P2`: **120 tests, 100% line/branch**; `Testing-P3`: **31 tests, 96.88% line / 100% branch**).
 * **Coverage Gate:** Must achieve at least **$\ge 80\%$ Line Coverage** via JaCoCo (`jacoco:check`).
 * **Synchronization:** All test results and reports are synchronized with each repository's wiki.
 
@@ -120,22 +121,22 @@ In accordance with course guidelines (*Lab S.04.02 Slide 22: "Always log today's
 | **Week 09 (17/11 – 23/11)** | **It2 Construction I & Lab S.04.02** | Parent POM report configuration; Test Reports Wiki published; 3 Testing repositories scaffolded (P1, P2, P3); CU10–CU18 started (#81–#87). | ✅ **86 Tests Passed** |
 | **Week 10 (24/11 – 30/11)** | **Release `v0.2.0` Quality Gate** | Swing UI order entry, diagnostic report services, and mock adapters merged; JaCoCo gate verified; Release `v0.2.0` tagged. | ✅ **Released `v0.2.0`** |
 | **Week 11 (01/12 – 07/12)** | **It3 Construction II** | Patient portal, appointments, admissions (`CU20–CU23`), billing, notifications, and audit services (`CU30–CU32` server) merged. | ✅ **757 Tests Passed** |
-| **Week 12 (08/12 – 15/12)** | **Final Submission & Transition** | Finish `#162–#164` (`v0.3.0`), Delivery 2 `hotfix` JUnit suites + Moodle ZIP (3 PDFs), and Final `v1.0.0` release. | 🎯 **Target Deadline: 15/12** |
+| **Week 12 (08/12 – 15/12)** | **It3 Release & Transition (`v0.3.0`)** | Admissions (`CU20–CU23`), Billing (`CU24–CU26`), SysAdmin (`CU27–CU29`), Audit (`CU30–CU32`), `It3` design & `v0.3.0` (`#215`); Delivery 2 `hotfix` suites; Lab S.04.02 site (`#218`). | ✅ **833 Tests Passed (`v0.3.0`)** |
 
 ---
 
-### 7.2 Cumulative Hours Worked by Team Member (Week 09 Baseline Snapshot)
-Total individual target commitment: **60.0 hours / member** (360.0 hours total project capacity). *(Sync final hours from the updated Excel workbook before Dec 15.)*
+### 7.2 Cumulative Hours Worked by Team Member (Final 12-Week Semester Actuals)
+Total individual target commitment: **60.0 hours / member** (**360.0 hours** total project capacity, 100.0% logged in [`docs/management/Time_Tracking_ISO2_A05.xlsx`](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/management/Time_Tracking_ISO2_A05.xlsx)).
 
 | Team Member | GitHub Handle | Primary Assigned Role | Logged Hours | % Quota Completed | Remaining Hours | Active Responsibility Focus |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- |
-| **Hatim Ben Ayad** | `@hatimbenayad` | Project Coordinator & QA Lead | **42.0 h** | 70.0% | 18.0 h | Coordination, Wiki & Quality Gates, Delivery 2 P3 PDF & P2 `hotfix` |
-| **Felipe Dionisio** | `@Felipe-Dionisio` | Software Architect & Server Lead | **40.0 h** | 66.7% | 20.0 h | Component design class diagrams, interface contracts, Server Lead |
-| **Mina Özdoğan** | `@minaOZ` | Maven Expert & Physician Lead | **38.0 h** | 63.3% | 22.0 h | BCE communication diagrams, mock external adapters, Delivery 2 P1 PDF |
-| **Ayça Görgülü** | `@aycagorgulu0` | Maven Expert & Patient Lead | **37.0 h** | 61.7% | 23.0 h | BCE communication diagrams, DiagnosticReportService, Delivery 2 P1 PDF |
-| **Berke Taha Özdemir** | `@berquepica` | Developer & Client UI Engineer | **35.5 h** | 59.2% | 24.5 h | Desktop Swing UI, server implementation, Delivery 2 P2 PDF & P1 `hotfix` |
-| **Beyza Nur Balota** | `@beyzabalota1` | Developer & Backend Engineer | **35.0 h** | 58.3% | 25.0 h | Backend services, concurrency, Delivery 2 P2 PDF & P1 `hotfix` |
-| **Team Total** | *All 6 Members* | *Group A.05 Roster* | **227.5 h** | **63.2%** | **132.5 h** | **60 Work Packages Logged (Healthy Semester Pace)** |
+| **Hatim Ben Ayad** | `@hatimbenayad` | Project Coordinator & QA Lead | **60.0 h** | 100.0% | 0.0 h | Coordination, Admissions (`CU19–CU23`), Releases (`v0.1.0–v0.3.0`), P3 PDF & P2 `hotfix` |
+| **Felipe Dionisio** | `@Felipe-Dionisio` | Software Architect & Server Lead | **60.0 h** | 100.0% | 0.0 h | `It1/It2/It3` Server design, Audit & Adapters (`CU30–CU32`), P1 code & P2 `hotfix` |
+| **Mina Özdoğan** | `@minaOZ` | Maven Expert & SysAdmin Lead | **60.0 h** | 100.0% | 0.0 h | BCE diagrams, `E02/E04` mocks, SysAdmin (`CU27–CU29`), P1 PDF, P2 code & P3 `hotfix` |
+| **Ayça Görgülü** | `@aycagorgulu0` | Maven Expert & Billing Lead | **60.0 h** | 100.0% | 0.0 h | BCE diagrams (`CU14–CU17`), Reports & Billing (`CU24–CU26`), P1 PDF, P2 code & P3 `hotfix` |
+| **Berke Taha Özdemir** | `@berquepica` | Git Expert & Client UI Engineer | **60.0 h** | 100.0% | 0.0 h | `It2/It3` Client design, Notifications & Multi-Role UI (`CU05–CU09`), P3 code & P1 `hotfix` |
+| **Beyza Nur Balota** | `@beyzabalota1` | Git Expert & Backend Engineer | **60.0 h** | 100.0% | 0.0 h | Patient Self-Service (`CU01–CU04`), Orders (`CU10–CU12`), P3 code, P2 PDF & P1 `hotfix` |
+| **Team Total** | *All 6 Members* | *Group A.05 Roster* | **360.0 h** | **100.0%** | **0.0 h** | **99 Work Packages Logged (`LOG-001`–`LOG-099`)** |
 
 ---
 
@@ -144,11 +145,11 @@ Demonstrates balanced engineering distribution across the Unified Process discip
 
 | RADIT Discipline | UP Role Equivalent | Hours Dedicated | % of Total Effort | Key Evidence & Deliverables |
 | :--- | :--- | :---: | :---: | :--- |
-| **Requirements** | System Analyst | **25.5 h** | 11.2% | RF01–RF32 specifications, Actor matrix, Traceability matrices |
-| **Analysis** | Software Architect | **45.0 h** | 19.8% | Boundary-Control-Entity (BCE) communication diagrams (#62–#69) |
-| **Design** | System Designer | **24.5 h** | 10.8% | Server Component Design Class Diagram (`It2-server-design.svg`, #72) |
-| **Implementation** | Programmer / Developer | **51.5 h** | 22.6% | PatientRegistryService, ExaminationOrderService, Swing Desktop UI (#81–#85) |
-| **Testing** | Quality Engineer | **48.0 h** | 21.1% | JUnit 6 suites, JaCoCo gates ($\ge 75\%/\ge 70\%$), Black-Box matrices |
-| **Configuration** | SCM / DevOps Engineer | **18.5 h** | 8.1% | 3-Module Maven hierarchy, Git Flow protection, CI workflows, Maven Site |
-| **Management** | Project Coordinator | **14.5 h** | 6.4% | Minutes of meetings, Supervision prep, Time-tracking Excel |
-| **Total Project Effort** | *All Disciplines* | **227.5 h** | **100.0%** | Synchronized with `Time_Tracking_ISO2_A05.xlsx` |
+| **Requirements** | System Analyst | **35.5 h** | 9.9% | RF01–RF32 specifications, Actor matrix, Traceability matrices |
+| **Analysis** | Software Architect | **76.5 h** | 21.3% | Boundary-Control-Entity (BCE) communication diagrams (`CU01–CU32`) |
+| **Design** | System Designer | **42.0 h** | 11.7% | `common-contracts` DTOs (`#165`) and `It1`/`It2`/`It3` Client & Server Class Diagrams |
+| **Implementation** | Programmer / Developer | **81.0 h** | 22.5% | Full `server` & Desktop Swing `client` (`CU01–CU32`) + Delivery 2 implementations |
+| **Testing** | Quality Engineer | **80.0 h** | 22.2% | 833 JUnit 6 tests (`96.19%` line cov), Black-Box EP/BVA specs, Delivery 2 `P1–P3` PDF & `hotfix` suites |
+| **Configuration** | SCM / DevOps Engineer | **18.5 h** | 5.1% | 3-Module Maven hierarchy, Git Flow protection, CI workflows, Maven Site staging |
+| **Management** | Project Coordinator | **26.5 h** | 7.4% | Minutes `01–10`, Releases `v0.0.1–v0.3.0`, Time-tracking Excel, `AI_TOKEN_LOG.md` |
+| **Total Project Effort** | *All Disciplines* | **360.0 h** | **100.0%** | Synchronized with `docs/management/Time_Tracking_ISO2_A05.xlsx` |
