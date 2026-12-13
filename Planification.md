@@ -1,7 +1,7 @@
 # Project Planning
 
-Status: Final Baseline + Delivery Reconciliation (§1–§14)  
-Last updated: 12/12/2026
+Status: Final Baseline + Transition Reconciliation (§1–§14)  
+Last updated: 13/12/2026
 
 ## 1. Planning approach
 
@@ -80,7 +80,11 @@ The team adopts a **Disciplined Unified Process (UP)** combined with **time-boxe
 | **It1** | **Elaboration** | `CU29–CU31` Contracts & Mock Adapters, `CU19` Baseline, `CU27–CU28` Schemas | Root POM, Maven Wrapper, `common-contracts`, `server`, `client` | Multi-module Maven CI (`#42`, `#43`), core POJOs & `CU19` baseline (`#45`), external mock adapters (`#46`), and **Theory Assignment 1** (`v0.1.0`). | Mitigates architectural and integration risks early via executable contracts and JUnit 6.1.3 tests (`C02`, `C17`, `D-017`, `D-019`). |
 | **It2** | **Construction I** | `CU10–CU18` (Physician Orders, Reports, Images & Execution) | `common-contracts`, `server`, `client` | Working order prescribing (`CU10–CU12`), execution recording (`CU16`), diagnostic reports & PACS image retrieval (`CU14–CU15`), incidents (`CU17`), metrics (`CU18`) (**`v0.2.0`**, per `D-020`). | Implements highest-priority physician clinical workflows first to drive scheduling and diagnostics. |
 | **It3** | **Construction II** | `CU01–CU09`, `CU20–CU32` (Consolidated Patient Self-Service, Admissions, Billing, SysAdmin & Audit) | `common-contracts`, `server`, `client` | Consolidated all remaining 23 use cases across 3 RADIT stages (`#119–#164`): slot booking/worklists, tariffs/billing, alerts/PDF, SysAdmin catalogs, audit/backups & adapters (**`v0.3.0`**, per `D-020`). | Consolidated planned Construction II & III ahead of Transition to reach 100% `RF01–RF32` implementation before final QA (`Meeting-09`). |
-| **It4 / ItN** | **Transition** | All (`CU01–CU32` End-to-End Integration, QA & Delivery 2) | All modules & documentation | System integration testing (`833` tests), Lab S.04.02 Maven Site staging, Delivery 2 cross-testing (`P1–P3`), user manual (`README.md`), self-assessments, and **Final Lab Deliverable (`v1.0.0`)**. | Ensures production readiness and fulfills academic evaluation criteria (`A03`, `C09`, `C16`, `C18`). |
+| **It4 / ItN** | **Transition** | All (`CU01–CU32` End-to-End Integration, QA & Delivery 2) | All modules (`common-contracts`, `server`, `client`, `app`) & docs | Desktop launcher & Demo Role Switcher (`#226`), `-Pquality` Checkstyle/SpotBugs/ArchUnit/PITest (`#225`), Javadoc/JXR site staging & `TESTING_PLAN.md` (`#227`), `842` passing tests, Delivery 2 (`P1–P3`), `USER_MANUAL.md`, self-assessments, and **Final Lab Deliverable (`v1.0.0`)**. | Ensures production readiness, strict maintainability, and fulfills all academic evaluation criteria (`A03`, `C09`, `C16`, `C18`, `D-028`, `D-030`). |
+
+> **Plan-vs-Actual Architecture Reconciliation (`D-020`, `D-028`, `D-030`):**
+> - **Release Cadence (`D-028`):** Original planning (`D-020` / §8) sketched a separate Construction III tag (`v0.4.0`). During `It3` execution (`Meeting-09`), all 23 remaining use cases (`CU01–CU09`, `CU20–CU32`) were consolidated into **`v0.3.0`**; `0.4.0-SNAPSHOT` on `develop` therefore serves directly as the Transition working line leading to **`v1.0.0`** without an intermediate `v0.4.0` tag.
+> - **Composition Root (`D-030`):** To provide a runnable shaded JAR (`RadiodiagnosticsDesktopApp`) and multi-module `EndToEndWorkflowTest` without weakening `D-017` (`client` depending solely on `common-contracts`), Transition (`#226`) introduced a thin `app/` wrapper module in root `pom.xml`.
 
 ## 6. Effort estimation assumptions
 - **Estimation method:** Bottom-up analytical estimation across the five **RADIT** disciplines (**R**equirements, **A**nalysis, **D**esign, **I**mplementation, **T**esting), calibrated against Unified Process iteration rules (`A03`, `A04`) and adjusted for AI-assisted acceleration with a conservative anti-optimism buffer (`C15`).
@@ -179,7 +183,9 @@ Total estimated cost with AI: **€9,060**
 | **It2 – Construction I (Physician Orders, Reports & Imaging)** | `CU10–CU18` (Order prescribing, reports, PACS viewing, incidents, metrics) | **`v0.2.0`** *(Released)* | 14/11/2026 | 24/11/2026 | All team (Server & Client feature branches) | Milestone `It2` (`#118`) |
 | **Santa Tecla Academic Break** | *No Lab Session / Holiday Freeze (0 billable hours)* | *N/A* | **23/11/2026** | **27/11/2026** | *None (Academic Holiday per `D-016`)* | `D-016` |
 | **It3 – Construction II (Consolidated Remaining Domains `CU01–CU09`, `CU20–CU32`)** | Patient portal, admissions worklists, tariff billing, SysAdmin catalogs, audit & adapters | **`v0.3.0`** *(Released)* | 28/11/2026 | 11/12/2026 | All team (`#119–#164`, 3 RADIT stages) | `#119`, `#144`, `#151`, `#164` |
-| **It4 – Transition (Final QA, Delivery 2 & Lab Evaluation)** | Maven Site staging (`#218`), `README`/Excel (`#217`), Wiki (`#219`), Delivery 2 (`P1–P3`), **Final Lab Deliverable** | **`v1.0.0`** *(Target)* | 11/12/2026 | **15/12/2026** | `@hatimbenayad` (Release Lead) & All team | `#217–#221` |
+| **It4 – Transition (Final QA, Delivery 2 & Lab Evaluation)** | Decisions (`#224`), `-Pquality` static analysis (`#225`), `app/` launcher & Manual (`#226`), Javadoc/JXR Site & `TESTING_PLAN.md` (`#227`), Wiki (`#219`, `#228`), Delivery 2 (`P1–P3`), **Final Release `v1.0.0`** | **`v1.0.0`** *(Target)* | 11/12/2026 | **15/12/2026** | `@hatimbenayad` (Release Lead) & All team | `#217–#228` |
+
+*Release Note (`D-028`): No separate `v0.4.0` tag is issued on `main`; `v0.3.0` shipped 100% of `CU01–CU32` and `0.4.0-SNAPSHOT` transitions directly to `v1.0.0`.*
 
 Planned project completion date: **15 December 2026**
 
@@ -203,11 +209,13 @@ Planned project completion date: **15 December 2026**
 | 10/11/2026 | Wrapper & domain contracts | PR #52 & PR #53 opened | Cross-OS builds + Elaboration entities | Maven Wrapper & `common-contracts` reviewed (`D-017`, `D-019`) | [Issue #43](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/43) · [Issue #45](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/45) |
 | 24/11/2026 | Construction I baseline (`v0.2.0`) | `CU10–CU18`, mock adapters, Swing UI & Maven Site merged | Midterm exams (`Nov 18–21`) | Aligned SemVer cadence (`D-020`) and tagged **`v0.2.0`** ([PR #118](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/118)) | [Meeting 08](Meeting-08) · [`v0.2.0`](https://github.com/hatimbenayad/2026-ISO2-A.05/releases/tag/v0.2.0) |
 | 11/12/2026 | Consolidated Construction II (`v0.3.0`) | All remaining 23 UCs (`CU01–CU09`, `CU20–CU32`), `It3` design & `833` tests passed | Single-pass 3-stage RADIT plan (`Meeting-09`) | Consolidated planned `It3` + `It4` construction into **`v0.3.0`** ([PR #215](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/215)) | [Issue #164](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/164) · [`v0.3.0`](https://github.com/hatimbenayad/2026-ISO2-A.05/releases/tag/v0.3.0) |
+| 13/12/2026 | Transition QA, Launcher, Site & Docs | `D-028..D-030` logged; `-Pquality` (`80%/75%` JaCoCo + Checkstyle + SpotBugs + PITest), `app/` shaded JAR + E2E tests (`842` tests), Javadoc/JXR site & Wiki updated | Direct `v0.3.0 -> v1.0.0` transition (`D-028`) and `app/` wrapper (`D-030`) | Merged [PR #222](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/222), [PR #229](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/229), [PR #230](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/230), [PR #231](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/231), [PR #232](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/232) | [Issues #217–#228](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/223) |
 
 ## 14. Supporting documents
 
 * Requirements and use cases: [Use case diagrams](https://github.com/hatimbenayad/2026-ISO2-A.05/tree/develop/docs/diagrams/use-cases)
-* Effort estimates: [RADIT Effort Tables (§7–§10)](#7-detailed-use-case-effort-estimates)
+* Effort & time-tracking ledger: [`Time_Tracking_ISO2_A05.xlsx`](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/management/Time_Tracking_ISO2_A05.xlsx) · [`AI_TOKEN_LOG.md`](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/management/AI_TOKEN_LOG.md)
+* Engineering plans & manuals: [`TESTING_PLAN.md`](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/TESTING_PLAN.md) · [`MAINTENANCE_PLAN.md`](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/MAINTENANCE_PLAN.md) · [`USER_MANUAL.md`](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/USER_MANUAL.md)
 * Meeting minutes: [Minutes of meetings](https://github.com/hatimbenayad/2026-ISO2-A.05/wiki/Minutes-of-meetings)
 * Planning decisions: [DECISIONS.md](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/DECISIONS.md)
 * GitHub milestones: [Milestones](https://github.com/hatimbenayad/2026-ISO2-A.05/milestones)

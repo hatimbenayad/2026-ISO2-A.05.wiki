@@ -21,18 +21,24 @@ This wiki is the entry point to our project documentation. It links
 requirements, models, planning, meeting records, decisions, and
 development evidence.
 
+> **Evaluator Quick Links:**
+> - **Desktop User Manual:** [`docs/USER_MANUAL.md`](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/USER_MANUAL.md) (Executable JAR + Live Demo Role Switcher)
+> - **Testing & Maintenance Plans:** [`docs/TESTING_PLAN.md`](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/TESTING_PLAN.md) · [`docs/MAINTENANCE_PLAN.md`](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/MAINTENANCE_PLAN.md)
+> - **Latest Release & Decisions:** [Release `v0.3.0`](https://github.com/hatimbenayad/2026-ISO2-A.05/releases/tag/v0.3.0) · [`DECISIONS.md` (`D-001`–`D-030`)](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/DECISIONS.md)
+> - **Master Traceability & Test Evidence:** [Master RTM (`RF01–RF32`)](Requirements-and-use-cases#6-master-requirements-traceability-matrix-rtm) · [Test Reports & Screenshots](Test-Reports) · [Testing Part (`P1–P3`)](#testing-part)
+
 ## Current progress
 
-Last updated: 12 December 2026
+Last updated: 13 December 2026
 
 | Area | Current position |
 |---|---|
-| Repository and workflow | Git Flow enforced on `develop` and `main`; Releases `v0.0.1`, `v0.1.0`, `v0.2.0`, and **`v0.3.0`** published (`v1.0.0` pending). |
-| Project documentation | Wiki structure, Meeting Minutes (`01–10`), `DECISIONS.md`, issue templates, and `it4-Transition` board active. |
-| Requirements & Use Cases | `RF01–RF32` and `CU01–CU32` mapped across 4 human roles and 4 external actors (`E01–E04`). |
+| Repository and workflow | Git Flow enforced on `develop` and `main`; Releases `v0.0.1`, `v0.1.0`, `v0.2.0`, and **`v0.3.0`** published (`v1.0.0` Transition finalizing). |
+| Project documentation | Wiki structure, Meeting Minutes (`01–10`), `DECISIONS.md` (`D-001–D-030`), `USER_MANUAL.md`, `TESTING_PLAN.md`, `MAINTENANCE_PLAN.md`, and `Time_Tracking_ISO2_A05.xlsx` synced. |
+| Requirements & Use Cases | `RF01–RF32` mapped to `CU01–CU32` across 4 human roles and 4 external actors (`E01–E04`) with `D-029` reconciliation. |
 | Analysis & Design | All BCE communication diagrams (`CU01–CU32`) and `It1`/`It2`/`It3` component design diagrams completed. |
-| Implementation | `common-contracts`, `server`, and `client` implemented across all `CU01–CU32` and tagged in `v0.3.0`. |
-| Testing & Quality Gate | **833 JUnit 6 tests** passing across `112` suites; JaCoCo line coverage **88.57% – 98.81%** (exceeding $\ge 75\%$ line / $\ge 70\%$ branch gates). |
+| Implementation & Launcher | `common-contracts`, `server`, `client`, and `app` (`RadiodiagnosticsDesktopApp`, Demo Role Switcher, shaded JAR) implemented across all `CU01–CU32`. |
+| Testing & Quality Gate | **842 JUnit 6 tests** passing (`0` failures); **95.66%** line / **91.18%** branch coverage (`>= 80%` / `>= 75%` JaCoCo, `0` Checkstyle violations, `0` SpotBugs bugs, ArchUnit + optional PITest + aggregated Javadoc/JXR site). |
 | Delivery 2 (Testing Part) | All 3 Maven repos (`develop` & `hotfix`) and all 3 Theory PDFs **completed & verified** (`84`, `120`, and `31` tests; `96.88%–100%` line coverage). |
 
 ## Testing Part
@@ -78,10 +84,10 @@ See [Test Reports — Section 6 (Testing Part)](Test-Reports#6-testing-part-deli
 ## Repository and work tracking
 
 - [Repository](https://github.com/hatimbenayad/2026-ISO2-A.05)
+- [User Manual (`USER_MANUAL.md`)](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/USER_MANUAL.md)
+- [Testing Plan (`TESTING_PLAN.md`)](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/TESTING_PLAN.md) & [Maintenance Plan (`MAINTENANCE_PLAN.md`)](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/MAINTENANCE_PLAN.md)
 - [Decision log — DECISIONS.md](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/DECISIONS.md)
-- [Issues](https://github.com/hatimbenayad/2026-ISO2-A.05/issues)
-- [Pull requests](https://github.com/hatimbenayad/2026-ISO2-A.05/pulls)
-- [Project boards](https://github.com/hatimbenayad/2026-ISO2-A.05/projects)
+- [Issues](https://github.com/hatimbenayad/2026-ISO2-A.05/issues) · [Pull requests](https://github.com/hatimbenayad/2026-ISO2-A.05/pulls) · [Project boards](https://github.com/hatimbenayad/2026-ISO2-A.05/projects)
 
 ## Team and current assignments
 

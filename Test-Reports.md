@@ -4,19 +4,20 @@
 > **Repository:** [hatimbenayad/2026-ISO2-A.05](https://github.com/hatimbenayad/2026-ISO2-A.05)  
 > **Course:** Software Engineering II (ISO2) · Academic Year 2026/2027  
 > **Lab Reference:** S.04.02 (Test Report Automation with Maven)  
-> **Audit Status:** Release `v0.3.0` Verified (`It4 — Transition`, `12/12/2026`)
+> **Audit Status:** `It4 — Transition` Verified on `develop` (`PR #232` / `13/12/2026`, `v1.0.0` Ready)
 
 ---
 
 ## 1. Quality Gate Objectives & Policy
 
-In accordance with course standards, our testing infrastructure enforces:
+In accordance with course standards, `AGENTS.md`, and [`docs/TESTING_PLAN.md`](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/TESTING_PLAN.md), our testing infrastructure enforces:
 * **Framework:** JUnit 6 Jupiter (`6.1.3`) executed via Maven Surefire Plugin (`3.2.5`).
-* **Coverage Engine:** JaCoCo (`0.8.14`) enforcing strict quality thresholds:
-  * Minimum **$\ge 75\%$ Line / Instruction Coverage** (official course gate).
-  * Minimum **$\ge 70\%$ Branch / Decision Coverage**.
-* **Zero-Bypass Policy:** Builds fail if any unit test fails or if coverage drops below thresholds.
-* **Multi-Module Reporting:** HTML reports are aggregated across `common-contracts`, `server`, and `client` into `target/staging/index.html`.
+* **Coverage Engine:** JaCoCo (`0.8.14`) enforcing strict quality thresholds across every bundle:
+  * Minimum **$\ge 80\%$ Line / Instruction Coverage** (upgraded in `#225` from course $\ge 75\%$ baseline).
+  * Minimum **$\ge 75\%$ Branch / Decision Coverage** (upgraded in `#225` from $\ge 70\%$).
+* **Architecture & Static Analysis Gate (`-Pquality`):** `ArchUnit 1.5.1` boundary tests, `Checkstyle` (`3.6.0` / `10.21.4`), and `SpotBugs` (`4.10.5.0`) requiring `0` violations and `0` bugs, plus optional `PITest` (`1.30.2`) mutation testing via `-Pmutation`.
+* **Zero-Bypass Policy:** Builds fail if any unit test fails, architecture fitness breaks (`D-017`), or coverage drops below thresholds.
+* **Multi-Module Reporting:** HTML reports are aggregated across `common-contracts`, `server`, `client`, and `app` into `target/staging/index.html` (including Javadoc `apidocs/` and JXR `xref/`).
 
 ---
 
@@ -30,24 +31,28 @@ This table is updated in every iteration to demonstrate continuous testing quali
 | **20/11/2026** | **It2 — Construction I (Mid-Sprint)** | [`7c6b745`](https://github.com/hatimbenayad/2026-ISO2-A.05/commit/7c6b745) (PR #79, #80) | `common-contracts`<br>`server`<br>`client` | 56<br>29<br>1 | 0<br>0<br>0 | 0<br>0<br>0 | 85.4%<br>98.7%<br>0.0% | 88.9%<br>97.6%<br>0.0% | **PASSED** |
 | **24/11/2026** | **It2 — Construction I (Release `v0.2.0`)** | [`v0.2.0`](https://github.com/hatimbenayad/2026-ISO2-A.05/releases/tag/v0.2.0) (PR #118) | `common-contracts`<br>`server`<br>`client` | All It2 Suites | 0 | 0 | $\ge 75.0\%$ | $\ge 70.0\%$ | **RELEASED** |
 | **11/12/2026** | **It3 — Construction II (Release `v0.3.0`)** | [`8fbe24e`](https://github.com/hatimbenayad/2026-ISO2-A.05/releases/tag/v0.3.0) (PR #215) | `common-contracts`<br>`server`<br>`client` | 90<br>612<br>131 | 0<br>0<br>0 | 0<br>0<br>0 | **88.57%**<br>**98.81%**<br>**95.38%** | **91.86%**<br>**93.81%**<br>**89.46%** | **RELEASED** |
-| **15/12/2026** | **It4 — Transition (Final `v1.0.0`)** | Final Submission 2 | All Modules | 833+ | 0 | 0 | $\ge 80.0\%$ | $\ge 75.0\%$ | *TARGET* |
+| **13/12/2026** | **It4 — Transition (`0.4.0-SNAPSHOT` / `v1.0.0` Prep)** | [`PR #230–#232`](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/232) | `common-contracts`<br>`server`<br>`client`<br>`app` | 90<br>614<br>133<br>5 | 0<br>0<br>0<br>0 | 0<br>0<br>0<br>0 | **88.74%**<br>**98.81%**<br>**94.42%**<br>**92.36%** | **88.30%**<br>**93.81%**<br>**87.26%**<br>**83.33%** | **PASSED (`-Pquality`)** |
 
 ---
 
-## 3. Current Test Execution Summary (As of `v0.3.0` Release — 11/12/2026)
+## 3. Current Test Execution Summary (Transition Verified on `develop` — 13/12/2026)
 
-* **Total Tests Executed:** **833 tests** across **112 test suites**
-  * `common-contracts`: **90 tests** across 18 suites (Domain entities, DTOs, access roles, admissions, appointments, billing, admin/audit contracts).
-  * `server`: **612 tests** across 76 suites (`PatientRegistryService`, `ExaminationOrderService`, `DiagnosticReportService`, `AppointmentService`, `AdmissionsService`, `BillingService`, `AdminService`, `AuditLogService`, mock adapters).
-  * `client`: **131 tests** across 18 suites (`MultiRoleNavigationContainer`, `PhysicianWorkspacePanel`, `BillingWorkspacePanel`, `AdmissionsWorkspacePanel`, `PatientAppointmentPanel`, `ClinicalHistoryPanel`, `PdfExportViewerPanel`, `SystemAdminWorkspacePanel`, `AuditDashboardPanel`).
-* **Failures / Errors:** **0 Failures · 0 Errors · 0 Skipped** (100% Success Rate).
-* **Execution Time:** ~19.3 seconds total (`mvn clean verify`).
-* **Live Coverage Breakdown (Verified via JaCoCo CSV on `0.3.0`):**
-  * `common-contracts`: **88.57% Line Coverage** (`403 / 455` lines) · **91.86% Branch Coverage** (`79 / 86` branches).
+* **Total Tests Executed (`-Pquality clean verify`):** **842 tests** (`0` failures, `0` errors, `0` skipped):
+  * `common-contracts`: **90 tests** (Domain entities, DTOs, access roles, admissions, appointments, billing, admin/audit contracts).
+  * `server`: **614 tests** (`PatientRegistryService`, `ExaminationOrderService`, `DiagnosticReportService`, `AppointmentService`, `AdmissionsService`, `BillingService`, `UserAccountService`, `ModalityCatalogService`, `ExamTypeCatalogService`, `AuditTrailService`, `BackupService`, `AdapterConfigurationService`, `NotificationHistoryService`, mock adapters, and `ArchitectureFitnessTest`).
+  * `client`: **133 tests** (`MultiRoleNavigationContainer`, `MainWindowFrame`, `PhysicianWorkspacePanel`, `BillingWorkspacePanel`, `AdmissionsWorkspacePanel`, `PatientAppointmentView`, `ClinicalHistoryPanel`, `PdfExportViewerPanel`, `SystemAdminWorkspacePanel`, `AuditDashboardPanel`, and `ClientArchitectureTest`).
+  * `app`: **5 tests** (`EndToEndWorkflowTest` full lifecycle & `D-015`/`D-018` boundaries + `RadiodiagnosticsDesktopAppTest`).
+* **Static Analysis & Mutation Quality Checks:**
+  * **Checkstyle (`3.6.0` / `10.21.4`):** **0 violations** across all modules (`MethodLength <= 120`, `CyclomaticComplexity <= 12`).
+  * **SpotBugs (`4.10.5.0`):** **0 bugs** across all modules (`Max` effort, `Medium` threshold).
+  * **PITest (`-Pmutation`, `common-contracts` spot-check):** **120 / 143 mutants killed (`84%` mutation coverage, `94%` test strength)**.
+* **Live Coverage Breakdown (Verified via JaCoCo CSV on `develop`):**
+  * `common-contracts`: **88.74% Line Coverage** (`410 / 462` lines) · **88.30% Branch Coverage** (`83 / 94` branches).
   * `server`: **98.81% Line Coverage** (`1,829 / 1,851` lines) · **93.81% Branch Coverage** (`728 / 776` branches).
-  * `client`: **95.38% Line Coverage** (`1,630 / 1,709` lines) · **89.46% Branch Coverage** (`365 / 408` branches).
-  * **Overall Bundle:** **96.19% Line Coverage** (`3,862 / 4,015`) · **92.28% Branch Coverage** (`1,172 / 1,270`).
-* **Quality Gate Verdict:** All three modules exceed the course requirement ($\ge 75\%$ line, $\ge 70\%$ branch).
+  * `client`: **94.42% Line Coverage** (`1,641 / 1,738` lines) · **87.26% Branch Coverage** (`363 / 416` branches).
+  * `app`: **92.36% Line Coverage** (`133 / 144` lines) · **83.33% Branch Coverage** (`15 / 18` branches).
+  * **Combined Reactor Bundle:** **95.66% Line Coverage** (`4,013 / 4,195`) · **91.18% Branch Coverage** (`1,189 / 1,304`).
+* **Quality Gate Verdict:** Every module exceeds the hardened `80%` line / `75%` branch threshold (`AGENTS.md` + `#225`).
 
 ---
 
@@ -64,15 +69,20 @@ mvn clean install site site:stage
 ```text
 target/staging/
 ├── index.html                    <-- OPEN THIS FILE (Unified portal)
+├── apidocs/index.html            <-- Aggregated Java 21 Javadoc across all modules
+├── xref/index.html               <-- Aggregated source XRef (linked from Checkstyle)
+├── xref-test/index.html          <-- Aggregated test source XRef
+├── surefire-report.html          <-- Aggregate Surefire report
+├── spotbugs.html                 <-- Aggregate SpotBugs report
 ├── common-contracts/
-│   ├── surefire-report.html      <-- Detailed JUnit test execution report
-│   └── jacoco/index.html         <-- Submodule coverage report
-├── server/
 │   ├── surefire-report.html
-│   └── jacoco/index.html
-└── client/
-    ├── surefire-report.html
-    └── jacoco/index.html
+│   ├── jacoco/index.html
+│   ├── checkstyle.html
+│   ├── spotbugs.html
+│   └── taglist.html
+├── server/                       <-- (surefire-report, jacoco, checkstyle, spotbugs, taglist)
+├── client/                       <-- (surefire-report, jacoco, checkstyle, spotbugs, taglist)
+└── app/                          <-- (surefire-report, jacoco, checkstyle, spotbugs, taglist)
 ```
 
 > **Note:** As specified in Lab S.04.02 (Slide 13), do not open `target/site/index.html` directly, as relative module links are only resolved inside `target/staging/`.
@@ -168,7 +178,17 @@ Demonstrates balanced engineering distribution across the Unified Process discip
 | **Analysis** | Software Architect | **76.5 h** | 21.3% | Boundary-Control-Entity (BCE) communication diagrams (`CU01–CU32`) |
 | **Design** | System Designer | **42.0 h** | 11.7% | `common-contracts` DTOs (`#165`) and `It1`/`It2`/`It3` Client & Server Class Diagrams |
 | **Implementation** | Programmer / Developer | **81.0 h** | 22.5% | Full `server` & Desktop Swing `client` (`CU01–CU32`) + Delivery 2 implementations |
-| **Testing** | Quality Engineer | **80.0 h** | 22.2% | 833 JUnit 6 tests (`96.19%` line cov), Black-Box EP/BVA specs, Delivery 2 `P1–P3` PDF & `hotfix` suites |
-| **Configuration** | SCM / DevOps Engineer | **18.5 h** | 5.1% | 3-Module Maven hierarchy, Git Flow protection, CI workflows, Maven Site staging |
+| **Testing** | Quality Engineer | **80.0 h** | 22.2% | 842 JUnit 6 tests (`95.66%` line / `91.18%` branch cov), Black-Box EP/BVA specs, Delivery 2 `P1–P3` PDF & `hotfix` suites |
+| **Configuration** | SCM / DevOps Engineer | **18.5 h** | 5.1% | 4-Module Maven hierarchy (`app/` wrapper), Git Flow protection, `-Pquality` CI checks, Javadoc/JXR Maven Site staging |
 | **Management** | Project Coordinator | **26.5 h** | 7.4% | Minutes `01–10`, Releases `v0.0.1–v0.3.0`, Time-tracking Excel, `AI_TOKEN_LOG.md` |
 | **Total Project Effort** | *All Disciplines* | **360.0 h** | **100.0%** | Synchronized with `docs/management/Time_Tracking_ISO2_A05.xlsx` |
+
+---
+
+## 8. AI Token Telemetry & HITL Review Summary (`D-024`)
+
+In accordance with Decision `D-024` and `#114`, generative AI assistance across Inception through Transition is tracked in [`docs/management/AI_TOKEN_LOG.md`](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/management/AI_TOKEN_LOG.md) using the project's empirical token model ($\text{Prompts} \times 400 + \text{Context Files} \times 1{,}200 + \text{Generated LOC} \times 25$):
+
+- **Cumulative Estimated Tokens:** **$\approx 894{,}500$ tokens** across Copilot, Gemini CLI, and Claude-assisted engineering sessions (`It0–It4` + Delivery 2).
+- **Human-in-the-Loop (HITL) Review Effort:** **$43.75$ hours** of human specification authoring, architectural validation, and PR verification ($\approx 38\%$ review latency, inside `D-014`'s budgeted `35%–45%` envelope).
+- **Governance Documents:** [`docs/TESTING_PLAN.md`](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/TESTING_PLAN.md) · [`docs/MAINTENANCE_PLAN.md`](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/MAINTENANCE_PLAN.md) · [`docs/management/AI_TOKEN_LOG.md`](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/management/AI_TOKEN_LOG.md)

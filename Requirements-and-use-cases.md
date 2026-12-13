@@ -238,7 +238,7 @@ Responsible member: Berke
 
 ## 6. Master Requirements Traceability Matrix (RTM)
 
-In accordance with ISO/IEC 12207 standards and the Unified Process (UP), this matrix establishes complete bidirectional traceability from customer requirements (`RF01–RF32`) through analysis diagrams, shared contracts (`common-contracts`), implementation classes (`server` / `client`), automated test suites, and delivered releases. *(Note: During `It3` implementation — Issues `#138–#143` — System Administrator `CU27–CU32` IDs were aligned to `CU27` Users/Roles, `CU28` Modalities, `CU29` Exam Catalogue, `CU30` Backups, `CU31` Integrations, and `CU32` Audit Logs while still satisfying every requirement `RF27–RF32`.)*
+In accordance with ISO/IEC 12207 standards and the Unified Process (UP), this matrix establishes complete bidirectional traceability from customer requirements (`RF01–RF32`) through analysis diagrams, shared contracts (`common-contracts`), implementation classes (`server` / `client`), automated test suites, and delivered releases. *(Note: Per Decision **[D-029](Decisions)**, during `It3` implementation — Issues `#138–#143` — System Administrator `CU27–CU32` IDs were aligned to `CU27` Users/Roles, `CU28` Modalities, `CU29` Exam Catalogue, `CU30` Backups, `CU31` Integrations, and `CU32` Audit Logs while satisfying all `RF27–RF32` requirements.)*
 
 | Req ID | Functional Requirement Summary | Actor Scope | Use Case (Analysis) | Communication Diagram (`docs/diagrams/analysis/`) | Design Contract / DTO (`common-contracts`) | Implementation Class (`server` / `client`) | Automated Test Suite (`server` / `client` test) | Delivered Release |
 | :---: | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :---: |
@@ -274,4 +274,26 @@ In accordance with ISO/IEC 12207 standards and the Unified Process (UP), this ma
 | **RF30** | Audit activity (`RF30`) / Backups (`CU30`) | SysAdmin | `CU30` (`#141`), `SCU12` | `CU30-communication.png` | `AuditEntryDto`, `UserDto` | `BackupService`, `AuditTrailService`, `AuditDashboardPanel` | `AuditMetricsBlackBoxTest`, `BackupServiceTest`, `AuditTrailServiceTest` | `v0.3.0` |
 | **RF31** | External SSO/EHR/PACS integrations (`CU31`) | SysAdmin | `CU31` (`#142`), `SCU13` | `CU31-communication.png` | `AdapterEndpointConfigDto` | `AdapterConfigurationService`, `MockEhrAdapter`, `MockPacsAdapter`, `AuditDashboardPanel` | `AuditMetricsBlackBoxTest`, `AdapterConfigurationServiceTest`, `MockEhrAdapterTest`, `MockPacsAdapterTest` | `v0.3.0` |
 | **RF32** | Global statistics & audit logs (`CU32`) | SysAdmin | `CU32` (`#143`), `SCU10` | `CU32-communication.png` | `AuditEntryDto` | `AuditTrailService`, `InMemoryAuditRepository`, `AuditDashboardPanel` | `AuditMetricsBlackBoxTest`, `AuditTrailServiceTest`, `ClientAuditControllerTest`, `AuditDashboardPanelTest` | `v0.3.0` |
+
+---
+
+## 7. Analysis & Design Diagrams Index (`docs/diagrams/`)
+
+All Visual Paradigm editable project sources (`.vpp`) and rendered image exports (`.png` / `.svg` / `.jpg`) are stored inside [`docs/diagrams/`](https://github.com/hatimbenayad/2026-ISO2-A.05/tree/develop/docs/diagrams) on `develop`:
+
+### 7.1 Use-Case & Master Diagrams
+- **Master Client Use-Case Diagram:** [`GeneralClientDiagram.png`](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/diagrams/GeneralClientDiagram.png) · [`GeneralClientDiagram.vpp`](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/diagrams/GeneralClientDiagram.vpp)
+- **Actor & Server Use-Case Diagrams:** [`use-cases/client/`](https://github.com/hatimbenayad/2026-ISO2-A.05/tree/develop/docs/diagrams/use-cases/client) · [`use-cases/server/`](https://github.com/hatimbenayad/2026-ISO2-A.05/tree/develop/docs/diagrams/use-cases/server)
+
+### 7.2 BCE Analysis Communication Diagrams (`CU01–CU32`)
+All 32 use cases have paired `.png` and `.vpp` Boundary-Control-Entity (BCE) communication diagrams in [`docs/diagrams/analysis/`](https://github.com/hatimbenayad/2026-ISO2-A.05/tree/develop/docs/diagrams/analysis):
+- **Patient & Physician (`CU01–CU18`):** `CU01-communication.{png,vpp}` through `CU18-communication.{png,vpp}` (including corrected `CU17-communication.{png,vpp}` via PR `#214`).
+- **Admissions, Billing & SysAdmin (`CU19–CU32`):** `CU19-communication.{png,vpp}` (plus detailed [`design/CU19-register-patient-communication.{png,vpp}`](https://github.com/hatimbenayad/2026-ISO2-A.05/tree/develop/docs/diagrams/design)) through `CU32-communication.{png,vpp}`.
+
+### 7.3 Iteration Component & Class Design Models (`It1`–`It3`)
+| Model | Client / Baseline Design | Server Design | Source PR |
+| :--- | :--- | :--- | :---: |
+| **It1 Baseline (`CU19` & Core)** | [`It1-baseline-design.svg`](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/diagrams/design/It1-baseline-design.svg) · [`.vpp`](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/diagrams/design/It1-baseline-design.vpp) | Included in `It1-baseline-design` | `#52` |
+| **It2 Construction I (`CU10–CU18`)** | [`It2-client-design.png`](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/diagrams/design/It2-client-design.png) · [`.vpp`](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/diagrams/design/It2-client-design.vpp) | [`It2-server-design.svg`](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/diagrams/design/It2-server-design.svg) · [`.vpp`](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/diagrams/design/It2-server-design.vpp) | `#71`, `#72` |
+| **It3 Construction II (`CU01–CU32`)** | [`It3-client-design.png`](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/diagrams/design/It3-client-design.png) · [`.vpp`](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/diagrams/design/It3-client-design.vpp) | [`It3-server-design.svg`](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/diagrams/design/It3-server-design.svg) · [`.vpp`](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/diagrams/design/It3-server-design.vpp) | `#211`, `#213` |
 

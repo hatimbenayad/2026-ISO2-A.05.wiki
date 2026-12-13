@@ -4,9 +4,8 @@ Each team member writes their own section (first person). Contributions are
 backed by evidence in the repository (commits, pull requests, issues, wiki
 pages, minutes) and can be checked in GitHub Insights.
 
-**Status:** Iteration 0–Iteration 3 Baseline (`It4` Transition in progress)  
-**Last updated:** 12/12/2026  
-*(Final individual Construction/Transition reflections to be appended by 15/12/2026.)*
+**Status:** Complete Lifecycle Baseline (`It0–It4` Transition)  
+**Last updated:** 13/12/2026
 
 ---
 
@@ -37,6 +36,8 @@ Team coordinator, SCM manager, and software architect. I initialized and configu
 | Decisions and planning | Maintained `DECISIONS.md` (`D-001` through `D-027`), coordinated `Planification.md` | [DECISIONS.md](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/DECISIONS.md), [Planification](https://github.com/hatimbenayad/2026-ISO2-A.05/wiki/Planification) |
 | Deliverable 1 Lead | Assembled and coordinated Theoretical Assignment 1 report and submission | Submitted on Moodle 13/11/2026 (`It1` `v0.1.0`) |
 | PR Reviews & Merges | Peer-reviewed and merged team pull requests | [PR #1](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/1), [PR #4](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/4), [PR #19](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/19), [PR #20](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/20), [PR #21](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/21), [PR #32](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/32), [PR #33](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/33), [PR #50](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/50), [PR #51](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/51), [PR #54](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/54) |
+| Construction II & Releases (`v0.2.0–v0.3.0`) | Delivered `It3` shared contracts, Admissions workflows (`CU20–CU23`), Swing portability fix, and `v0.2.0`/`v0.3.0` releases | [PR #165](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/165), [PR #195](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/195)–[PR #197](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/197), [PR #209](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/209), [PR #215](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/215)–[PR #216](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/216) |
+| Transition & Delivery 2 (`P1–P3`) | Co-authored `Testing-P1` code, `P3` Theory PDF, `P2` JUnit `hotfix` (`120` tests), plus Transition QA (`-Pquality`), `app/` launcher, Javadoc/JXR site & Wiki | [PR #222](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/222), [PR #229](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/229)–[PR #232](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/232), [`Testing-P1`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P1), [`Testing-P2`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P2), [`Testing-P3`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P3) |
 
 ### 1.3 What went well
 - Setting up branch protection on `develop` and `main` right from Day 1 prevented accidental direct pushes and ensured every contribution went through peer review.
@@ -77,6 +78,8 @@ Team secretary and SQA lead. I was responsible for authoring and maintaining off
 | Analysis & Design Models | Modeled `CU19-register-patient-communication` and `It1-baseline-design` | `docs/diagrams/design/It1-baseline-design.vpp`, `docs/diagrams/analysis/CU19-communication.vpp` |
 | Decisions Log | Created initial `DECISIONS.md` file and maintained iterative entries | [DECISIONS.md](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/DECISIONS.md) |
 | Templates & Requirements | Authored use case issue template and SysAdmin requirements (RF27–RF32) | [PR #4](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/4), [PR #11](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/11), [Issue #10](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/10), [Issue #30](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/30) |
+| Construction II (`CU30–CU32` & Design) | Delivered immutable audit trail, backup service, adapter dashboard, `It3-server-design` UML, and `It2` server architecture | [PR #204](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/204), [PR #206](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/206), [PR #208](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/208), [PR #211](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/211), `docs/testing/it3-audit-metrics-test-design.md` |
+| Delivery 2 (`P1`, `P2`, `P3`) | Co-authored `Testing-P1` `develop` code, `P3` Theory PDF, and `P2` JUnit `hotfix` (`120` tests) | [`Testing-P1`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P1), [`Testing-P2`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P2), [`Testing-P3`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P3) |
 
 ### 2.3 What went well
 - Writing unit tests using `Clock.fixed()` and hand-written fake repositories allowed testing complex clinical validation rules (future dates, duplicate DNI, whitespace trimming) with 100% deterministic reproducibility.
@@ -114,6 +117,8 @@ Git expert and backend integration engineer. I modeled the comprehensive server 
 | Project Constraints | Co-authored system constraints C01–C18 and SCM branching specifications | [Issue #18](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/18), [Issue #31](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/31) |
 | Architecture (Adapters) | Authored specification for simulated external healthcare mock adapters (D-012) | [Issue #46](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/46) |
 | Deliverable 1 Support | Contributed SCM release schedules and RADIT effort tables to Theoretical Report 1 | [Planification](https://github.com/hatimbenayad/2026-ISO2-A.05/wiki/Planification), [DECISIONS.md](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/DECISIONS.md) |
+| Construction II (`CU05–CU09` & UI) | Delivered notifications/PDF/clinical history stack, `MultiRoleNavigationContainer`, `It3-client-design` UML, and `It2` client design | [PR #189](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/189), [PR #190](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/190), [PR #191](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/191), [PR #213](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/213), `docs/testing/it3-notifications-history-test-design.md` |
+| Delivery 2 (`P1`, `P2`, `P3`) | Co-authored `Testing-P3` `develop` code, `P2` Theory PDF, and `P1` JUnit `hotfix` (`84` tests) | [`Testing-P1`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P1), [`Testing-P2`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P2), [`Testing-P3`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P3) |
 
 ### 3.3 What went well
 - Decoupling the 13 server orchestrations from client UI interactions provided clear architectural separation of concerns.
@@ -150,6 +155,8 @@ Git expert, data modeling, and planning analyst. I was responsible for drafting 
 | Risk Management | Formulated §12 Risk Matrix identifying risks R01–R05 with concrete mitigations | [Planification Wiki §12](https://github.com/hatimbenayad/2026-ISO2-A.05/wiki/Planification) |
 | Assumptions Validation | Reviewed and confirmed assumptions A01–A09 (tooling costs, human rates, licensing) | [DECISIONS.md](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/DECISIONS.md), [Planification Wiki §2](https://github.com/hatimbenayad/2026-ISO2-A.05/wiki/Planification) |
 | Deliverable 1 Audit | Audited RADIT calculations to ensure Santa Tecla zero-hour compliance (D-016) | Submitted on Moodle 13/11/2026 |
+| Construction I & II (`CU01–CU04`, `CU10–CU12`) | Delivered order management services/tests and complete patient self-service & own-care RBAC stack (`AppointmentService`, Swing views, EP/BVA suite) | [PR #182](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/182), [PR #183](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/183), [PR #184](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/184), `docs/testing/it3-patient-appointment-test-design.md` |
+| Delivery 2 (`P1`, `P2`, `P3`) | Co-authored `Testing-P3` `develop` code, `P2` Theory PDF, and `P1` JUnit `hotfix` (`84` tests) | [`Testing-P1`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P1), [`Testing-P2`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P2), [`Testing-P3`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P3) |
 
 ### 4.3 What went well
 - Establishing individual availability limits early prevented the team from over-committing during heavy midterm exam weeks (Nov 18–21).
@@ -186,6 +193,8 @@ Maven expert, analysis, and architecture lead. I analyzed the Patient actor func
 | Actor Generalization | Modeled Physician specializing Patient (`Physician ──▷ Patient`) resolving Issue #28 | [PR #51](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/51), [Issue #28](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/28) |
 | Maven Wrapper Tooling | Tested multi-platform Maven build and verified `mvnw` execution across OS environments | [PR #53](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/53), `.mvn/wrapper/` |
 | Peer Review | Conducted peer reviews of Administrative and Physician use case models | [PR #19](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/19), [PR #21](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/21) |
+| Construction I & II (`CU27–CU29`) | Implemented `UserAccountService`, `ModalityCatalogService`, `ExamTypeCatalogService`, SysAdmin Swing console & EP/BVA black-box suite | [PR #199](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/199), [PR #200](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/200), [PR #201](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/201), `docs/testing/it3-admin-management-test-design.md` |
+| Delivery 2 (`P1`, `P2`, `P3`) | Co-authored `Testing-P2` `develop` code, `P1` Theory PDF, and `P3` JUnit `hotfix` (`31` tests) | [`Testing-P1`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P1), [`Testing-P2`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P2), [`Testing-P3`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P3) |
 
 ### 5.3 What went well
 - Applying UML actor generalization (`Physician ──▷ Patient`) eliminated redundant use case duplication across the client model.
@@ -222,6 +231,8 @@ Maven expert, requirements, and testing lead. I was responsible for analyzing th
 | Inheritance Justification | Authored the comprehensive Physician–Patient inheritance justification table | [Issue #28](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/28) |
 | Test Case Design Standards | Formulated test partition strategies based on Lab S.04.01 (BVA & Equivalence) | `docs/testing/`, [DECISIONS.md](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/DECISIONS.md) |
 | Quality Assurance Review | Reviewed and approved master client assembly and generalization integration | [PR #51](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/51), [PR #54](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/54) |
+| Construction I & II (`CU14–CU17`, `CU24–CU26`) | Implemented `DiagnosticReportService`, `BillingService`, tariffs/invoicing Swing views, black-box EP/BVA suite & `CU17`/`CU14` diagram fixes | [PR #198](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/198), [PR #202](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/202), [PR #203](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/203), [PR #210](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/210), [PR #214](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/214) |
+| Delivery 2 (`P1`, `P2`, `P3`) | Co-authored `Testing-P2` `develop` code, `P1` Theory PDF, and `P3` JUnit `hotfix` (`31` tests) | [`Testing-P1`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P1), [`Testing-P2`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P2), [`Testing-P3`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P3) |
 
 ### 6.3 What went well
 - The inheritance justification table provided definitive evidence for why physicians specialize patients, saving the project from maintaining 9 duplicate use cases.
@@ -255,7 +266,7 @@ Maven expert, requirements, and testing lead. I was responsible for analyzing th
 | Construction I Scope (`v0.2.0`) | 22/11/2026 | 24/11/2026 (Released) | Midterm exams (Nov 18–21) & travel | Scoped It2 to 60h, deferring non-core UCs to It3 (D-016) |
 | Santa Tecla Holiday Break | 23–27/11/2026 | 27/11/2026 (Completed) | University holiday | Strictly 0 billable hours budgeted to prevent burnout |
 | Construction II Scope (`v0.3.0`) | 08/12/2026 | 11/12/2026 (Released) | Expanded to cover all 32 UCs (`CU01–CU32`) in 3 stages | Merged all Domain/UI/Testing PRs, `It3` design & `v0.3.0` release ([PR #215](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/215)) |
-| Final QA & Evaluation (`v1.0.0`) | 15/12/2026 | *In Progress (`It4` Transition)* | N/A | Staged Maven Site (`#218`), `README`/Excel (`#217`/PR `#222`), Wiki (`#219`), Delivery 2 ZIP |
+| Final QA & Evaluation (`v1.0.0`) | 15/12/2026 | *Ready (`It4` Transition)* | Consolidated Transition enhancements | Merged `-Pquality` (`#225`), `app/` launcher (`#226`), Javadoc/JXR site & `TESTING_PLAN.md` (`#227`), `README`/Excel (`#222`), Decisions `D-028..D-030` (`#224`), Wiki (`#219`, `#228`), Delivery 2 `P1–P3` |
 
 ### 7.2 Use of AI agents
 - **Tasks delegated to AI agents:** Generating Maven POM boilerplate, scaffolding DTO records, generating repetitive unit test assertion patterns (AAA layout), drafting initial LaTeX tables, and cross-checking requirements-to-use-case traceability.
@@ -278,8 +289,9 @@ Maven expert, requirements, and testing lead. I was responsible for analyzing th
 ### 7.4 Testing and quality
 - **Test strategy and coverage obtained:**
   - Adopted JUnit 6 Jupiter test architecture with descriptive `@DisplayName`, parameterized testing (`@ParameterizedTest`), and Arrange-Act-Assert structure.
-  - Configured `jacoco-maven-plugin` (0.8.14) in the root POM enforcing a strict quality gate of **≥75% line coverage** and **≥70% branch coverage** on `mvn clean verify`.
-  - **833 JUnit 6 unit tests** passing across all 3 modules with zero failures (`88.57%`–`98.81%` line coverage, `89.46%`–`93.81%` branch coverage; **96.19%** overall line / **92.28%** overall branch coverage on `v0.3.0`).
+  - Configured `jacoco-maven-plugin` (0.8.14) in the root POM enforcing a strict quality gate of **≥80% line coverage** and **≥75% branch coverage** on `mvn clean verify` alongside `Checkstyle` (`10.21.4`), `SpotBugs` (`4.10.5.0`), `ArchUnit` (`1.5.1`), and optional `PITest` (`1.30.2`).
+  - **842 JUnit 6 unit & E2E tests** passing across all 4 reactor modules (`common-contracts`, `server`, `client`, `app`) with zero failures (`88.74%`–`98.81%` line coverage, `83.33%`–`93.81%` branch coverage; **95.66%** overall line / **91.18%** overall branch coverage on `develop` ahead of `v1.0.0`).
+  - **Delivery 2 Cross-Testing (`Testing-P1`, `Testing-P2`, `Testing-P3`):** `84` tests (`100%` line/branch) in P1, `120` tests (`100%` line/branch) in P2, and `31` tests (`96.88%` line / `100%` branch) in P3.
 - **Quality attributes (ISO/IEC 25010) prioritised:**
   1. **Functional Suitability:** Strict 1:1 mapping between all 32 SESCAM requirements and system use cases.
   2. **Reliability:** Non-destructive cancellation and status tracking (D-015) preventing clinical data loss.

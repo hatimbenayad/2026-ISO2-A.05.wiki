@@ -2,14 +2,14 @@
 
 ## Team members
 
-| Member | Role | Main responsibilities |
-|---          |---|---|
-| Hatim Ben Ayad | Coordinator | Coordinate meetings, follow up on tasks and deadlines, and ensure that project documentation and progress remain aligned with team agreements. |
-| Felipe Dionisio Becerra Sangeorzan | Secretary | Record meeting minutes, document decisions and commitments, and link the minutes to the corresponding issues. |
-| Berke Taha Özdemir | Git expert | Support Git Flow, branch management, pull requests, merge conflict resolution, and repository configuration. |
-| Beyza Nur Balota | Git expert | Support Git Flow, branch management, pull requests, merge conflict resolution, and repository configuration. |
-| Mina Özdoğan | Maven expert | Support Maven configuration, module organization, dependency management, and build troubleshooting. Assist with Git-related tasks when needed. |
-| Ayça Görgülü | Maven expert | Support Maven configuration, module organization, dependency management, and build troubleshooting. Assist with Git-related tasks when needed. |
+| Member | GitHub | Role | Main responsibilities |
+|---|---|---|---|
+| Hatim Ben Ayad | [@hatimbenayad](https://github.com/hatimbenayad) | Coordinator | Coordinate meetings, follow up on tasks and deadlines, manage releases/Wiki, and ensure project documentation remains aligned with team agreements. |
+| Felipe Dionisio Becerra Sangeorzan | [@Felipe-Dionisio](https://github.com/Felipe-Dionisio) | Secretary | Record meeting minutes, document decisions and commitments, lead `server` architecture & audit/integration services, and link minutes to issues. |
+| Berke Taha Özdemir | [@berquepica](https://github.com/berquepica) | Git expert | Support Git Flow, branch management, pull requests, release planning, client UI architecture, and repository configuration. |
+| Beyza Nur Balota | [@beyzabalota1](https://github.com/beyzabalota1) | Git expert | Support Git Flow, branch management, constraints/availability tracking, patient/order workflows, and repository configuration. |
+| Mina Özdoğan | [@minaOZ](https://github.com/minaOZ) | Maven expert | Support Maven configuration, module organization, mock adapters, SysAdmin catalog workflows, and build troubleshooting. |
+| Ayça Görgülü | [@aycagorgulu0](https://github.com/aycagorgulu0) | Maven expert | Support Maven configuration, dependency management, diagnostic reporting/billing workflows, black-box EP/BVA design, and build troubleshooting. |
 
 ## Shared responsibilities
 
@@ -39,3 +39,13 @@ and recorded in the meeting minutes.
 
 Tasks are tracked through GitHub Issues and the project board.
 Role assignments do not replace individual task assignments.
+
+## Delivery 2 pair rotation (Independent Testing)
+
+Under Decision `D-022`, pairs rotate across the three Delivery 2 cross-testing repositories so no developer tests their own implementation:
+
+| Problem | Repository | Step 1 (`develop` Code) | Step 2 (Theory PDF) | Step 3 (`hotfix` JUnit & JaCoCo) |
+|---|---|---|---|---|
+| **P1 — Parking Fee (`ET.02.02`)** | [ISO2-2026-GrupoA05-Testing-P1](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P1) | Pair 1 (`@hatimbenayad` & `@Felipe-Dionisio`) | Pair 2 (`@minaOZ` & `@aycagorgulu0`) | Pair 3 (`@berquepica` & `@beyzabalota1`) |
+| **P2 — Scholarships (`ET.02.03`)** | [ISO2-2026-GrupoA05-Testing-P2](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P2) | Pair 2 (`@minaOZ` & `@aycagorgulu0`) | Pair 3 (`@berquepica` & `@beyzabalota1`) | Pair 1 (`@hatimbenayad` & `@Felipe-Dionisio`) |
+| **P3 — Greenhouse (`ET.02.04`)** | [ISO2-2026-GrupoA05-Testing-P3](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P3) | Pair 3 (`@berquepica` & `@beyzabalota1`) | Pair 1 (`@hatimbenayad` & `@Felipe-Dionisio`) | Pair 2 (`@minaOZ` & `@aycagorgulu0`) |
