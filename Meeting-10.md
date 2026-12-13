@@ -58,7 +58,7 @@ We examined how to document authorization and soft deletion in the communication
 - Answer / conclusion:
   - For D-018: In all patient diagrams (CU01–CU04), the Control Note explicitly specifies: `Before 3, the control verifies that the appointment belongs to the authenticated patient (patientId == session.patientId) per D-018; otherwise flow stops (UNAUTHORIZED_ACCESS)`.
   - For D-015: In cancellation flows (CU04, CU22), the message to the `Appointment` entity is `markCancelled(reason, timestamp)` which sets status to `CANCELLED` and stamps the cancellation audit timestamp, strictly forbidding destructive deletion.
-- Related issues: https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/DECISIONS.md#d-015, https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/DECISIONS.md#d-018
+- Related issues: [DECISIONS.md · D-015](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/DECISIONS.md#d-015--clinical-records-deactivation-and-cancellation-instead-of-destructive-deletion), [DECISIONS.md · D-018](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/DECISIONS.md#d-018--scope-and-clinical-exclusions-of-physicianpatient-actor-generalization)
 
 ## 5. Decisions made
 - PR #165 (`feature/It3-common-contracts-baseline`) is submitted for peer review. Felipe reviews it, because Ayça is travelling.
