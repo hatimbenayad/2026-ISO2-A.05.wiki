@@ -1,13 +1,13 @@
- **Team and roles**
+# Team and roles
 
- Team members
+## Team members
 
 | Member | Role | Main responsibilities |
 |---          |---|---|
 | Hatim Ben Ayad | Coordinator | Coordinate meetings, follow up on tasks and deadlines, and ensure that project documentation and progress remain aligned with team agreements. |
 | Felipe Dionisio Becerra Sangeorzan | Secretary | Record meeting minutes, document decisions and commitments, and link the minutes to the corresponding issues. |
 | Berke Taha Özdemir | Git expert | Support Git Flow, branch management, pull requests, merge conflict resolution, and repository configuration. |
-| Beyzanur Balota | Git expert |  Support Git Flow, branch management, pull requests, merge conflict resolution, and repository configuration |
+| Beyza Nur Balota | Git expert | Support Git Flow, branch management, pull requests, merge conflict resolution, and repository configuration. |
 | Mina Özdoğan | Maven expert | Support Maven configuration, module organization, dependency management, and build troubleshooting. Assist with Git-related tasks when needed. |
 | Ayça Görgülü | Maven expert | Support Maven configuration, module organization, dependency management, and build troubleshooting. Assist with Git-related tasks when needed. |
 
