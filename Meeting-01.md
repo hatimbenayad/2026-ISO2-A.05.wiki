@@ -8,13 +8,13 @@
 - Minutes prepared by: HATIM BEN AYAD
 
 ## 2. Meeting objective
-The main objective of this session is to present the proyect between all the group members and the assigments of rolls.
+The main objective of this session is to present the project between all the group members and the assignment of roles.
 
 ## 3. Topics discussed
 - How Maven will be used to organize the project.
 - Which software to use for creating the use-case diagram.
 - How to represent human actors and external systems, including their interactions with the application.
-- Assigment of the functional requierements to each group member.
+- Assignment of the functional requirements to each group member.
 
 ## 4. Questions raised
 
@@ -49,10 +49,10 @@ The general use case diagram will be created by a selected group member (later o
 
 | Task | Responsible member | Deadline | GitHub Issue |
 |------|--------------------|----------|--------------|
-| Use case diagram of the System administrators functional requierement  | FELIPE DIONISIO BECERRA SANGEORZAN | 27/10/2026 |https://github.com/hatimbenayad/2026-ISO2-A.05/issues/10 |
-| Use case diagram of the Patients functional requierement  | MINA ÖZDOGAN | 27/10/2026  | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/7 |
-| Use case diagram of the Administrative/admissions personnel functional requierement  | HATIM BEN AYAD | 27/10/2026  | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/9 |
-| Use case diagram of the Physicians  functional requierement  | AYÇA GÖRGÜLÜ | 27/10/2026  | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/8 |
+| Use case diagram of the System administrators functional requirement | FELIPE DIONISIO BECERRA SANGEORZAN | 27/10/2026 | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/10 |
+| Use case diagram of the Patients functional requirement | MINA ÖZDOGAN | 27/10/2026 | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/7 |
+| Use case diagram of the Administrative/admissions personnel functional requirement | HATIM BEN AYAD | 27/10/2026 | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/9 |
+| Use case diagram of the Physicians functional requirement | AYÇA GÖRGÜLÜ | 27/10/2026 | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/8 |
 
 
 ## 7. Pending matters
