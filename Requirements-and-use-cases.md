@@ -195,8 +195,8 @@ Responsible member: Felipe
 Coverage: `RF27–RF32` / `CU27–CU32`  
 Status: Merged into `develop` (Issues [#16](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/16), [#30](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/30)).
 
-- Diagram export: [Screenshot_1.png](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/diagrams/use-cases/client/System%20Administrator/Screenshot_1.png)
-- Editable Visual Paradigm project: [diagram.vpp](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/diagrams/use-cases/client/System%20Administrator/diagram.vpp)
+- Diagram export: [sysadmin-use-cases.png](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/diagrams/use-cases/client/System%20Administrator/sysadmin-use-cases.png)
+- Editable Visual Paradigm project: [sysadmin-use-cases.vpp](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/diagrams/use-cases/client/System%20Administrator/sysadmin-use-cases.vpp)
 
 ### 5.2 Server diagram
 Responsible member: Berke
@@ -231,51 +231,47 @@ Responsible member: Berke
 #### 3. SESCAM Radiodiagnostics Server Use-Case Diagram
 ![SESCAM Radiodiagnostics Server Use-Case Diagram](https://github.com/user-attachments/assets/ed50c516-53c4-460f-b8fc-2fcf2a6b303b)
 
-- **Editable Visual Paradigm Source (`.vpp`):** [server-use-case-diagram.zip](https://github.com/user-attachments/files/33927425/server-use-case-diagram.zip)
-- **Readable Diagram Export (`.png`):** [server-use-case-diagram.png](https://github.com/user-attachments/assets/ed50c516-53c4-460f-b8fc-2fcf2a6b303b)
-
-# Master Requirements Traceability Matrix (RTM)
-Target Page in Wiki: Requirements and Use Cases (https://github.com/hatimbenayad/2026-ISO2-A.05/wiki/Requirements-and-use-cases)
-Location to place: At the bottom of the page, under a new header: `## 4. Master Requirements Traceability Matrix (RTM)`
+- **Editable Visual Paradigm Source (`.vpp`):** [server-use-case-diagram.vpp](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/diagrams/use-cases/server/server-use-case-diagram.vpp)
+- **Readable Diagram Export (`.jpg`):** [server-use-case-diagram.jpg](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/diagrams/use-cases/server/server-use-case-diagram.jpg)
 
 ---
 
-## 4. Master Requirements Traceability Matrix (RTM)
+## 6. Master Requirements Traceability Matrix (RTM)
 
-In accordance with ISO/IEC 12207 standards and the Unified Development Process (UDP), this matrix establishes complete bidirectional traceability from customer requirements through analysis models, design contracts, server/client implementation classes, automated test suites, and target product release milestones.
+In accordance with ISO/IEC 12207 standards and the Unified Process (UP), this matrix establishes complete bidirectional traceability from customer requirements (`RF01–RF32`) through analysis diagrams, shared contracts (`common-contracts`), implementation classes (`server` / `client`), automated test suites, and delivered releases. *(Note: During `It3` implementation — Issues `#138–#143` — System Administrator `CU27–CU32` IDs were aligned to `CU27` Users/Roles, `CU28` Modalities, `CU29` Exam Catalogue, `CU30` Backups, `CU31` Integrations, and `CU32` Audit Logs while still satisfying every requirement `RF27–RF32`.)*
 
-| Req ID | Functional Requirement Summary | Actor Scope | Use Case (Analysis) | Communication Diagram | Design Contract / DTO (common-contracts) | Implementation Class (server / client) | Automated Test Suite (server / client test) | Release Target |
-| :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **RF01** | Consult scheduled appointments | Patient | CU01 | `CU01-communication.png` | `AppointmentDTO` | `AppointmentService` | `AppointmentServiceTest` | `v0.1.0` |
-| **RF02** | Confirm scheduled appointments | Patient | CU02 | `CU02-communication.png` | `AppointmentStatusUpdateDTO` | `AppointmentService` | `AppointmentServiceTest` | `v0.1.0` |
-| **RF03** | Request appointment reschedule | Patient | CU03 | `CU03-communication.png` | `RescheduleRequestDTO` | `RescheduleService` | `RescheduleServiceTest` | `v0.2.0` |
-| **RF04** | Cancel scheduled appointments | Patient | CU04 | `CU04-communication.png` | `CancellationDTO` | `AppointmentService` | `AppointmentServiceTest` | `v0.1.0` |
-| **RF05** | Automated notification alerts | Patient | CU05, SCU01 | `CU05-communication.png` | `NotificationDTO` | `NotificationService` | `NotificationServiceTest` | `v0.3.0` |
-| **RF06** | Consult completed procedure history | Patient | CU06 | `CU06-communication.png` | `ClinicalHistoryDTO` | `ClinicalRecordService` | `ClinicalRecordServiceTest` | `v0.2.0` |
-| **RF07** | Submit incident report | Patient | CU07 | `CU07-communication.png` | `IncidentReportDTO` | `IncidentService` | `IncidentServiceTest` | `v0.3.0` |
-| **RF08** | Complete satisfaction surveys | Patient | CU08 | `CU08-communication.png` | `SurveyResponseDTO` | `SurveyService` | `SurveyServiceTest` | `v0.4.0` |
-| **RF09** | Clinical preparation guidelines | Patient | CU09 | `CU09-communication.png` | `GuidelineDTO` | `GuidelineService` | `GuidelineServiceTest` | `v0.2.0` |
-| **RF10** | Order diagnostic procedures | Physician | CU10 | `CU10-communication.png` | `ExaminationOrderCreationRequest` | `ExaminationOrderService` | `ExaminationOrderServiceTest` | `v0.1.0` |
-| **RF11** | Order recurring follow-up procedures | Physician | CU11 | `CU11-communication.png` | `RecurrenceScheduleDTO` | `ExaminationOrderService` | `ExaminationOrderServiceTest` | `v0.2.0` |
-| **RF12** | Track order fulfillment status | Physician | CU12 | `CU12-communication.png` | `ExaminationOrderRequest` | `ExaminationOrderService` | `ExaminationOrderServiceTest` | `v0.2.0` |
-| **RF13** | Consult staff execution schedules | Physician | CU13 | `CU13-communication.png` | `ScheduleQueryDTO` | `ScheduleService` | `ScheduleServiceTest` | `v0.2.0` |
-| **RF14** | Create and edit diagnostic reports | Physician | CU14 | `CU14-communication.png` | `DiagnosticReportDto` | `DiagnosticReportService` | `DiagnosticReportServiceTest` | `v0.3.0` |
-| **RF15** | View PACS medical images | Physician | CU15 | `CU15-communication.png` | `DicomSeriesDto` | `PacsIntegrationService` | `PacsIntegrationServiceTest` | `v0.3.0` |
-| **RF16** | Record procedure execution details | Physician | CU16 | `CU16-communication.png` | `ExecutionLogDTO` | `ProcedureService` | `ProcedureServiceTest` | `v0.3.0` |
-| **RF17** | Document clinical incidents | Physician | CU17 | `CU17-communication.png` | `ClinicalIncidentDto` | `DiagnosticReportService` | `DiagnosticReportServiceTest` | `v0.3.0` |
-| **RF18** | Consult order metrics and SLA | Physician | CU18 | `CU18-communication.png` | `MetricsSummaryDTO` | `AnalyticsService` | `AnalyticsServiceTest` | `v0.4.0` |
-| **RF19** | Patient registration and discharge | Admin | CU19 | `CU19-communication.png` | `PatientDTO` | `PatientService` | `PatientServiceTest` | `v0.1.0` |
-| **RF20** | Slot allocation and booking | Admin | CU20 | `CU20-communication.png` | `BookingConfirmationDTO` | `BookingService` | `BookingServiceTest` | `v0.1.0` |
-| **RF21** | Reschedule appointments | Admin | CU21 | `CU21-communication.png` | `AdminRescheduleDTO` | `BookingService` | `BookingServiceTest` | `v0.2.0` |
-| **RF22** | Cancel appointments | Admin | CU22 | `CU22-communication.png` | `AdminCancelDTO` | `BookingService` | `BookingServiceTest` | `v0.1.0` |
-| **RF23** | Manage medical staff worklists | Admin | CU23 | `CU23-communication.png` | `WorklistAssignmentDTO` | `WorklistService` | `WorklistServiceTest` | `v0.2.0` |
-| **RF24** | Waiting list and triage priorities | Admin | CU24 | `CU24-communication.png` | `TriageQueueDTO` | `WaitingListService` | `WaitingListServiceTest` | `v0.2.0` |
-| **RF25** | Open calendar schedule slots | Admin | CU25 | `CU25-communication.png` | `CalendarTemplateDTO` | `ScheduleService` | `ScheduleServiceTest` | `v0.2.0` |
-| **RF26** | Operational occupancy reports | Admin | CU26 | `CU26-communication.png` | `OccupancyReportDTO` | `ReportingService` | `ReportingServiceTest` | `v0.4.0` |
-| **RF27** | Manage user accounts and roles | SysAdmin | CU27 | `CU27-communication.png` | `UserAccountDTO` | `UserSecurityService` | `UserSecurityServiceTest` | `v0.1.0` |
-| **RF28** | Configure department modalities | SysAdmin | CU28 | `CU28-communication.png` | `ModalityConfigDTO` | `ConfigurationService` | `ConfigurationServiceTest` | `v0.2.0` |
-| **RF29** | Manage clinical exam types | SysAdmin | CU29 | `CU29-communication.png` | `ExamCatalogDTO` | `CatalogService` | `CatalogServiceTest` | `v0.2.0` |
-| **RF30** | Database backup and recovery | SysAdmin | CU30, SCU02 | `CU30-communication.png` | `BackupStatusDTO` | `BackupRecoveryService` | `BackupRecoveryServiceTest` | `v0.4.0` |
-| **RF31** | Integration with SSO, EHR, and PACS | SysAdmin | CU31, SCU03 | `CU31-communication.png` | `IntegrationEndpointDTO` | `MockEhrAdapter` / `MockPacsAdapter` | `MockEhrAdapterTest` / `MockPacsAdapterTest` | `v0.3.0` |
-| **RF32** | Consult system audit logs | SysAdmin | CU32 | `CU32-communication.png` | `AuditEntryDTO` | `AuditLogService` | `AuditLogServiceTest` | `v0.2.0` |
+| Req ID | Functional Requirement Summary | Actor Scope | Use Case (Analysis) | Communication Diagram (`docs/diagrams/analysis/`) | Design Contract / DTO (`common-contracts`) | Implementation Class (`server` / `client`) | Automated Test Suite (`server` / `client` test) | Delivered Release |
+| :---: | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :---: |
+| **RF01** | Consult scheduled appointments | Patient (own care, D-018) | `CU01` | `CU01-communication.png` | `AppointmentDto`, `IAppointmentService` | `AppointmentService`, `PatientAppointmentView` | `PatientAppointmentBlackBoxTest`, `AppointmentServiceTest`, `PatientAppointmentViewTest` | `v0.3.0` |
+| **RF02** | Confirm scheduled appointments | Patient | `CU02` | `CU02-communication.png` | `AppointmentDto`, `IAppointmentService` | `AppointmentService`, `AppointmentConfirmationPanel` | `PatientAppointmentBlackBoxTest`, `AppointmentServiceTest`, `ClientAppointmentControllerTest` | `v0.3.0` |
+| **RF03** | Request appointment reschedule | Patient | `CU03` | `CU03-communication.png` | `RescheduleRequestDto`, `IAppointmentService` | `AppointmentService`, `PatientAppointmentView` | `PatientAppointmentBlackBoxTest`, `AppointmentServiceTest` | `v0.3.0` |
+| **RF04** | Cancel scheduled appointments | Patient | `CU04` | `CU04-communication.png` | `AppointmentDto`, `IAppointmentService` | `AppointmentService`, `PatientAppointmentView` | `PatientAppointmentBlackBoxTest`, `AppointmentServiceTest` | `v0.3.0` |
+| **RF05** | Automated notification alerts | Patient (shared, D-018) | `CU05`, `SCU04` | `CU05-communication.png` | `NotificationDto`, `NotificationType`, `INotificationService` | `NotificationDispatcher`, `NotificationHistoryService`, `ClinicalHistoryPanel` | `NotificationsAndPdfBlackBoxTest`, `NotificationDispatcherTest`, `ClientNotificationControllerTest` | `v0.3.0` |
+| **RF06** | Consult completed procedure history | Patient (own care, D-018) | `CU06`, `SCU07` | `CU06-communication.png` | `ClinicalHistoryRecordDto`, `INotificationService` | `NotificationHistoryService`, `ReportPdfGenerator`, `ClinicalHistoryPanel`, `PdfExportViewerPanel` | `NotificationsAndPdfBlackBoxTest`, `NotificationHistoryServiceTest`, `ReportPdfGeneratorTest` | `v0.3.0` |
+| **RF07** | Submit incident report | Patient | `CU07`, `SCU09` | `CU07-communication.png` | `ClinicalIncidentDto`, `INotificationService` | `NotificationHistoryService`, `ClinicalHistoryPanel` | `NotificationsAndPdfBlackBoxTest`, `MultiRoleNavigationAndHistoryUiTest` | `v0.3.0` |
+| **RF08** | Complete satisfaction surveys | Patient | `CU08`, `SCU09` | `CU08-communication.png` | `SatisfactionSurveyDto`, `INotificationService` | `NotificationHistoryService`, `ClinicalHistoryPanel` | `NotificationsAndPdfBlackBoxTest`, `NotificationHistoryServiceTest` | `v0.3.0` |
+| **RF09** | Clinical preparation guidelines | Patient (own care, D-018) | `CU09`, `SCU05` | `CU09-communication.png` | `PreparationGuidelineDto`, `INotificationService` | `NotificationHistoryService`, `ClinicalHistoryPanel` | `NotificationsAndPdfBlackBoxTest`, `NotificationHistoryServiceTest` | `v0.3.0` |
+| **RF10** | Order diagnostic procedures | Physician | `CU10`, `SCU05` | `CU10-communication.png` | `ExaminationOrderCreationRequest`, `ExaminationOrderDto`, `IExaminationOrderService` | `ExaminationOrderService`, `InMemoryOrderRepository`, `OrderPrescriptionView` | `ExaminationOrderServiceTest`, `InMemoryOrderRepositoryTest`, `ClientOrderControllerTest` | `v0.2.0` |
+| **RF11** | Order recurring follow-up procedures | Physician | `CU11`, `SCU05` | `CU11-communication.png` | `ExaminationOrderRequest`, `IExaminationOrderService` | `ExaminationOrderService`, `PeriodicFollowUp`, `OrderPrescriptionView` | `ExaminationOrderServiceTest`, `ClientOrderControllerTest` | `v0.2.0` |
+| **RF12** | Track order fulfillment status | Physician | `CU12`, `SCU05` | `CU12-communication.png` | `ExaminationOrderDto`, `OrderStatus`, `IExaminationOrderService` | `ExaminationOrderService`, `OrderManagementView`, `PhysicianWorkspacePanel` | `ExaminationOrderServiceTest`, `InMemoryOrderRepositoryTest`, `ClientSwingViewTest` | `v0.2.0` |
+| **RF13** | Consult staff execution schedules | Physician | `CU13`, `SCU06` | `CU13-communication.png` | `ExaminationOrderDto`, `IExaminationOrderService` | `ExaminationOrderService`, `PhysicianWorkspacePanel` | `ExaminationOrderServiceTest`, `ClientSwingViewTest` | `v0.2.0` |
+| **RF14** | Create and edit diagnostic reports | Physician | `CU14`, `SCU07` | `CU14-communication.png` | `DiagnosticReport`, `DiagnosticReportDto`, `IDiagnosticReportService` | `DiagnosticReportService`, `InMemoryReportRepository`, `PhysicianWorkspacePanel` | `DiagnosticReportServiceTest`, `InMemoryReportRepositoryTest`, `DiagnosticReportTest` | `v0.2.0` |
+| **RF15** | View PACS medical images | Physician | `CU15`, `SCU08` | `CU15-communication.png` | `DicomSeriesDto`, `IDiagnosticReportService` | `PacsIntegrationService`, `MockPacsAdapter`, `PhysicianWorkspacePanel` | `PacsIntegrationServiceTest`, `MockPacsAdapterTest` | `v0.2.0` |
+| **RF16** | Record procedure execution details | Physician | `CU16`, `SCU07` | `CU16-communication.png` | `ExaminationOrderDto`, `IExaminationOrderService` | `ExaminationOrderService`, `ProcedureExecutionLog`, `PhysicianWorkspacePanel` | `ExaminationOrderServiceTest` | `v0.2.0` |
+| **RF17** | Document clinical incidents | Physician | `CU17`, `SCU09` | `CU17-communication.png` | `ClinicalIncidentDto`, `IDiagnosticReportService` | `DiagnosticReportService`, `InMemoryReportRepository` | `DiagnosticReportServiceTest` | `v0.2.0` |
+| **RF18** | Consult order metrics and SLA | Physician | `CU18`, `SCU10` | `CU18-communication.png` | `ExaminationOrderDto`, `IExaminationOrderService` | `ExaminationOrderService`, `ThroughputMetrics`, `PhysicianWorkspacePanel` | `ExaminationOrderServiceTest` | `v0.2.0` |
+| **RF19** | Patient registration and discharge | Admin | `CU19`, `SCU02` | `CU19-communication.png` | `Patient`, `PatientDto`, `MedicalRecord`, `IPatientRegistryService` | `PatientRegistryService`, `InMemoryPatientRepository`, `AdmissionsWorkspacePanel` | `PatientRegistryServiceTest`, `InMemoryPatientRepositoryTest`, `PatientTest` | `v0.1.0` |
+| **RF20** | Slot allocation and booking | Admin | `CU20`, `SCU03` | `CU20-communication.png` | `AdmissionDto`, `RoomScheduleDto`, `IAdmissionsService` | `AdmissionsService`, `InMemoryAdmissionsRepository`, `AdmissionsWorkspacePanel` | `AdmissionsBlackBoxTest`, `AdmissionsServiceTest`, `AdmissionsWorkspacePanelTest` | `v0.3.0` |
+| **RF21** | Reschedule appointments | Admin | `CU21`, `SCU03` | `CU21-communication.png` | `AdmissionDto`, `IAdmissionsService` | `AdmissionsService`, `AdmissionsRescheduleQueue`, `AdmissionsWorkspacePanel` | `AdmissionsBlackBoxTest`, `AdmissionsRescheduleQueueTest`, `ClientAdmissionsControllerTest` | `v0.3.0` |
+| **RF22** | Cancel appointments | Admin | `CU22`, `SCU03` | `CU22-communication.png` | `AdmissionDto`, `AdmissionStatus`, `IAdmissionsService` | `AdmissionsService`, `InMemoryAdmissionsRepository`, `AdmissionsWorkspacePanel` | `AdmissionsBlackBoxTest`, `AdmissionsServiceTest` | `v0.3.0` |
+| **RF23** | Manage medical staff worklists | Admin | `CU23`, `SCU06` | `CU23-communication.png` | `WorklistDto`, `IAdmissionsService` | `AdmissionsService`, `AdmissionsWorkspacePanel` | `AdmissionsBlackBoxTest`, `AdmissionsServiceTest`, `ClientAdmissionsControllerTest` | `v0.3.0` |
+| **RF24** | Waiting list and triage priorities | Admin | `CU24`, `SCU06` | `CU24-communication.png` | `TariffDto`, `InsuranceAuthorizationDto`, `IBillingService` | `BillingService`, `InMemoryBillingRepository`, `BillingWorkspacePanel` | `BillingBlackBoxTest`, `BillingServiceTest`, `ClientBillingControllerTest` | `v0.3.0` |
+| **RF25** | Open calendar schedule slots | Admin | `CU25`, `SCU06` | `CU25-communication.png` | `InvoiceDto`, `InvoiceStatus`, `IBillingService` | `BillingService`, `InsurancePolicy`, `BillingWorkspacePanel` | `BillingBlackBoxTest`, `InsurancePolicyTest`, `BillingWorkspacePanelTest` | `v0.3.0` |
+| **RF26** | Operational occupancy reports | Admin | `CU26`, `SCU10` | `CU26-communication.png` | `AdmissionIncidentDto`, `IBillingService` | `BillingService`, `BillingWorkspacePanel` | `BillingBlackBoxTest`, `BillingNavigationTest`, `NoOpBillingServiceTest` | `v0.3.0` |
+| **RF27** | Maintain exam catalog (`RF27`) / User accounts (`CU27`) | SysAdmin | `CU27` (`#138`), `CU29` (`#140`) | `CU27-communication.png` | `UserAccountDto`, `ExaminationTypeDto`, `IAdminService` | `UserAccountService`, `ExamTypeCatalogService`, `SystemAdminWorkspacePanel` | `AdminManagementBlackBoxTest`, `UserAccountServiceTest`, `ExamTypeCatalogServiceTest` | `v0.3.0` |
+| **RF28** | Configure policies (`RF28`) / Modalities (`CU28`) | SysAdmin | `CU28` (`#139`), `SCU11` | `CU28-communication.png` | `ModalityConfigDto`, `MaintenanceWindowDto`, `IAdminService` | `ModalityCatalogService`, `InMemoryModalityRepository`, `SystemAdminWorkspacePanel` | `AdminManagementBlackBoxTest`, `ModalityCatalogServiceTest`, `ClientAdminControllerTest` | `v0.3.0` |
+| **RF29** | Manage user roles (`RF29`) / Exam catalog (`CU29`) | SysAdmin | `CU29` (`#140`), `SCU01` | `CU29-communication.png` | `Role`, `AuthSessionDto`, `ExaminationTypeDto`, `IAdminService` | `UserAccountService`, `ExamTypeCatalogService`, `SystemAdminWorkspacePanel` | `AdminManagementBlackBoxTest`, `RoleTest`, `AuthSessionTest`, `SystemAdminWorkspacePanelTest` | `v0.3.0` |
+| **RF30** | Audit activity (`RF30`) / Backups (`CU30`) | SysAdmin | `CU30` (`#141`), `SCU12` | `CU30-communication.png` | `AuditEntryDto`, `UserDto` | `BackupService`, `AuditTrailService`, `AuditDashboardPanel` | `AuditMetricsBlackBoxTest`, `BackupServiceTest`, `AuditTrailServiceTest` | `v0.3.0` |
+| **RF31** | External SSO/EHR/PACS integrations (`CU31`) | SysAdmin | `CU31` (`#142`), `SCU13` | `CU31-communication.png` | `AdapterEndpointConfigDto` | `AdapterConfigurationService`, `MockEhrAdapter`, `MockPacsAdapter`, `AuditDashboardPanel` | `AuditMetricsBlackBoxTest`, `AdapterConfigurationServiceTest`, `MockEhrAdapterTest`, `MockPacsAdapterTest` | `v0.3.0` |
+| **RF32** | Global statistics & audit logs (`CU32`) | SysAdmin | `CU32` (`#143`), `SCU10` | `CU32-communication.png` | `AuditEntryDto` | `AuditTrailService`, `InMemoryAuditRepository`, `AuditDashboardPanel` | `AuditMetricsBlackBoxTest`, `AuditTrailServiceTest`, `ClientAuditControllerTest`, `AuditDashboardPanelTest` | `v0.3.0` |
 
