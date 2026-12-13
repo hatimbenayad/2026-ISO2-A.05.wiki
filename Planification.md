@@ -1,7 +1,7 @@
 # Project Planning
 
-Status: Final Baseline (§1–§14 completed)  
-Last updated: 10/11/2026
+Status: Final Baseline + Delivery Reconciliation (§1–§14)  
+Last updated: 12/12/2026
 
 ## 1. Planning approach
 
@@ -27,7 +27,7 @@ The team adopts a **Disciplined Unified Process (UP)** combined with **time-boxe
 | C10 | Constraint | The team repository must be configured with institutional UCLM student accounts, and the GitHub account of the assigned laboratory instructor must be added as a contributor. | Spec p.6 | Repository `hatimbenayad/2026-ISO2-A.05` hosts full academic audit evidence. | Confirmed |
 | C11 | Constraint | Written minutes must be kept for all collaborative meetings. All decisions and agreed deliverables must map to GitHub Issues, and progress must be tracked on a GitHub Projects Kanban board. | Spec p.6 | Every meeting has minutes, and every decision/deliverable links to tracked GitHub Issues. | Confirmed |
 | C12 | Constraint | All planning deliverables, supporting project records, meeting minutes, use-case specifications, analysis models, Markdown descriptors, Visual Paradigm project files and effort tables must be hyperlinked from the GitHub Wiki. | Spec p.5–6 | The GitHub Wiki serves as the primary navigation and evaluation guide. | Confirmed |
-| C13 | Constraint | All operational assumptions and design decisions must be formally documented with written justifications in the theoretical project report, on the GitHub wiki, and in `DECISIONS.md`. | Spec p.3; D-013 | Decisions `D-001`–`D-019` are synchronized across all three artifacts. | Confirmed |
+| C13 | Constraint | All operational assumptions and design decisions must be formally documented with written justifications in the theoretical project report, on the GitHub wiki, and in `DECISIONS.md`. | Spec p.3; D-013 | Decisions `D-001`–`D-027` are synchronized across the repository and Wiki. | Confirmed |
 | C14 | Constraint | Development roles and responsibilities must be delineated, distinguishing activities reserved for human engineers from tasks delegated to automated executor agents. | Spec p.3; D-014 | Engineers design interfaces, diagrams, and test cases; AI assists implementation and boilerplate under human review. | Confirmed |
 | C15 | Constraint | Students shall utilize AI agents to develop the modules/components required to satisfy all functional requirements. Effort estimations must reflect AI acceleration while discounting optimism bias. | Spec p.7; p.6; D-014 | AI estimates explicitly reserve 30–35% human time for prompting, verification, debugging, and PR review. | Confirmed |
 | C16 | Constraint | The repository wiki must conclude with a "Self-Assessment and Experience" section in which all team members document an individualized self-appraisal and critical reflection. | Spec p.7 | Placed in the Wiki section for all 6 members prior to Dec 15. | Confirmed |
@@ -50,7 +50,7 @@ The team adopts a **Disciplined Unified Process (UP)** combined with **time-boxe
 | Hatim Ben Ayad | Coordinator | 12 h/w | Coordinator duties & merge reviews |
 | Felipe Dionisio | Secretary | 10 h/w | Secretary duties, travel Nov 20–22 |
 | Berke Taha Özdemir | Git expert | 12 h/w | Midterm exam Nov 18 |
-| Beyzanur Balota | Git expert | 12 h/w | Midterm exam Nov 19 |
+| Beyza Nur Balota | Git expert | 12 h/w | Midterm exam Nov 19 |
 | Mina Özdoğan | Maven expert | 10 h/w | Assignment deadline Nov 21 |
 | Ayça Görgülü | Maven expert | 10 h/w | Travel Nov 7–17 |
 | **Total** | | **66 h/w** | Excluding Santa Tecla Nov 23–27: 0 hours |
@@ -78,10 +78,9 @@ The team adopts a **Disciplined Unified Process (UP)** combined with **time-boxe
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **It0** | **Inception** | Scope & Model of `CU01–CU32` (`SCU01–SCU13`) | `docs/diagrams`, GitHub Wiki, `DECISIONS.md` | Complete requirement mapping (`RF01–RF32`), Client & Server Use-Case Diagrams, `DECISIONS.md`, and finalized `Planification.md` (`v0.0.1`). | Establishes shared scope, governance, and resource baseline before code implementation (`C07`, `C12`). |
 | **It1** | **Elaboration** | `CU29–CU31` Contracts & Mock Adapters, `CU19` Baseline, `CU27–CU28` Schemas | Root POM, Maven Wrapper, `common-contracts`, `server`, `client` | Multi-module Maven CI (`#42`, `#43`), core POJOs & `CU19` baseline (`#45`), external mock adapters (`#46`), and **Theory Assignment 1** (`v0.1.0`). | Mitigates architectural and integration risks early via executable contracts and JUnit 6.1.3 tests (`C02`, `C17`, `D-017`, `D-019`). |
-| **It2** | **Construction I** | `CU10–CU13`, `CU14–CU18` (Physician Orders, Reports, Images & Execution) | `common-contracts`, `server`, `client` | Working order prescribing (`CU10–CU12`), execution recording (`CU16`), diagnostic reports & PACS image retrieval (`CU14–CU15`), incidents (`CU17`), metrics (`CU18`) (`v0.4.0`). | Implements highest-priority physician clinical workflows first to drive scheduling and diagnostics. |
-| **It3** | **Construction II** | `CU20–CU26`, `CU32` (Admin Scheduling, Openings & Reporting) | `common-contracts`, `server`, `client` | Radiological appointment slot booking, rescheduling, non-destructive cancellation (`D-015`), waiting lists, and operational/global reports (`v0.6.0`). | Builds departmental scheduling and administrative reporting on top of `It1` patient records and `It2` orders. |
-| **It4** | **Construction III** | `CU01–CU09` (Patient Portal, Notifications & Guidelines) + Physician-Patient Scoping | `common-contracts`, `server`, `client` | Patient appointment self-service (`CU01–CU04`), automated reminders (`CU05`), history (`CU06`), surveys (`CU08`), guidelines (`CU09`), own-care scoping (`D-018`) (`v0.8.0`). | Delivers patient-facing views and completes end-to-end client-server integration across all modules. |
-| **ItN** | **Transition** | All (`CU01–CU32` End-to-End Integration & QA) | All modules & documentation | System integration testing, ISO/IEC 25010 verification, deployment packaging, user manual, self-assessments, and **Final Lab Deliverable** (`v1.0.0`). | Ensures production readiness and fulfills academic evaluation criteria (`A03`, `C09`, `C16`, `C18`). |
+| **It2** | **Construction I** | `CU10–CU18` (Physician Orders, Reports, Images & Execution) | `common-contracts`, `server`, `client` | Working order prescribing (`CU10–CU12`), execution recording (`CU16`), diagnostic reports & PACS image retrieval (`CU14–CU15`), incidents (`CU17`), metrics (`CU18`) (**`v0.2.0`**, per `D-020`). | Implements highest-priority physician clinical workflows first to drive scheduling and diagnostics. |
+| **It3** | **Construction II** | `CU01–CU09`, `CU20–CU32` (Consolidated Patient Self-Service, Admissions, Billing, SysAdmin & Audit) | `common-contracts`, `server`, `client` | Consolidated all remaining 23 use cases across 3 RADIT stages (`#119–#164`): slot booking/worklists, tariffs/billing, alerts/PDF, SysAdmin catalogs, audit/backups & adapters (**`v0.3.0`**, per `D-020`). | Consolidated planned Construction II & III ahead of Transition to reach 100% `RF01–RF32` implementation before final QA (`Meeting-09`). |
+| **It4 / ItN** | **Transition** | All (`CU01–CU32` End-to-End Integration, QA & Delivery 2) | All modules & documentation | System integration testing (`833` tests), Lab S.04.02 Maven Site staging, Delivery 2 cross-testing (`P1–P3`), user manual (`README.md`), self-assessments, and **Final Lab Deliverable (`v1.0.0`)**. | Ensures production readiness and fulfills academic evaluation criteria (`A03`, `C09`, `C16`, `C18`). |
 
 ## 6. Effort estimation assumptions
 - **Estimation method:** Bottom-up analytical estimation across the five **RADIT** disciplines (**R**equirements, **A**nalysis, **D**esign, **I**mplementation, **T**esting), calibrated against Unified Process iteration rules (`A03`, `A04`) and adjusted for AI-assisted acceleration with a conservative anti-optimism buffer (`C15`).
@@ -177,11 +176,10 @@ Total estimated cost with AI: **€9,060**
 | **It0 – Inception (Kickoff & Requirements)** | Repository setup, Git Flow, `RF01–RF32` & initial UC identification | `v0.0.1` | 19/10/2026 | 01/11/2026 | All team (`@hatimbenayad`, `@Felipe-Dionisio`, `@berquepica`, `@aycagorgulu0`, `@minaOZ`, `@beyzabalota1`) | `#12`, `#17`, `#18` |
 | **It0 – Inception (Diagrams & Planification)** | Client & Server Use-Case Diagrams, `Planification.md` finalized | `v0.0.1` | 02/11/2026 | 08/11/2026 | `@berquepica`, `@beyzabalota1`, `@aycagorgulu0`, `@minaOZ`, `@Felipe-Dionisio`, `@hatimbenayad` | `#28`, `#29`, `#31`, `#35–#40` |
 | **It1 – Elaboration (Architectural Baseline & Theory 1)** | Root POM, Maven Wrapper, `common-contracts`, Core POJOs & `CU19`, Mock Adapters (`E01–E04`), **Theory Assignment 1** | `v0.1.0` | 09/11/2026 | **13/11/2026** | `@hatimbenayad` (Maven), `@Felipe-Dionisio` (Domain/Wrapper), `@berquepica` (Adapters), `@aycagorgulu0` & `@minaOZ` (Diagrams) | `#41`, `#42`, `#43`, `#44`, `#45`, `#46` |
-| **It2 – Construction I (Physician Orders, Reports & Imaging)** | `CU10–CU13`, `CU14–CU18` (Order prescribing, reports, PACS viewing, incidents, metrics) | `v0.4.0` | 14/11/2026 | 22/11/2026 | All team (Server & Client feature branches) | Milestone `It2` Issues |
+| **It2 – Construction I (Physician Orders, Reports & Imaging)** | `CU10–CU18` (Order prescribing, reports, PACS viewing, incidents, metrics) | **`v0.2.0`** *(Released)* | 14/11/2026 | 24/11/2026 | All team (Server & Client feature branches) | Milestone `It2` (`#118`) |
 | **Santa Tecla Academic Break** | *No Lab Session / Holiday Freeze (0 billable hours)* | *N/A* | **23/11/2026** | **27/11/2026** | *None (Academic Holiday per `D-016`)* | `D-016` |
-| **It3 – Construction II (Scheduling, Waiting Lists & Reporting)** | `CU20–CU26`, `CU32` (Bookings, cancellations, staff schedules, operational & global stats) | `v0.6.0` | 28/11/2026 | 04/12/2026 | All team (Server & Client feature branches) | Milestone `It3` Issues |
-| **It4 – Construction III (Patient Portal & Own-Care Scoping)** | `CU01–CU09` (Patient appointments, automated reminders `CU05`, surveys `CU08`, guidelines `CU09`, own-care RBAC) | `v0.8.0` | 05/12/2026 | 10/12/2026 | All team (`@berquepica` & `@Felipe-Dionisio` adapter sync) | Milestone `It4` Issues |
-| **ItN – Transition (Final Release & Lab Evaluation)** | End-to-end integration tests, ISO/IEC 25010 QA, User Manual, Self-Assessments, **Final Lab Deliverable** | `v1.0.0` | 11/12/2026 | **15/12/2026** | `@hatimbenayad` (Release Lead) & All team | Milestone `ItN` Issues |
+| **It3 – Construction II (Consolidated Remaining Domains `CU01–CU09`, `CU20–CU32`)** | Patient portal, admissions worklists, tariff billing, SysAdmin catalogs, audit & adapters | **`v0.3.0`** *(Released)* | 28/11/2026 | 11/12/2026 | All team (`#119–#164`, 3 RADIT stages) | `#119`, `#144`, `#151`, `#164` |
+| **It4 – Transition (Final QA, Delivery 2 & Lab Evaluation)** | Maven Site staging (`#218`), `README`/Excel (`#217`), Wiki (`#219`), Delivery 2 (`P1–P3`), **Final Lab Deliverable** | **`v1.0.0`** *(Target)* | 11/12/2026 | **15/12/2026** | `@hatimbenayad` (Release Lead) & All team | `#217–#221` |
 
 Planned project completion date: **15 December 2026**
 
@@ -192,7 +190,7 @@ Planned project completion date: **15 December 2026**
 | R01 · AI interface mismatch | Severity: High · Probability: Medium. AI-generated code may not match the agreed `common-contracts` interfaces, causing rework and delaying integration. | Define interfaces in writing before generation (`D-014`); review AI output against them before merging. | Berke Taha Özdemir |
 | R02 · Exam congestion | Severity: High · Probability: High. Exams, assignments and travel in late November reduce the available hours in §3, and the Santa Tecla week (23/11–27/11) provides 0 billable hours. | Schedule critical tasks before the exam period; assign work according to the availability in §3; keep a buffer for the Santa Tecla week. | Hatim Ben Ayad |
 | R03 · Unit test / build failure | Severity: Medium · Probability: Medium. Failing or missing JUnit tests may block acceptance of an iteration. | Enforce passing JUnit 6.1.3 tests in CI (`mvn -B verify`) and Maven Wrapper checks (`D-019`); write unit tests alongside every feature. | Mina Özdoğan |
-| R04 · PR review latency | Severity: Medium · Probability: High. Pending reviews leave AI agents and developers blocked awaiting coordinator merge approvals. | Agree on a 24-hour review target; the two Git experts alternate as reviewers under `D-009`. | Beyzanur Balota |
+| R04 · PR review latency | Severity: Medium · Probability: High. Pending reviews leave AI agents and developers blocked awaiting coordinator merge approvals. | Agree on a 24-hour review target; the two Git experts alternate as reviewers under `D-009`. | Beyza Nur Balota |
 | R05 · Mock adapter divergence | Severity: Medium · Probability: Medium. Mocks of external hospital systems (`E01–E04`) may drift from contract behavior and break integration late. | Add deterministic contract tests; validate mock adapters against shared interfaces (`D-012`) at each iteration. | Ayça Görgülü |
 
 ## 13. Progress and changes
@@ -203,6 +201,8 @@ Planned project completion date: **15 December 2026**
 | 26/10/2026 | Client/Server diagrams | Meeting 2 completed | Actor inheritance clarification | Combined diagram updated via PR #51 (`D-018`) | [Issue #28](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/28) · [Issue #36](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/36) |
 | 08/11/2026 | Multi-module Maven setup | Root POM, `server` & `client` merged | Simplified initial CI baseline | PR #49 merged into `develop` (`D-017`) | [Issue #42](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/42) |
 | 10/11/2026 | Wrapper & domain contracts | PR #52 & PR #53 opened | Cross-OS builds + Elaboration entities | Maven Wrapper & `common-contracts` reviewed (`D-017`, `D-019`) | [Issue #43](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/43) · [Issue #45](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/45) |
+| 24/11/2026 | Construction I baseline (`v0.2.0`) | `CU10–CU18`, mock adapters, Swing UI & Maven Site merged | Midterm exams (`Nov 18–21`) | Aligned SemVer cadence (`D-020`) and tagged **`v0.2.0`** ([PR #118](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/118)) | [Meeting 08](Meeting-08) · [`v0.2.0`](https://github.com/hatimbenayad/2026-ISO2-A.05/releases/tag/v0.2.0) |
+| 11/12/2026 | Consolidated Construction II (`v0.3.0`) | All remaining 23 UCs (`CU01–CU09`, `CU20–CU32`), `It3` design & `833` tests passed | Single-pass 3-stage RADIT plan (`Meeting-09`) | Consolidated planned `It3` + `It4` construction into **`v0.3.0`** ([PR #215](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/215)) | [Issue #164](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/164) · [`v0.3.0`](https://github.com/hatimbenayad/2026-ISO2-A.05/releases/tag/v0.3.0) |
 
 ## 14. Supporting documents
 
