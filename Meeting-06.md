@@ -53,8 +53,8 @@ the design diagrams and the tests between the six members.
 | Task | Responsible member | Deadline | GitHub Issue |
 |------|--------------------|----------|--------------|
 | Communication diagrams of CU10, CU11 and CU12 | Mina | Friday 20/11/2026 | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/63, https://github.com/hatimbenayad/2026-ISO2-A.05/issues/64, https://github.com/hatimbenayad/2026-ISO2-A.05/issues/65 |
-| Communication diagrams of CU13, CU14 and CU15 | Balota | Friday 20/11/2026 | — |
-| Communication diagrams of CU16, CU17 and CU18 | Ayça | Friday 20/11/2026 | — |
+| Communication diagrams of CU13, CU14 and CU15 | Balota | Friday 20/11/2026 | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/77, https://github.com/hatimbenayad/2026-ISO2-A.05/issues/66, https://github.com/hatimbenayad/2026-ISO2-A.05/issues/67 |
+| Communication diagrams of CU16, CU17 and CU18 | Ayça | Friday 20/11/2026 | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/68, https://github.com/hatimbenayad/2026-ISO2-A.05/issues/69, https://github.com/hatimbenayad/2026-ISO2-A.05/issues/78 |
 | Client component design class diagram | Hatim | Friday 20/11/2026 | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/71 |
 | Server component design class diagram | Felipe | Friday 20/11/2026 | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/72 |
 | Black-box test suite for the examination order lifecycle | Hatim | Friday 20/11/2026 | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/74 |
