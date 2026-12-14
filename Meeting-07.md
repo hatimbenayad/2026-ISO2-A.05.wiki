@@ -24,7 +24,7 @@ and the pairs that were communicated to the teacher.
 
 - Status: Resolved.
 - Answer / conclusion: We work in three pairs: Hatim and Felipe, Mina and Ayça, and Balota and Berke. Each problem has its own repository: P1 Parking Fee Calculator, P2 University Scholarships and P3 Smart Greenhouse Irrigation. The delivery is due on Tuesday 15/12/2026 and the tests must reach at least 80% coverage.
-- Related issues: https://hatimbenayad.github.io/Eraiso/second-delivery-kickoff.html
+- Related issues: [Issue #88 (Delivery 2 Parent)](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/88), [#89 (Testing-P1)](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/89), [#90 (Testing-P2)](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/90), [#91 (Testing-P3)](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/91)
 
 ### Q2. How do we make sure that nobody tests their own code?
 The subject asks that the developers who write the code
@@ -32,7 +32,7 @@ do not test it.
 
 - Status: Resolved.
 - Answer / conclusion: The pairs rotate. For each problem, one pair writes the code on develop, another pair designs the test cases in the theory PDF, and the third pair writes the JUnit tests on the hotfix branch. Hatim and Felipe code P1, design the tests of P3 and write the JUnit tests of P2.
-- Related issues: https://hatimbenayad.github.io/Eraiso/second-delivery-kickoff.html
+- Related issues: [DECISIONS.md · D-022](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/DECISIONS.md#d-022--delivery-2-cross-testing-architecture-and-independent-verification-p1-p2-p3), [[Home (Testing Part)|Home]], [Testing-P1](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P1), [Testing-P2](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P2), [Testing-P3](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P3)
 
 ### Q3. What is left to finish Iteration 2?
 We checked the work merged since Meeting 6

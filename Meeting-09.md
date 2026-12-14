@@ -24,7 +24,7 @@ Plan the final Construction iteration (Iteration 3: Construction II, Milestone 4
   - **Berke**: Automated notifications, diagnostic report PDF export, and satisfaction surveys (CU05–CU09).
   - **Mina**: User accounts, RBAC roles, and modality equipment catalog (CU27–CU29).
   - **Felipe**: Security audit logging, database backup trigger, and external adapter endpoints (CU30–CU32).
-- Updating the web portal (`iterations.html` on `Eraiso`) to display the live 46-issue matrix and discipline workflows.
+- Publishing the synchronized 46-issue Iteration 3 matrix (#119, #144, #151) natively in GitHub Milestone `it3-Construction-II`, the GitHub Project Kanban board, and the [[Planification]] Wiki page.
 
 ## 4. Questions raised
 
@@ -56,7 +56,7 @@ We verified that each member has a balanced allocation of tasks across all three
 - Iteration 3 (`it3-Construction-II`, Milestone 4) is structured into three sequential RADIT discipline stages (Stage 1: Days 1–4, Stage 2: Days 5–9, Stage 3: Days 10–14).
 - The 46 issues are created with three native Stage Parent Issues (#119, #144, #151) and zero GitHub labels.
 - The shared domain contracts baseline (Issue #120) will be implemented first by Hatim in `common-contracts/` to freeze all DTO records and service interfaces for the team.
-- The web portal `iterations.html` is updated and published to provide a unified overview of all 46 issues.
+- All 46 Iteration 3 issues (#119–#164) are tracked natively inside `2026-ISO2-A.05` via Milestone `it3-Construction-II`, the GitHub Project board, and the [[Planification]] Wiki page.
 
 ## 6. Agreed tasks
 
@@ -64,7 +64,7 @@ We verified that each member has a balanced allocation of tasks across all three
 |------|--------------------|----------|--------------|
 | Create 46 GitHub issues with parent-child sub-issue links | Hatim | 26/11/2026 | #119–#164 |
 | Implement shared contracts baseline in common-contracts | Hatim | 27/11/2026 | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/120 |
-| Update iterations.html on Eraiso web portal | Hatim | 26/11/2026 | https://hatimbenayad.github.io/Eraiso/iterations.html |
+| Publish Iteration 3 issue matrix on GitHub Project board & [[Planification]] | Hatim | 26/11/2026 | [#119](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/119), [#144](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/144), [#151](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/151) |
 | Review Visual Paradigm communication diagram standards | All members | 27/11/2026 | — |
 
 ## 7. Pending matters

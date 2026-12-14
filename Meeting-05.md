@@ -9,22 +9,19 @@
 - Minutes prepared by: HATIM BEN AYAD
 
 ## 2. Meeting objective
-Present the website that tracks the pending tasks of each member and agree how to continue until Theoretical Assignment 1.
-
-Link: https://hatimbenayad.github.io/Eraiso/
+Review the pending Elaboration tasks of each member, evaluate a one-time external HTML tracker overview used alongside our instructor check-in, consolidate all tracking strictly inside `2026-ISO2-A.05` (`D-031`), and agree how to continue until Theoretical Assignment 1.
 
 ## 3. Topics discussed
-- The project tracking website, with the pending tasks of each member and the milestones of the project.
+- Consolidating pending task tracking natively inside the main repository (GitHub Issues, Milestone `it1-Elaboration`, and GitHub Project Kanban board) after evaluating and retiring a one-time external HTML overview prototype.
 - Continuing with the tasks agreed in Meeting 4 until Theoretical Assignment 1.
 
 ## 4. Questions raised
 
 ### Q1. Where do we check what each member still has to do?
-Hatim showed the team a website that tracks the project,
-with the pending tasks of each member and the milestones.
+Hatim demonstrated a static HTML tracking overview prototype (`Eraiso`) on a one-time basis for this checkpoint with the professor, and the team evaluated whether to keep using an external site or keep everything natively inside GitHub.
 
 - Status: Resolved.
-- Answer / conclusion: Each member checks their pending tasks on the tracking website, https://hatimbenayad.github.io/Eraiso/.
+- Answer / conclusion: Immediately after this single trial, the team agreed not to rely on an external static HTML site because duplicating status outside `2026-ISO2-A.05` risks synchronization drift and splits traceability away from live Issues and Pull Requests ([DECISIONS.md · D-031](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/DECISIONS.md#d-031--single-source-of-truth-project-tracking-inside-2026-iso2-a05-discontinuation-of-external-html-prototype)). All members check and track their assigned tasks directly inside the [2026-ISO2-A.05 GitHub Issues](https://github.com/hatimbenayad/2026-ISO2-A.05/issues) (`it1-Elaboration` milestone) and Project board.
 - Related issues: https://github.com/hatimbenayad/2026-ISO2-A.05/issues/35, https://github.com/hatimbenayad/2026-ISO2-A.05/issues/38, https://github.com/hatimbenayad/2026-ISO2-A.05/issues/41, https://github.com/hatimbenayad/2026-ISO2-A.05/issues/44
 
 ### Q2. How do we continue until Theoretical Assignment 1?
@@ -36,7 +33,7 @@ which is on 13/11/2026.
 - Related issues: https://github.com/hatimbenayad/2026-ISO2-A.05/issues/35, https://github.com/hatimbenayad/2026-ISO2-A.05/issues/38, https://github.com/hatimbenayad/2026-ISO2-A.05/issues/41, https://github.com/hatimbenayad/2026-ISO2-A.05/issues/44
 
 ## 5. Decisions made
-- The team will follow the pending tasks on the tracking website (https://hatimbenayad.github.io/Eraiso/).
+- After a single pilot demonstration during this session, discontinue the external HTML tracking page and keep 100% of task tracking, milestones, and documentation natively inside `2026-ISO2-A.05` ([DECISIONS.md · D-031](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/DECISIONS.md#d-031--single-source-of-truth-project-tracking-inside-2026-iso2-a05-discontinuation-of-external-html-prototype)).
 - No new tasks will be assigned: the tasks agreed in Meeting 4 keep their deadline of 13/11/2026 (https://github.com/hatimbenayad/2026-ISO2-A.05/issues/35, https://github.com/hatimbenayad/2026-ISO2-A.05/issues/38, https://github.com/hatimbenayad/2026-ISO2-A.05/issues/41, https://github.com/hatimbenayad/2026-ISO2-A.05/issues/44).
 
 ## 6. Agreed tasks
