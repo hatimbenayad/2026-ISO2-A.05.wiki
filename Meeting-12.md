@@ -79,7 +79,6 @@ Transition asks for an executable desktop application wired to the real server s
 
 ## 7. Pending matters
 - Transition work of Issues #217–#228 before Release `v1.0.0`.
-- AI usage rows of the last Iteration 3 and Transition pull requests in `docs/management/AI_TOKEN_LOG.md`.
 
 ## 8. Next meeting
 - Date and time: Not scheduled; the next session is the final defense on Tuesday 15/12/2026.
