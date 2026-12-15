@@ -280,14 +280,16 @@ Maven expert. I analyzed the Physician functional requirements (`RF10–RF18`) a
 
 ## 7. Team-level reflection
 
-### 7.1 Planning: plan vs. reality
+### 7.1 Project Diary — Planning: plan vs. reality
+> Full chronological issue-and-fix diary: see [Engineering-Retrospective-and-Growth](https://github.com/hatimbenayad/2026-ISO2-A.05/wiki/Engineering-Retrospective-and-Growth).
+
 | Planned Milestone | Target Date | Actual Completion | Cause of Deviation | Corrective Action Taken |
 |---|---|---|---|---|
 | Inception Scope & Models (`v0.0.1`) | 08/11/2026 | 08/11/2026 | None — completed on schedule | Work divided concurrently by actor (D-001) |
 | Elaboration Baseline & Mocks (`v0.1.0`) | 13/11/2026 | 13/11/2026 | None — Deliverable 1 submitted | Synchronized PR #52 with report delivery |
 | Construction I Scope (`v0.2.0`) | 22/11/2026 | 24/11/2026 (Released) | Midterm exams (Nov 18–21) & travel | Scoped It2 to 60h, deferring non-core UCs to It3 (D-016) |
 | Santa Tecla Holiday Break | 30/10–06/11/2026 | 06/11/2026 (Completed) | University holiday | No in-person lab session; remote async `It0/It1` prep logged in Excel (`D-016`) |
-| Construction II Scope (`v0.3.0`) | 08/12/2026 | 11/12/2026 (Released) | Expanded to cover all 32 UCs (`CU01–CU32`) in 3 stages | Merged all Domain/UI/Testing PRs, `It3` design & `v0.3.0` release ([PR #215](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/215)) |
+| Construction II Scope (`v0.3.0`; `v0.4.0` consolidated) | 08/12/2026 | 11/12/2026 (Released) | Originally planned `v0.4.0` in `D-020`, but consolidated all remaining 23 UCs (`CU01–CU09`, `CU20–CU32`) in 3 RADIT stages (`#119`, `#144`, `#151`) to protect the Dec 15 deadline | Rather than publishing an empty `v0.4.0` tag, logged Decision `D-028`, shipped `v0.3.0` ([PR #215](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/215)), and transitioned directly to `v1.0.0` |
 | Final QA & Evaluation (`v1.0.0`) | 15/12/2026 | **Released (`14/12/2026`, `d7646f4`)** | Consolidated Transition & pre-submission audit | Merged `-Pquality` (`#225`), `app/` launcher (`#226`), Javadoc/JXR site & `TESTING_PLAN.md` (`#227`), `README`/Excel (`#222`), Decisions `D-028..D-032` (`#224`, `#237`, `#240`), Wiki (`#219`, `#228`), Delivery 2 `P1–P3`, and tagged `v1.0.0` (`#238`–`#239`). |
 
 ### 7.2 Use of AI agents
@@ -304,16 +306,19 @@ Maven expert. I analyzed the Physician functional requirements (`RF10–RF18`) a
   - Mandatory branch protection on `develop` and `main` with two-person peer reviews eliminated regressions.
   - Maven multi-module architecture cleanly decoupled contracts (`common-contracts`) from business logic (`server`) and interfaces (`client`).
   - Maven Wrapper (`mvnw`) enabled uniform build execution across diverse developer environments (Windows, macOS, Linux).
-- **Problems encountered:**
-  - Visual Paradigm binary files (`.vpp`) caused merge conflicts when multiple members edited the same canvas; solved by assigning one owner per actor diagram.
-  - Git commit attribution confusion when committing from secondary IDE accounts was resolved by re-linking email addresses and updating local git configurations.
+- **Problems encountered (GitHub, Maven & Integration Diary):**
+  - **Visual Paradigm & Diagram Swaps (`#68/#69`, `#214`):** Binary `.vpp` files caused merge conflicts and swapped `CU16`/`CU17`; solved by assigning one owner per actor diagram and re-drawing `CU17` (`PR #214`).
+  - **GitHub Issue & Board Workflow:** Creating issues and dragging board cards manually was slow and error-prone early on; later we structured templates and automated issue creation/pushing via `gh` CLI and Project Board automation, while fixing early email attribution mismatches cleanly.
+  - **Maven Module Isolation & `app/` Launcher (`D-030`, `#226`):** Adding an executable desktop JAR inside `client` would have violated `D-017` (`client` must not import `server`). Solved by introducing a thin 4th Maven module (`app/`) verified by `ArchUnit` (`ClientArchitectureTest`).
+  - **Concurrent UI Collision (`#196 -> #205`) & Hidden SpotBugs Defects (`#230`):** Concurrent `It3` UI PRs overwrote navigation constructors (fixed by preserving 1–5-arg constructors in `#205/#206`), and enabling `-Pquality` (`SpotBugs Max`) uncovered `35` real defects under `96%` coverage (`MockPacsAdapter` `Random`, PDF `xref` `\n` hazard), all fixed to `0`.
+  - **Standalone Swing Panels (`v1.0.0` Scope):** `PatientAppointmentView` (`CU01–CU04`) and `SystemAdminWorkspacePanel` (`CU27–CU29`) were missed from the 6-button demo sidebar before `v1.0.0` was tagged; rather than rushing a `v1.0.1`, we verified both via headless Swing/JUnit suites and documented them in [Requirements-and-use-cases](https://github.com/hatimbenayad/2026-ISO2-A.05/wiki/Requirements-and-use-cases).
 
 ### 7.4 Testing and quality
 - **Test strategy and coverage obtained:**
   - Adopted JUnit 6 Jupiter test architecture with descriptive `@DisplayName`, parameterized testing (`@ParameterizedTest`), and Arrange-Act-Assert structure.
   - Configured `jacoco-maven-plugin` (0.8.14) in the root POM enforcing a strict quality gate of **≥80% line coverage** and **≥75% branch coverage** on `mvn clean verify` alongside `Checkstyle` (`10.21.4`), `SpotBugs` (`4.10.5.0`), `ArchUnit` (`1.5.1`), and optional `PITest` (`1.30.2`).
   - **843 JUnit 6 unit & E2E tests** passing across all 4 reactor modules (`common-contracts`, `server`, `client`, `app`) with zero failures (`88.74%`–`98.83%` line coverage, `83.33%`–`93.92%` branch coverage; **95.69%** overall line / **91.27%** overall branch coverage verified on `v1.0.0`).
-  - **Delivery 2 Cross-Testing (`Testing-P1`, `Testing-P2`, `Testing-P3`):** `84` tests (`100%` line/branch) in P1, `120` tests (`100%` line/branch) in P2, and `31` tests (`96.88%` line / `100%` branch) in P3.
+  - **Delivery 2 Cross-Testing (`Testing-P1`, `Testing-P2`, `Testing-P3`):** `84` tests (`100%` line/branch) in P1, `183` tests (`100%` line/branch, incl. `PW01–PW63`) in P2, and `31` core + `EC01–EC12`/`EV01–EV22` tests in P3.
 - **Quality attributes (ISO/IEC 25010) prioritised:**
   1. **Functional Suitability:** Strict 1:1 mapping between all 32 SESCAM requirements and system use cases.
   2. **Reliability:** Non-destructive cancellation and status tracking (D-015) preventing clinical data loss.
