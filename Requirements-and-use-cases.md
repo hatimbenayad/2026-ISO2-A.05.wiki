@@ -275,6 +275,8 @@ In accordance with ISO/IEC 12207 standards and the Unified Process (UP), this ma
 | **RF31** | External SSO/EHR/PACS integrations (`CU31`) | SysAdmin | `CU31` (`#142`), `SCU13` | `CU31-communication.png` | `AdapterEndpointConfigDto` | `AdapterConfigurationService`, `MockEhrAdapter`, `MockPacsAdapter`, `AuditDashboardPanel` | `AuditMetricsBlackBoxTest`, `AdapterConfigurationServiceTest`, `MockEhrAdapterTest`, `MockPacsAdapterTest` | `v0.3.0` |
 | **RF32** | Global statistics & audit logs (`CU32`) | SysAdmin | `CU32` (`#143`), `SCU10` | `CU32-communication.png` | `AuditEntryDto` | `AuditTrailService`, `ThroughputMetrics`, `InMemoryAuditRepository`, `AuditDashboardPanel` | `AuditMetricsBlackBoxTest`, `AuditTrailServiceTest`, `ClientAuditControllerTest`, `AuditDashboardPanelTest` | `v0.3.0` |
 
+> **Desktop Launcher Scope Note (`RadiodiagnosticsDesktopApp`, `v1.0.0`):** All 32 use cases (`CU01–CU32`) are fully implemented in `common-contracts`/`server` and verified by `843` automated tests. The unified Swing launcher (`MultiRoleNavigationContainer`) wires the 6 primary demonstration cards (`PHYSICIAN`, `BILLING`, `ADMISSIONS`, `PATIENT_HISTORY`, `PDF_VIEWER`, and `AUDIT_DASHBOARD` for `CU30–CU32`); standalone secondary panels `PatientAppointmentView` (`CU01–CU04`) and `SystemAdminWorkspacePanel` (`CU27–CU29`, along with `ExamTypeCatalogService` / `ClientAdminController`) are verified directly via their headless Swing and black-box JUnit suites (`PatientAppointmentBlackBoxTest`, `AdminManagementBlackBoxTest`, `SystemAdminWorkspacePanelTest`).
+
 ---
 
 ## 7. Analysis & Design Diagrams Index (`docs/diagrams/`)
