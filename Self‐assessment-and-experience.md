@@ -192,38 +192,45 @@ Git expert, planning analyst and backend developer. In Inception/Elaboration I d
 ## 5. Mina Özdoğan — Maven expert
 
 ### 5.1 Role and responsibilities
-Maven expert, analysis, and architecture lead. I analyzed the Patient actor functional requirements (`RF01–RF09`), authored the Patient client use case diagram, assembled the master `GeneralClientDiagram.vpp`, resolved the central Physician–Patient actor generalization (Issue #28), and verified cross-platform Maven Wrapper execution.
+Maven expert and analysis contributor, and owner of the System Administrator user and catalogue features (`CU27–CU29`). I analyzed the Patient actor functional requirements (`RF01–RF09`), authored the Patient client use case diagram, assembled the master `GeneralClientDiagram.vpp`, resolved the Physician–Patient actor generalization (Issue #28), and used the Maven Wrapper (`mvnw.cmd`) for all my Windows builds.
 
 ### 5.2 Contributions (with evidence)
 | Area | What I did | Evidence |
 |---|---|---|
 | Patient Use Cases | Analyzed RF01–RF09 and authored Patient client use case diagram | [PR #20](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/20), [Issue #7](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/7), `docs/diagrams/use-cases/client/patient/` |
-| Master Diagram Assembly | Assembled master `GeneralClientDiagram.vpp` consolidating all 4 actor packages | [PR #54](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/54), `docs/diagrams/GeneralClientDiagram.png` |
-| Actor Generalization | Modeled Physician specializing Patient (`Physician ──▷ Patient`) resolving Issue #28 | [PR #51](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/51), [Issue #28](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/28) |
-| Maven Wrapper Tooling | Tested multi-platform Maven build and verified `mvnw` execution across OS environments | [PR #53](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/53), `.mvn/wrapper/` |
+| Master Diagram Assembly | Assembled master `GeneralClientDiagram.vpp` consolidating all 4 actor packages | [PR #54](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/54), [Issue #35](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/35), `docs/diagrams/GeneralClientDiagram.png` |
+| Actor Generalization | Modeled Physician specializing Patient (`Physician ──▷ Patient`) resolving Issue #28 | [PR #51](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/51), [Issue #28](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/28), [Issue #36](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/36) |
 | Peer Review | Conducted peer reviews of Administrative and Physician use case models | [PR #19](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/19), [PR #21](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/21) |
-| Construction I & II (`CU27–CU29`) | Implemented `UserAccountService`, `ModalityCatalogService`, `ExamTypeCatalogService`, SysAdmin Swing console & EP/BVA black-box suite | [PR #199](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/199), [PR #200](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/200), [PR #201](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/201), `docs/testing/it3-admin-management-test-design.md` |
-| Delivery 2 (`P1`, `P2`, `P3`) | Co-authored `Testing-P2` `develop` code, `P1` Theory PDF, and `P3` JUnit `hotfix` (`31` tests) | [`Testing-P1`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P1), [`Testing-P2`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P2), [`Testing-P3`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P3) |
+| BCE Communication Diagrams (It2) | Drew the analysis communication diagrams for CU10, CU11, CU12, CU13, CU16 and CU18 (boundary–control–entity) in Visual Paradigm | [PR #95](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/95)–[PR #100](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/100), `docs/diagrams/analysis/` |
+| Mock EHR / PACS Adapters (It2) | Implemented deterministic mock adapters for the external EHR (`E02`) and PACS (`E04`) systems with unit tests (`D-012`) | [PR #110](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/110), `server/src/main/java/es/uclm/esi/iso2/server/adapters/` |
+| Construction II (`CU27–CU29`) | Implemented `UserAccountService`, `ModalityCatalogService`, `ExamTypeCatalogService` (deactivation with `deactivatedAt`, `D-015`), the SysAdmin Swing console and the EP/BVA black-box suite (45 rows) | [PR #199](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/199), [PR #200](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/200), [PR #201](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/201), `docs/testing/it3-admin-management-test-design.md` |
+| Delivery 2 (`P1`, `P2`, `P3`) | Co-authored `Testing-P2` `develop` code (`StudentProfile`), the `P1` Theory PDF, and the `P3` JUnit suite on `hotfix` (`IrrigationControllerTest` MC/DC and `IrrigationControllerEachChoiceTest` Each Choice, 50 of the 95 tests) | [`Testing-P1`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P1), [`Testing-P2`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P2), [`Testing-P3`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P3) |
 
 ### 5.3 What went well
 - Applying UML actor generalization (`Physician ──▷ Patient`) eliminated redundant use case duplication across the client model.
-- The Maven Wrapper setup ensured all team members could build and test the project without local Maven version mismatches.
+- In It3, building against the shared `IAdminService` contract (#120) let me develop and test the server services and the Swing console independently, using `NoOpAdminService` in the client tests.
+- In Delivery 2, choosing boundary values (29/30/31 and 429/430/431 minutes) for the P1 report paid off: combined with error guessing they killed every killable mutant with only 26 test cases.
 
 ### 5.4 What went wrong or was difficult
 - Consolidating four independently created `.vpp` models into one master diagram caused connector overlapping that required manual tidying.
-- Balancing patient appointment management use cases against administrative scheduling workflows required iterative boundary definition.
+- My SysAdmin Swing panel was finished and tested, but wiring it into the main navigation (`MultiRoleNavigationContainer`) was not part of my issue and was not done before the release, so it is not reachable from the `v1.0.0` launcher.
+- I first implemented deactivation without a timestamp and had to amend my commit after re-reading `D-015` in `AGENTS.md`.
+- I was travelling at the start of It3 (risk `R02`), so my Stage 1 diagrams were reassigned and I caught up on the code afterwards.
+- In P3, the first test split only covered MC/DC, so the Each Choice, pairwise and decision coverage suites (sections 6–8) were added in the final audit.
 
 ### 5.5 What I learned
-- **Software configuration management:** How the Maven Wrapper guarantees reproducible build environments across developer machines.
-- **Unified Process / planning:** How use case package structuring in Analysis prevents complexity explosions in large systems.
-- **Working with AI agents under human control:** AI assistants help format UML stereotypes and verify package namespaces, but human spatial reasoning is required for clean diagram layouts.
-- **Teamwork and coordination:** The value of collaborative modeling sessions to agree on actor boundaries before individual drafting.
+- **Unified Process / analysis:** How BCE communication diagrams turn a use case into the boundary, control and entity classes that later appear in the code.
+- **Testing:** In the P1 report, mutation analysis showed that full decision coverage (7 tests) killed only 75% of the mutants, while pairwise and boundary values with error guessing killed all of them. Coverage is not the same as fault detection.
+- **Working with AI agents under human control:** AI (Copilot) wrote most of the code from my prompts, but I had to design the test cases, check every file against the issue and the team rules, and log the usage (`D-014`).
+- **Teamwork and coordination:** Stacked branches (`test/*` on top of `feature/*`) and one reviewer per pair (`D-009`) kept parallel work reviewable.
 
 ### 5.6 What I would do differently
 - Define standardized Visual Paradigm styling templates (font sizes, box dimensions) before individual modeling begins.
+- Include the navigation wiring in the same issue as a UI panel, so a feature is not "done" until it can be reached in the app.
+- Check a test split against every required section of the statement before starting, not at the end.
 
 ### 5.7 Self-grade of my contribution
-**9.0 / 10** — Authored the patient use case model, assembled `GeneralClientDiagram`, resolved `Physician ──▷ Patient` (`#28`), delivered SysAdmin (`CU27–CU29`) backend/UI/tests, and co-delivered Delivery 2 (`P2`/`P1`/`P3`).
+**9.0 / 10** — Authored the patient use case model, assembled `GeneralClientDiagram`, resolved `Physician ──▷ Patient` (`#28`), drew six It2 BCE communication diagrams and the mock EHR/PACS adapters, delivered SysAdmin (`CU27–CU29`) backend/UI/tests, and co-delivered Delivery 2 (`P2`/`P1`/`P3`, 50 of the 95 P3 tests).
 
 ---
 
