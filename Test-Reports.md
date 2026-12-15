@@ -166,7 +166,7 @@ Total individual target commitment: **60.0 hours / member** (**360.0 hours** tot
 | **Hatim Ben Ayad** | `@hatimbenayad` | Project Coordinator & QA Lead | **60.0 h** | 100.0% | 0.0 h | Coordination, Admissions (`CU19–CU23`), Releases (`v0.1.0–v1.0.0`), P3 PDF & P2 `hotfix` |
 | **Felipe Dionisio** | `@Felipe-Dionisio` | Software Architect & Server Lead | **60.0 h** | 100.0% | 0.0 h | `It1/It2/It3` Server design, Audit & Adapters (`CU30–CU32`), P1 code & P2 `hotfix` |
 | **Mina Özdoğan** | `@minaOZ` | Maven Expert & SysAdmin Lead | **60.0 h** | 100.0% | 0.0 h | BCE diagrams, `E02/E04` mocks, SysAdmin (`CU27–CU29`), P1 PDF, P2 code & P3 `hotfix` |
-| **Ayça Görgülü** | `@aycagorgulu0` | Maven Expert & Billing Lead | **60.0 h** | 100.0% | 0.0 h | BCE diagrams (`CU14–CU17`), Reports & Billing (`CU24–CU26`), P1 PDF, P2 code & P3 `hotfix` |
+| **Ayça Görgülü** | `@aycagorgulu0` | Maven Expert & Billing Lead | **60.0 h** | 100.0% | 0.0 h | BCE diagrams (`CU14, CU15, CU17`), Reports & Billing (`CU24–CU26`), P1 PDF, P2 code & P3 `hotfix` |
 | **Berke Taha Özdemir** | `@berquepica` | Git Expert & Client UI Engineer | **60.0 h** | 100.0% | 0.0 h | `It2/It3` Client design, Notifications & Multi-Role UI (`CU05–CU09`), P3 code & P1 `hotfix` |
 | **Beyza Nur Balota** | `@beyzabalota1` | Git Expert & Backend Engineer | **60.0 h** | 100.0% | 0.0 h | Patient Self-Service (`CU01–CU04`), Orders (`CU10–CU12`, `CU16`), P3 code, P2 PDF & P1 `hotfix` |
 | **Team Total** | *All 6 Members* | *Group A.05 Roster* | **360.0 h** | **100.0%** | **0.0 h** | **99 Work Packages Logged (`LOG-001`–`LOG-099`)** |
