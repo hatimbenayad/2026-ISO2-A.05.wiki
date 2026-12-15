@@ -312,8 +312,20 @@ Maven expert. I analyzed the Physician functional requirements (`RF10–RF18`) a
   2. **Reliability:** Non-destructive cancellation and status tracking (D-015) preventing clinical data loss.
   3. **Maintainability:** Modular Maven architecture, high unit test coverage, and clear interface decoupling.
 
-### 7.5 Main lessons for a future project
+### 7.5 Main lessons for a future project (Tips for Next Year's Students)
 1. **Enforce Automated SQA on Day One:** Setting up automated coverage gates (JaCoCo) and CI workflows early prevents technical debt from accumulating during Construction.
 2. **Modularize Modeling Assets:** Binary UML files (`.vpp`) must be decomposed into independent sub-models by package from the start to prevent integration bottlenecks.
 3. **Spec-Driven AI Governance:** Generative AI is a massive productivity multiplier for implementation and test scaffolding, but only when guided by unambiguous human specifications, rigorous contract definitions, and mandatory peer-review gates.
+
+### 7.6 Group Self-Assessment & End-to-End Traceability Trail
+* **Proposed Group Grade:** **9.5 / 10** — All 6 team members contributed across all Unified Process phases (`It0` Inception through `It4` Transition), delivering all 32 functional requirements (`CU01–CU32`) 1:1 with `843` passing JUnit 6 tests (`95.69%` line / `91.27%` branch coverage, `0` Checkstyle violations, `0` SpotBugs defects), full Git Flow branch retention (`242` PRs, `4` SemVer releases `v0.1.0–v1.0.0`), continuous time & AI token accounting (`360.0 h` RADIT + `AI_TOKEN_LOG.md`), and all 3 Delivery 2 cross-testing repositories (`P1`, `P2`, `P3`).
+* **End-to-End Traceability Example (`RF19` — Patient Registration and Discharge):**
+  1. **Requirement (`It0`):** `RF19` (*Patient registration and discharge*) assigned to Administrative Staff ([Issue #9](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/9), [PR #19](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/19)) and documented in [Requirements-and-use-cases](https://github.com/hatimbenayad/2026-ISO2-A.05/wiki/Requirements-and-use-cases).
+  2. **Analysis & Design (`It1`):** BCE communication diagram (`docs/diagrams/analysis/CU19-communication.{png,vpp}` and `docs/diagrams/design/CU19-register-patient-communication.{png,vpp}`) and class architecture (`It1-baseline-design.svg`, `D-015` non-destructive discharge, `D-017` contract decoupling).
+  3. **Contracts & Implementation (`It1` -> `It3`):** Domain models and interface (`Patient`, `PatientDto`, `MedicalRecord`, `IPatientRegistryService` in `common-contracts`), implemented by `PatientRegistryService` and `InMemoryPatientRepository` (`server`, [PR #52](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/52)) and surfaced in `AdmissionsWorkspacePanel` (`client`).
+  4. **Verification & Releases:** Verified by `PatientRegistryServiceTest`, `InMemoryPatientRepositoryTest`, `PatientTest`, and `EndToEndWorkflowTest`, shipped in [Release `v0.1.0`](https://github.com/hatimbenayad/2026-ISO2-A.05/releases/tag/v0.1.0) and consolidated into [Release `v1.0.0`](https://github.com/hatimbenayad/2026-ISO2-A.05/releases/tag/v1.0.0) (`d7646f4`).
+
+### 7.7 Course Evaluation
+* **What we liked:** Learning software engineering as an integrated lifecycle rather than isolated coding—combining Unified Process planning (RADIT, effort estimation, risks), real Git Flow (`develop`/`main`, PR peer reviews, branch protection), multi-module Maven + JaCoCo/Checkstyle/SpotBugs/Site reporting, and cross-testing (`P1–P3`) mirrored how real engineering teams work. Using AI under strict human-in-the-loop (HITL) control also taught us where AI helps and where human architectural judgment is irreplaceable.
+* **What we found challenging / would change:** Coordinating binary Visual Paradigm (`.vpp`) merges across 6 engineers created avoidable friction compared to text-based or modular diagrams, and the heavy overlap between `It3` construction, Transition, and Delivery 2 in the final two weeks made scheduling tight alongside exams. Having a brief checkpoint template for Delivery 2 (`Testing-P1..P3`) earlier in the semester would make the cross-pair handoffs even smoother.
 
