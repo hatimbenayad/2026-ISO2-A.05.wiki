@@ -145,8 +145,6 @@ Git expert, UI lead, and integration engineer. Across `It0–It4` and Delivery 2
 
 ## 4. Beyza Nur Balota — Git expert
 
-## 4. Beyza Nur Balota — Git expert
-
 ### 4.1 Role and responsibilities
 Git expert, planning analyst and backend developer. In Inception/Elaboration I drafted the team constraints, the Team Availability and capacity model (66 person-hours/week, blackout dates) and the project Risk Matrix for Theoretical Assignment 1. In Construction I and II I owned the examination order backend (`CU10–CU12`, `CU16`) and the complete patient self-service stack (`CU01–CU04`) from analysis diagrams to server, Swing views and black-box tests. In Delivery 2 I worked in Pair 3 (with Berke) on P3 code, the P2 theory report and the P1 JUnit suite.
 
@@ -307,7 +305,7 @@ Maven expert. I analyzed the Physician functional requirements (`RF10–RF18`) a
 - **Test strategy and coverage obtained:**
   - Adopted JUnit 6 Jupiter test architecture with descriptive `@DisplayName`, parameterized testing (`@ParameterizedTest`), and Arrange-Act-Assert structure.
   - Configured `jacoco-maven-plugin` (0.8.14) in the root POM enforcing a strict quality gate of **≥80% line coverage** and **≥75% branch coverage** on `mvn clean verify` alongside `Checkstyle` (`10.21.4`), `SpotBugs` (`4.10.5.0`), `ArchUnit` (`1.5.1`), and optional `PITest` (`1.30.2`).
-  - **842 JUnit 6 unit & E2E tests** passing across all 4 reactor modules (`common-contracts`, `server`, `client`, `app`) with zero failures (`88.74%`–`98.81%` line coverage, `83.33%`–`93.81%` branch coverage; **95.66%** overall line / **91.18%** overall branch coverage on `develop` ahead of `v1.0.0`).
+  - **843 JUnit 6 unit & E2E tests** passing across all 4 reactor modules (`common-contracts`, `server`, `client`, `app`) with zero failures (`88.74%`–`98.83%` line coverage, `83.33%`–`93.92%` branch coverage; **95.69%** overall line / **91.27%** overall branch coverage verified on `v1.0.0`).
   - **Delivery 2 Cross-Testing (`Testing-P1`, `Testing-P2`, `Testing-P3`):** `84` tests (`100%` line/branch) in P1, `120` tests (`100%` line/branch) in P2, and `31` tests (`96.88%` line / `100%` branch) in P3.
 - **Quality attributes (ISO/IEC 25010) prioritised:**
   1. **Functional Suitability:** Strict 1:1 mapping between all 32 SESCAM requirements and system use cases.
