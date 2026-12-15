@@ -4,7 +4,7 @@
 > **Repository:** [hatimbenayad/2026-ISO2-A.05](https://github.com/hatimbenayad/2026-ISO2-A.05)  
 > **Course:** Software Engineering II (ISO2) · Academic Year 2026/2027  
 > **Lab Reference:** S.04.02 (Test Report Automation with Maven)  
-> **Audit Status:** `It4 — Transition` Verified on `develop` (`PR #232` / `13/12/2026`, `v1.0.0` Ready)
+> **Audit Status:** `It4 — Transition` **Released [`v1.0.0`](https://github.com/hatimbenayad/2026-ISO2-A.05/releases/tag/v1.0.0)** (`main` @ `d7646f4`, `PR #238`; synced on `develop` @ `PR #239` / `PR #240`)
 
 ---
 
@@ -32,26 +32,28 @@ This table is updated in every iteration to demonstrate continuous testing quali
 | **24/11/2026** | **It2 — Construction I (Release `v0.2.0`)** | [`v0.2.0`](https://github.com/hatimbenayad/2026-ISO2-A.05/releases/tag/v0.2.0) (PR #118) | `common-contracts`<br>`server`<br>`client` | All It2 Suites | 0 | 0 | $\ge 75.0\%$ | $\ge 70.0\%$ | **RELEASED** |
 | **11/12/2026** | **It3 — Construction II (Release `v0.3.0`)** | [`8fbe24e`](https://github.com/hatimbenayad/2026-ISO2-A.05/releases/tag/v0.3.0) (PR #215) | `common-contracts`<br>`server`<br>`client` | 90<br>612<br>131 | 0<br>0<br>0 | 0<br>0<br>0 | **88.57%**<br>**98.81%**<br>**95.38%** | **91.86%**<br>**93.81%**<br>**89.46%** | **RELEASED** |
 | **13/12/2026** | **It4 — Transition (`0.4.0-SNAPSHOT` / `v1.0.0` Prep)** | [`PR #230–#232`](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/232) | `common-contracts`<br>`server`<br>`client`<br>`app` | 90<br>614<br>133<br>5 | 0<br>0<br>0<br>0 | 0<br>0<br>0<br>0 | **88.74%**<br>**98.81%**<br>**94.42%**<br>**92.36%** | **88.30%**<br>**93.81%**<br>**87.26%**<br>**83.33%** | **PASSED (`-Pquality`)** |
+| **14/12/2026** | **It4 — Final Release (`v1.0.0`)** | [`d7646f4`](https://github.com/hatimbenayad/2026-ISO2-A.05/releases/tag/v1.0.0) (PR #238) | `common-contracts`<br>`server`<br>`client`<br>`app` | 90<br>615<br>133<br>5 | 0<br>0<br>0<br>0 | 0<br>0<br>0<br>0 | **88.74%**<br>**98.83%**<br>**94.42%**<br>**92.57%** | **88.30%**<br>**93.92%**<br>**87.26%**<br>**83.33%** | **RELEASED (`v1.0.0`)** |
 
 ---
 
-## 3. Current Test Execution Summary (Transition Verified on `develop` — 13/12/2026)
+## 3. Current Test Execution Summary (Release `v1.0.0` Verified — `.\mvnw.cmd -B -Pquality clean verify`)
 
-* **Total Tests Executed (`-Pquality clean verify`):** **842 tests** (`0` failures, `0` errors, `0` skipped):
-  * `common-contracts`: **90 tests** (Domain entities, DTOs, access roles, admissions, appointments, billing, admin/audit contracts).
-  * `server`: **614 tests** (`PatientRegistryService`, `ExaminationOrderService`, `DiagnosticReportService`, `AppointmentService`, `AdmissionsService`, `BillingService`, `UserAccountService`, `ModalityCatalogService`, `ExamTypeCatalogService`, `AuditTrailService`, `BackupService`, `AdapterConfigurationService`, `NotificationHistoryService`, mock adapters, and `ArchitectureFitnessTest`).
-  * `client`: **133 tests** (`MultiRoleNavigationContainer`, `MainWindowFrame`, `PhysicianWorkspacePanel`, `BillingWorkspacePanel`, `AdmissionsWorkspacePanel`, `PatientAppointmentView`, `ClinicalHistoryPanel`, `PdfExportViewerPanel`, `SystemAdminWorkspacePanel`, `AuditDashboardPanel`, and `ClientArchitectureTest`).
-  * `app`: **5 tests** (`EndToEndWorkflowTest` full lifecycle & `D-015`/`D-018` boundaries + `RadiodiagnosticsDesktopAppTest`).
+* **Total Tests Executed (`116` Suites):** **843 tests** (`0` failures, `0` errors, `0` skipped):
+  * `common-contracts` (`18` suites): **90 tests** (Domain entities, DTOs, access roles, admissions, appointments, billing, admin/audit contracts).
+  * `server` (`77` suites): **615 tests** (`PatientRegistryService`, `ExaminationOrderService`, `DiagnosticReportService`, `AppointmentService`, `AdmissionsService`, `BillingService`, `UserAccountService`, `ModalityCatalogService`, `ExamTypeCatalogService`, `AuditTrailService`, `BackupService`, `AdapterConfigurationService`, `NotificationHistoryService`, mock adapters, and `ArchitectureFitnessTest`).
+  * `client` (`19` suites): **133 tests** (`MultiRoleNavigationContainer`, `MainWindowFrame`, `PhysicianWorkspacePanel`, `BillingWorkspacePanel`, `AdmissionsWorkspacePanel`, `PatientAppointmentView`, `ClinicalHistoryPanel`, `PdfExportViewerPanel`, `SystemAdminWorkspacePanel`, `AuditDashboardPanel`, and `ClientArchitectureTest`).
+  * `app` (`2` suites): **5 tests** (`EndToEndWorkflowTest` full lifecycle & `D-015`/`D-018` boundaries + `RadiodiagnosticsDesktopAppTest`).
 * **Static Analysis & Mutation Quality Checks:**
   * **Checkstyle (`3.6.0` / `10.21.4`):** **0 violations** across all modules (`MethodLength <= 120`, `CyclomaticComplexity <= 12`).
   * **SpotBugs (`4.10.5.0`):** **0 bugs** across all modules (`Max` effort, `Medium` threshold).
   * **PITest (`-Pmutation`, `common-contracts` spot-check):** **120 / 143 mutants killed (`84%` mutation coverage, `94%` test strength)**.
-* **Live Coverage Breakdown (Verified via JaCoCo CSV on `develop`):**
+* **Live Coverage Breakdown (Verified via JaCoCo CSV on `1.0.0`):**
   * `common-contracts`: **88.74% Line Coverage** (`410 / 462` lines) · **88.30% Branch Coverage** (`83 / 94` branches).
-  * `server`: **98.81% Line Coverage** (`1,829 / 1,851` lines) · **93.81% Branch Coverage** (`728 / 776` branches).
+  * `server`: **98.83% Line Coverage** (`1,856 / 1,878` lines) · **93.92% Branch Coverage** (`742 / 790` branches).
   * `client`: **94.42% Line Coverage** (`1,641 / 1,738` lines) · **87.26% Branch Coverage** (`363 / 416` branches).
-  * `app`: **92.36% Line Coverage** (`133 / 144` lines) · **83.33% Branch Coverage** (`15 / 18` branches).
-  * **Combined Reactor Bundle:** **95.66% Line Coverage** (`4,013 / 4,195`) · **91.18% Branch Coverage** (`1,189 / 1,304`).
+  * `app`: **92.57% Line Coverage** (`137 / 148` lines) · **83.33% Branch Coverage** (`15 / 18` branches).
+  * **Combined Reactor Bundle:** **95.69% Line Coverage** (`4,044 / 4,226`) · **91.27% Branch Coverage** (`1,203 / 1,318`).
+* **JaCoCo Exclusion Note (`client/pom.xml`):** `MainWindowFrame.class` (Swing AWT frame bootstrap) and `NoOpOrderService.class` (offline UI prototype stub) are explicitly excluded in `client/pom.xml` from `jacoco:check`, while live multi-module desktop wiring is directly tested in `app/` (`RadiodiagnosticsDesktopAppTest`, `EndToEndWorkflowTest`, `92.57%` line coverage).
 * **Quality Gate Verdict:** Every module exceeds the hardened `80%` line / `75%` branch threshold (`AGENTS.md` + `#225`).
 
 ---
@@ -87,7 +89,9 @@ target/staging/
 
 > **Note:** As specified in Lab S.04.02 (Slide 13), do not open `target/site/index.html` directly, as relative module links are only resolved inside `target/staging/`.
 
-### Staged Report Screenshots (`v0.3.0` / `0.4.0-SNAPSHOT` — Verified 12/12/2026)
+### Staged Report Screenshots (`v0.3.0` Baseline Staging Archive — `833` -> `843` Tests in `v1.0.0`)
+
+> *Note: The visual captures below were taken from `target/staging/index.html` on `v0.3.0` (`833` tests across `common-contracts`, `server`, `client`); Section 3 above records the live final `v1.0.0` verification (`843` tests across all `4` modules including `app/`, under the upgraded `>= 80% / >= 75%` gate and `-Pquality`).*
 
 #### Unified Staging Portal (`target/staging/index.html`)
 ![Maven Site Staging Portal](images/01-staging-home.png)
@@ -150,7 +154,7 @@ In accordance with course guidelines (*Lab S.04.02 Slide 22: "Always log today's
 | **Week 09 (17/11 – 23/11)** | **It2 Construction I & Lab S.04.02** | Parent POM report configuration; Test Reports Wiki published; 3 Testing repositories scaffolded (P1, P2, P3); CU10–CU18 started (#81–#87). | ✅ **86 Tests Passed** |
 | **Week 10 (24/11 – 30/11)** | **Release `v0.2.0` Quality Gate** | Swing UI order entry, diagnostic report services, and mock adapters merged; JaCoCo gate verified; Release `v0.2.0` tagged. | ✅ **Released `v0.2.0`** |
 | **Week 11 (01/12 – 07/12)** | **It3 Construction II** | Patient portal, appointments, admissions (`CU20–CU23`), billing, notifications, and audit services (`CU30–CU32` server) merged. | ✅ **757 Tests Passed** |
-| **Week 12 (08/12 – 15/12)** | **It3 Release & Transition (`v0.3.0`)** | Admissions (`CU20–CU23`), Billing (`CU24–CU26`), SysAdmin (`CU27–CU29`), Audit (`CU30–CU32`), `It3` design & `v0.3.0` (`#215`); Delivery 2 `hotfix` suites; Lab S.04.02 site (`#218`). | ✅ **833 Tests Passed (`v0.3.0`)** |
+| **Week 12 (08/12 – 15/12)** | **It3 Release, Transition & `v1.0.0`** | Admissions (`CU20–CU23`), Billing (`CU24–CU26`), SysAdmin (`CU27–CU29`), Audit (`CU30–CU32`), `It3` design, `v0.3.0` (`#215`), `app/` launcher, `-Pquality`, `site:stage`, Delivery 2 `hotfix` suites, and **Release `v1.0.0`** (`PR #238`). | ✅ **843 Tests Passed (`v1.0.0`)** |
 
 ---
 
@@ -159,7 +163,7 @@ Total individual target commitment: **60.0 hours / member** (**360.0 hours** tot
 
 | Team Member | GitHub Handle | Primary Assigned Role | Logged Hours | % Quota Completed | Remaining Hours | Active Responsibility Focus |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- |
-| **Hatim Ben Ayad** | `@hatimbenayad` | Project Coordinator & QA Lead | **60.0 h** | 100.0% | 0.0 h | Coordination, Admissions (`CU19–CU23`), Releases (`v0.1.0–v0.3.0`), P3 PDF & P2 `hotfix` |
+| **Hatim Ben Ayad** | `@hatimbenayad` | Project Coordinator & QA Lead | **60.0 h** | 100.0% | 0.0 h | Coordination, Admissions (`CU19–CU23`), Releases (`v0.1.0–v1.0.0`), P3 PDF & P2 `hotfix` |
 | **Felipe Dionisio** | `@Felipe-Dionisio` | Software Architect & Server Lead | **60.0 h** | 100.0% | 0.0 h | `It1/It2/It3` Server design, Audit & Adapters (`CU30–CU32`), P1 code & P2 `hotfix` |
 | **Mina Özdoğan** | `@minaOZ` | Maven Expert & SysAdmin Lead | **60.0 h** | 100.0% | 0.0 h | BCE diagrams, `E02/E04` mocks, SysAdmin (`CU27–CU29`), P1 PDF, P2 code & P3 `hotfix` |
 | **Ayça Görgülü** | `@aycagorgulu0` | Maven Expert & Billing Lead | **60.0 h** | 100.0% | 0.0 h | BCE diagrams (`CU14–CU17`), Reports & Billing (`CU24–CU26`), P1 PDF, P2 code & P3 `hotfix` |
@@ -178,9 +182,9 @@ Demonstrates balanced engineering distribution across the Unified Process discip
 | **Analysis** | Software Architect | **76.5 h** | 21.3% | Boundary-Control-Entity (BCE) communication diagrams (`CU01–CU32`) |
 | **Design** | System Designer | **42.0 h** | 11.7% | `common-contracts` DTOs (`#165`) and `It1`/`It2`/`It3` Client & Server Class Diagrams |
 | **Implementation** | Programmer / Developer | **81.0 h** | 22.5% | Full `server` & Desktop Swing `client` (`CU01–CU32`) + Delivery 2 implementations |
-| **Testing** | Quality Engineer | **80.0 h** | 22.2% | 842 JUnit 6 tests (`95.66%` line / `91.18%` branch cov), Black-Box EP/BVA specs, Delivery 2 `P1–P3` PDF & `hotfix` suites |
+| **Testing** | Quality Engineer | **80.0 h** | 22.2% | 843 JUnit 6 tests (`95.69%` line / `91.27%` branch cov), Black-Box EP/BVA specs, Delivery 2 `P1–P3` PDF & `hotfix` suites |
 | **Configuration** | SCM / DevOps Engineer | **18.5 h** | 5.1% | 4-Module Maven hierarchy (`app/` wrapper), Git Flow protection, `-Pquality` CI checks, Javadoc/JXR Maven Site staging |
-| **Management** | Project Coordinator | **26.5 h** | 7.4% | Minutes `01–10`, Releases `v0.0.1–v0.3.0`, Time-tracking Excel, `AI_TOKEN_LOG.md` |
+| **Management** | Project Coordinator | **26.5 h** | 7.4% | Minutes `01–12`, Releases `v0.0.1–v1.0.0`, Time-tracking Excel, `AI_TOKEN_LOG.md` |
 | **Total Project Effort** | *All Disciplines* | **360.0 h** | **100.0%** | Synchronized with `docs/management/Time_Tracking_ISO2_A05.xlsx` |
 
 ---
@@ -189,6 +193,6 @@ Demonstrates balanced engineering distribution across the Unified Process discip
 
 In accordance with Decision `D-024` and `#114`, generative AI assistance across Inception through Transition is tracked in [`docs/management/AI_TOKEN_LOG.md`](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/management/AI_TOKEN_LOG.md) using the project's empirical token model ($\text{Prompts} \times 400 + \text{Context Files} \times 1{,}200 + \text{Generated LOC} \times 25$):
 
-- **Cumulative Estimated Tokens:** **$\approx 894{,}500$ tokens** across Copilot, Gemini CLI, and Claude-assisted engineering sessions (`It0–It4` + Delivery 2).
-- **Human-in-the-Loop (HITL) Review Effort:** **$43.75$ hours** of human specification authoring, architectural validation, and PR verification ($\approx 38\%$ review latency, inside `D-014`'s budgeted `35%–45%` envelope).
+- **Cumulative Estimated Tokens:** **$979{,}550$ tokens** across 32 Copilot, Gemini CLI, and Claude-assisted engineering sessions (`It0–It4` + Delivery 2).
+- **Human-in-the-Loop (HITL) Review Effort:** **$50.25$ hours** of human specification authoring, architectural validation, and PR verification ($\approx 39\%$ review latency, inside `D-014`'s budgeted `35%–45%` envelope).
 - **Governance Documents:** [`docs/TESTING_PLAN.md`](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/TESTING_PLAN.md) · [`docs/MAINTENANCE_PLAN.md`](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/MAINTENANCE_PLAN.md) · [`docs/management/AI_TOKEN_LOG.md`](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/management/AI_TOKEN_LOG.md)

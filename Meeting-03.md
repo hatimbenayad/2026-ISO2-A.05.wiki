@@ -54,7 +54,7 @@ which was not on the wiki yet.
 | Task | Responsible member | Deadline | GitHub Issue |
 |------|--------------------|----------|--------------|
 | Combined Patient–Physician client diagram | Ayça and Mina | Friday 06/11/2026 | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/28 |
-| Review each other's diagrams: Mina ↔ Ayça | Mina and Ayça | Friday 06/11/2026 | To be added |
+| Review each other's diagrams: Mina ↔ Ayça | Mina and Ayça | Friday 06/11/2026 | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/28, https://github.com/hatimbenayad/2026-ISO2-A.05/pull/51 |
 | Create the branch for the server diagram and upload it through a PR | Berke | Friday 06/11/2026 | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/29 |
 | Populate the Planification wiki page with the constraints and assumptions | Balota | Friday 06/11/2026 | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/18, https://github.com/hatimbenayad/2026-ISO2-A.05/issues/31 |
 | Review each other's diagrams: Hatim ↔ Felipe | Hatim and Felipe | Friday 06/11/2026 | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/30 |

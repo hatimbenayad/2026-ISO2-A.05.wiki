@@ -24,21 +24,21 @@ development evidence.
 > **Evaluator Quick Links:**
 > - **Desktop User Manual:** [`docs/USER_MANUAL.md`](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/USER_MANUAL.md) (Executable JAR + Live Demo Role Switcher)
 > - **Testing & Maintenance Plans:** [`docs/TESTING_PLAN.md`](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/TESTING_PLAN.md) · [`docs/MAINTENANCE_PLAN.md`](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/MAINTENANCE_PLAN.md)
-> - **Latest Release & Decisions:** [Release `v0.3.0`](https://github.com/hatimbenayad/2026-ISO2-A.05/releases/tag/v0.3.0) · [`DECISIONS.md` (`D-001`–`D-030`)](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/DECISIONS.md)
+> - **Latest Release & Decisions:** [Release `v1.0.0`](https://github.com/hatimbenayad/2026-ISO2-A.05/releases/tag/v1.0.0) · [`DECISIONS.md` (`D-001`–`D-032`)](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/DECISIONS.md)
 > - **Master Traceability & Test Evidence:** [Master RTM (`RF01–RF32`)](Requirements-and-use-cases#6-master-requirements-traceability-matrix-rtm) · [Test Reports & Screenshots](Test-Reports) · [Testing Part (`P1–P3`)](#testing-part)
 
 ## Current progress
 
-Last updated: 13 December 2026
+Last updated: 15 December 2026
 
 | Area | Current position |
 |---|---|
-| Repository and workflow | Git Flow enforced on `develop` and `main`; Releases `v0.0.1`, `v0.1.0`, `v0.2.0`, and **`v0.3.0`** published (`v1.0.0` Transition finalizing). |
-| Project documentation | Wiki structure, Meeting Minutes (`01–10`), `DECISIONS.md` (`D-001–D-030`), `USER_MANUAL.md`, `TESTING_PLAN.md`, `MAINTENANCE_PLAN.md`, and `Time_Tracking_ISO2_A05.xlsx` synced. |
-| Requirements & Use Cases | `RF01–RF32` mapped to `CU01–CU32` across 4 human roles and 4 external actors (`E01–E04`) with `D-029` reconciliation. |
+| Repository and workflow | Git Flow enforced on `develop` and `main`; Releases `v0.0.1`, `v0.1.0`, `v0.2.0`, `v0.3.0`, and **`v1.0.0`** published (`d7646f4` / PR `#238`). |
+| Project documentation | Wiki structure, Meeting Minutes (`01–12`), `DECISIONS.md` (`D-001–D-032`), `USER_MANUAL.md`, `TESTING_PLAN.md`, `MAINTENANCE_PLAN.md`, `AI_TOKEN_LOG.md`, and `Time_Tracking_ISO2_A05.xlsx` synced. |
+| Requirements & Use Cases | `RF01–RF32` mapped to `CU01–CU32` across 4 human roles and 4 external actors (`E01–E04`) with `D-029` & `D-032` reconciliations. |
 | Analysis & Design | All BCE communication diagrams (`CU01–CU32`) and `It1`/`It2`/`It3` component design diagrams completed. |
-| Implementation & Launcher | `common-contracts`, `server`, `client`, and `app` (`RadiodiagnosticsDesktopApp`, Demo Role Switcher, shaded JAR) implemented across all `CU01–CU32`. |
-| Testing & Quality Gate | **842 JUnit 6 tests** passing (`0` failures); **95.66%** line / **91.18%** branch coverage (`>= 80%` / `>= 75%` JaCoCo, `0` Checkstyle violations, `0` SpotBugs bugs, ArchUnit + optional PITest + aggregated Javadoc/JXR site). |
+| Implementation & Launcher | `common-contracts`, `server`, `client`, and `app` (`RadiodiagnosticsDesktopApp`, Demo Role Switcher, shaded JAR `radiodiagnostics-1.0.0.jar`) implemented across all `CU01–CU32`. |
+| Testing & Quality Gate | **843 JUnit 6 tests** passing (`0` failures); **95.69%** line / **91.27%** branch coverage (`>= 80%` / `>= 75%` JaCoCo, `0` Checkstyle violations, `0` SpotBugs bugs, ArchUnit + optional PITest + aggregated Javadoc/JXR site). |
 | Delivery 2 (Testing Part) | All 3 Maven repos (`develop` & `hotfix`) and all 3 Theory PDFs **completed & verified** (`84`, `120`, and `31` tests; `96.88%–100%` line coverage). |
 
 ## Testing Part

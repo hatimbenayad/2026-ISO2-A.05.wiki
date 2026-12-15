@@ -39,7 +39,7 @@ We discussed how to share the analysis of the nine use cases of the Physician,
 the design diagrams and the tests between the six members.
 
 - Status: Resolved.
-- Answer / conclusion: The communication diagrams are split three by three: Mina (CU10–CU12), Balota (CU13–CU15) and Ayça (CU16–CU18). Hatim and Felipe make the client and server design class diagrams, and Hatim and Berke prepare the black-box test suites.
+- Answer / conclusion: The communication diagrams are split three by three: Mina (CU10–CU12), Balota (CU13–CU15) and Ayça (CU16–CU18). Berke and Felipe make the client and server design class diagrams, and Hatim and Berke prepare the black-box test suites.
 - Related issues: https://github.com/hatimbenayad/2026-ISO2-A.05/issues/71, https://github.com/hatimbenayad/2026-ISO2-A.05/issues/72, https://github.com/hatimbenayad/2026-ISO2-A.05/issues/74, https://github.com/hatimbenayad/2026-ISO2-A.05/issues/75
 
 ## 5. Decisions made
@@ -55,7 +55,7 @@ the design diagrams and the tests between the six members.
 | Communication diagrams of CU10, CU11 and CU12 | Mina | Friday 20/11/2026 | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/63, https://github.com/hatimbenayad/2026-ISO2-A.05/issues/64, https://github.com/hatimbenayad/2026-ISO2-A.05/issues/65 |
 | Communication diagrams of CU13, CU14 and CU15 | Balota | Friday 20/11/2026 | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/77, https://github.com/hatimbenayad/2026-ISO2-A.05/issues/66, https://github.com/hatimbenayad/2026-ISO2-A.05/issues/67 |
 | Communication diagrams of CU16, CU17 and CU18 | Ayça | Friday 20/11/2026 | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/68, https://github.com/hatimbenayad/2026-ISO2-A.05/issues/69, https://github.com/hatimbenayad/2026-ISO2-A.05/issues/78 |
-| Client component design class diagram | Hatim | Friday 20/11/2026 | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/71 |
+| Client component design class diagram | Berke | Friday 20/11/2026 | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/71 |
 | Server component design class diagram | Felipe | Friday 20/11/2026 | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/72 |
 | Black-box test suite for the examination order lifecycle | Hatim | Friday 20/11/2026 | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/74 |
 | Black-box test suite for PACS images and diagnostic reports | Berke | Friday 20/11/2026 | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/75 |

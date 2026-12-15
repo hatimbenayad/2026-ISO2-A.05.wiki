@@ -68,9 +68,9 @@ Discuss the client/server side use case diagrams.
 | General server use-case diagram: check E01–E04, list the server use cases linked to their RFs, draw the diagram and upload the editable file and a readable export to GitHub, linked from the wiki | Berke | Monday 26/10/2026 | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/17 |
 | Collect everyone's availability, draft the constraints/assumptions table and propose use-case priorities, dependencies and UP phase/iteration assignments | Balota | Monday 26/10/2026 | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/18 |
 | Review client portions: Mina ↔ Felipe, Hatim ↔ Ayça | Mina, Felipe, Hatim, Ayça | Monday 26/10/2026 | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/12 |
-| Check client/server consistency | Berke and Hatim | Monday 26/10/2026 | To be added |
-| Review Balota's planning draft | Whole team | Monday 26/10/2026 | To be added |
-| Approve the final diagrams and the initial iteration allocation, and update issues and wiki links | Everyone | Monday 26/10/2026 | To be added |
+| Check client/server consistency | Berke and Hatim | Monday 26/10/2026 | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/12, https://github.com/hatimbenayad/2026-ISO2-A.05/issues/29 |
+| Review Balota's planning draft | Whole team | Monday 26/10/2026 | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/18, https://github.com/hatimbenayad/2026-ISO2-A.05/issues/31 |
+| Approve the final diagrams and the initial iteration allocation, and update issues and wiki links | Everyone | Monday 26/10/2026 | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/12, https://github.com/hatimbenayad/2026-ISO2-A.05/issues/24 |
 
 ## 7. Pending matters
 - Create the GitHub issues for each task and add the links here.
