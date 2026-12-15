@@ -154,7 +154,7 @@ Git expert, planning analyst and backend developer. In Inception/Elaboration I d
 | Team Availability | Authored §3 Team Availability table (66 h/week aggregate, exam & travel blackout dates) | [Planification Wiki §3](https://github.com/hatimbenayad/2026-ISO2-A.05/wiki/Planification) |
 | Constraints Formulation | Co-authored constraints C01–C18 on GitHub Wiki and project plan | [Issue #18](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/18), [Issue #31](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/31) |
 | Risk Management | Formulated §12 Risk Matrix identifying risks R01–R05 with concrete mitigations | [Planification Wiki §12](https://github.com/hatimbenayad/2026-ISO2-A.05/wiki/Planification) |
-| Assumptions & Deliverable 1 | Reviewed assumptions A01–A09 and audited RADIT calculations for Santa Tecla zero-hour compliance (D-016) | [Planification Wiki §2](https://github.com/hatimbenayad/2026-ISO2-A.05/wiki/Planification), submitted on Moodle 13/11/2026 |
+| Assumptions & Deliverable 1 | Reviewed assumptions A01–A09 and audited RADIT calculations for Santa Tecla academic-break alignment (`30/10–06/11`, `D-016`) | [Planification Wiki §2](https://github.com/hatimbenayad/2026-ISO2-A.05/wiki/Planification), submitted on Moodle 13/11/2026 |
 | It2 — Orders backend (`CU10–CU12`, `CU16`) | `InMemoryOrderRepository` (no delete, D-015) and `ExaminationOrderService` (prescribe, modify, cancel, record procedure execution) with unit tests | [Issue #82](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/82), [PR #107](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/107), [PR #111](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/111) |
 | It2 — Analysis | Drafted BCE communication diagrams for `CU16` and `CU17` | commits `9e3bd3f`, `4b92ead` |
 | It3 Stage 1 — Analysis (`CU01–CU04`) | BCE communication diagrams for the Patient Portal core | `docs/diagrams/analysis/CU01–CU04-communication.vpp/.png` (#129–#132) |
@@ -279,7 +279,7 @@ Maven expert. I analyzed the Physician functional requirements (`RF10–RF18`) a
 | Inception Scope & Models (`v0.0.1`) | 08/11/2026 | 08/11/2026 | None — completed on schedule | Work divided concurrently by actor (D-001) |
 | Elaboration Baseline & Mocks (`v0.1.0`) | 13/11/2026 | 13/11/2026 | None — Deliverable 1 submitted | Synchronized PR #52 with report delivery |
 | Construction I Scope (`v0.2.0`) | 22/11/2026 | 24/11/2026 (Released) | Midterm exams (Nov 18–21) & travel | Scoped It2 to 60h, deferring non-core UCs to It3 (D-016) |
-| Santa Tecla Holiday Break | 23–27/11/2026 | 27/11/2026 (Completed) | University holiday | Strictly 0 billable hours budgeted to prevent burnout |
+| Santa Tecla Holiday Break | 30/10–06/11/2026 | 06/11/2026 (Completed) | University holiday | No in-person lab session; remote async `It0/It1` prep logged in Excel (`D-016`) |
 | Construction II Scope (`v0.3.0`) | 08/12/2026 | 11/12/2026 (Released) | Expanded to cover all 32 UCs (`CU01–CU32`) in 3 stages | Merged all Domain/UI/Testing PRs, `It3` design & `v0.3.0` release ([PR #215](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/215)) |
 | Final QA & Evaluation (`v1.0.0`) | 15/12/2026 | **Released (`14/12/2026`, `d7646f4`)** | Consolidated Transition & pre-submission audit | Merged `-Pquality` (`#225`), `app/` launcher (`#226`), Javadoc/JXR site & `TESTING_PLAN.md` (`#227`), `README`/Excel (`#222`), Decisions `D-028..D-032` (`#224`, `#237`, `#240`), Wiki (`#219`, `#228`), Delivery 2 `P1–P3`, and tagged `v1.0.0` (`#238`–`#239`). |
 

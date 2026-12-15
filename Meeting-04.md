@@ -49,7 +49,7 @@ which ends with Theoretical Assignment 1 on 13/11/2026.
 - Hatim will do the final review and merge of the general client diagram (https://github.com/hatimbenayad/2026-ISO2-A.05/issues/35).
 - Balota and Berke will split the remaining sections of the Planification page (https://github.com/hatimbenayad/2026-ISO2-A.05/issues/38).
 - Wiki pages will be edited directly, without PRs. Changes to the repository still go through reviewed PRs (https://github.com/hatimbenayad/2026-ISO2-A.05/issues/38).
-- The release calendar will follow the course dates: Theoretical Assignment 1 on 13/11, no work during Santa Tecla week (23–27/11) and the final lab deliverable on 15/12 (https://github.com/hatimbenayad/2026-ISO2-A.05/issues/40).
+- The release calendar will follow the course dates: Theoretical Assignment 1 on 13/11, no in-person lab session during Santa Tecla week (30/10–06/11, remote asynchronous work continued) and the final lab deliverable on 15/12 (https://github.com/hatimbenayad/2026-ISO2-A.05/issues/40).
 - The Elaboration iteration will start with the Maven multi-module structure, the domain entities and the mock adapters for the external systems (https://github.com/hatimbenayad/2026-ISO2-A.05/issues/41, https://github.com/hatimbenayad/2026-ISO2-A.05/issues/44).
 - Felipe will write and publish the minutes of the meetings on the wiki, and Hatim will review them (https://github.com/hatimbenayad/2026-ISO2-A.05/issues/47).
 
