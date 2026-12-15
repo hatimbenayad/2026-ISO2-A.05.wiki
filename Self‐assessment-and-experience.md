@@ -145,8 +145,10 @@ Git expert, UI lead, and integration engineer. Across `It0–It4` and Delivery 2
 
 ## 4. Beyza Nur Balota — Git expert
 
+## 4. Beyza Nur Balota — Git expert
+
 ### 4.1 Role and responsibilities
-Git expert, data modeling, and planning analyst. I was responsible for drafting the team constraints, authoring the full Team Availability and capacity model (calculating the 66 person-hours/week capacity and blackout dates), defining the project Risk Matrix, and validating the Unified Process phase allocations for Theoretical Assignment 1.
+Git expert, planning analyst and backend developer. In Inception/Elaboration I drafted the team constraints, the Team Availability and capacity model (66 person-hours/week, blackout dates) and the project Risk Matrix for Theoretical Assignment 1. In Construction I and II I owned the examination order backend (`CU10–CU12`, `CU16`) and the complete patient self-service stack (`CU01–CU04`) from analysis diagrams to server, Swing views and black-box tests. In Delivery 2 I worked in Pair 3 (with Berke) on P3 code, the P2 theory report and the P1 JUnit suite.
 
 ### 4.2 Contributions (with evidence)
 | Area | What I did | Evidence |
@@ -154,32 +156,40 @@ Git expert, data modeling, and planning analyst. I was responsible for drafting 
 | Team Availability | Authored §3 Team Availability table (66 h/week aggregate, exam & travel blackout dates) | [Planification Wiki §3](https://github.com/hatimbenayad/2026-ISO2-A.05/wiki/Planification) |
 | Constraints Formulation | Co-authored constraints C01–C18 on GitHub Wiki and project plan | [Issue #18](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/18), [Issue #31](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/31) |
 | Risk Management | Formulated §12 Risk Matrix identifying risks R01–R05 with concrete mitigations | [Planification Wiki §12](https://github.com/hatimbenayad/2026-ISO2-A.05/wiki/Planification) |
-| Assumptions Validation | Reviewed and confirmed assumptions A01–A09 (tooling costs, human rates, licensing) | [DECISIONS.md](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/DECISIONS.md), [Planification Wiki §2](https://github.com/hatimbenayad/2026-ISO2-A.05/wiki/Planification) |
-| Deliverable 1 Audit | Audited RADIT calculations to ensure Santa Tecla zero-hour compliance (D-016) | Submitted on Moodle 13/11/2026 |
-| Construction I & II (`CU01–CU04`, `CU10–CU12`) | Delivered order management services/tests and complete patient self-service & own-care RBAC stack (`AppointmentService`, Swing views, EP/BVA suite) | [PR #182](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/182), [PR #183](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/183), [PR #184](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/184), `docs/testing/it3-patient-appointment-test-design.md` |
-| Delivery 2 (`P1`, `P2`, `P3`) | Co-authored `Testing-P3` `develop` code, `P2` Theory PDF, and `P1` JUnit `hotfix` (`84` tests) | [`Testing-P1`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P1), [`Testing-P2`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P2), [`Testing-P3`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P3) |
+| Assumptions & Deliverable 1 | Reviewed assumptions A01–A09 and audited RADIT calculations for Santa Tecla zero-hour compliance (D-016) | [Planification Wiki §2](https://github.com/hatimbenayad/2026-ISO2-A.05/wiki/Planification), submitted on Moodle 13/11/2026 |
+| It2 — Orders backend (`CU10–CU12`, `CU16`) | `InMemoryOrderRepository` (no delete, D-015) and `ExaminationOrderService` (prescribe, modify, cancel, record procedure execution) with unit tests | [Issue #82](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/82), [PR #107](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/107), [PR #111](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/111) |
+| It2 — Analysis | Drafted BCE communication diagrams for `CU16` and `CU17` | commits `9e3bd3f`, `4b92ead` |
+| It3 Stage 1 — Analysis (`CU01–CU04`) | BCE communication diagrams for the Patient Portal core | `docs/diagrams/analysis/CU01–CU04-communication.vpp/.png` (#129–#132) |
+| It3 Stage 2 — Patient self-service (`CU01–CU04`) | `AppointmentService` with own-care RBAC (D-018) and soft cancel (D-015), reschedule requests routed to Admissions, `PatientAppointmentView` Swing views, EP/BVA design + `PatientAppointmentBlackBoxTest` (36 test methods) | [PR #182](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/182), [PR #183](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/183), [PR #184](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/184), `docs/testing/it3-patient-appointment-test-design.md` |
+| AI accounting | Logged my AI sessions (D-024) | [`AI_TOKEN_LOG.md`](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/docs/management/AI_TOKEN_LOG.md) |
+| Delivery 2 — P3 code (`develop`) | `SensorReading` entity with sensor validations and `IrrigationMode` enum | [`Testing-P3` PR #4](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P3/pull/4) |
+| Delivery 2 — P2 Theory PDF | Co-authored the TW.02.01 report (Q1–Q10, real Microsoft PICT run, mutation analysis: 53/53 killable mutants) and the PICT model | [`ISO2-2026-GrupoA05-Testing-P2.pdf`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P2/blob/hotfix/docs/ISO2-2026-GrupoA05-Testing-P2.pdf) |
+| Delivery 2 — P1 JUnit (`hotfix`) | `ParkingCalculatorTest` (54 of the 84 tests: BVA, each-choice/pairwise, DC/MC-DC, error guessing) | [`Testing-P1` hotfix](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P1/tree/hotfix), commit `69f2f02` |
 
 ### 4.3 What went well
 - Establishing individual availability limits early prevented the team from over-committing during heavy midterm exam weeks (Nov 18–21).
-- The risk mitigation strategy for AI interface drift provided clear guidelines for our peer review checklist.
+- Writing the EP/BVA table for `CU01–CU04` before the JUnit suite made the own-care rule (D-018) concrete: every "another patient's appointment" class became a negative test.
+- Using a fixed `Clock` in `AppointmentService` made time-dependent rules (reschedule only to a future time) fully deterministic in tests.
+- In Delivery 2, running the real PICT tool instead of building the pairwise table by hand gave us a verifiable, reproducible test set for P2.
 
 ### 4.4 What went wrong or was difficult
-- Distinguishing between calendar days and working days required recalculating iteration capacity to ensure iteration deadlines remained mathematically feasible.
-- Synchronizing changes between Markdown draft files and the live GitHub Wiki required careful manual tracking.
+- I was late with my first planning task (Meeting 3); the split of the Planification page agreed in Meeting 4 made my part clearer and I delivered it.
+- Physician inheritance (D-018) was harder than expected: a physician may consult their own appointments (`CU01`) but not confirm, reschedule or cancel (`CU02–CU04`), which needed two different role checks.
+- Swing tests failed on my Mac until I ran them headless (`-Djava.awt.headless=true`).
+- Some of my early commits were made under an old Git name, which I fixed in my local Git configuration.
 
 ### 4.5 What I learned
-- **Software configuration management:** How documentation artifacts (Wiki, Markdown) must be governed with the same rigor as source code.
-- **Unified Process / planning:** The mathematical relationship between team velocity, availability constraints, and iteration scope.
-- **Working with AI agents under human control:** AI models tend to produce over-optimistic project schedules; human validation is essential to enforce realistic constraints.
-- **Teamwork and coordination:** The importance of transparent communication regarding academic deadlines and exam conflicts.
+- **Software configuration management:** Documentation (Wiki, Markdown) must be governed like code, and small PRs with one issue each are much easier to review than large ones.
+- **Unified Process / planning:** The relationship between team velocity, availability constraints and iteration scope, and how analysis diagrams in one stage drive the code of the next.
+- **Testing:** How EP/BVA, pairwise and MC/DC complement each other, and that mutation analysis shows which suite really detects faults.
+- **Working with AI agents under human control:** AI speeds up boilerplate and test scaffolding, but the role rules, boundaries and expected results must come from a human-designed specification and be reviewed.
 
 ### 4.6 What I would do differently
-- Create a visual Gantt chart earlier in Inception to help team members visualize individual capacity deductions.
+- Start my planning tasks immediately after they are assigned instead of waiting for the whole team's input.
+- Write the black-box test design for my use cases already in It2, not only in It3.
 
 ### 4.7 Self-grade of my contribution
-**8.5 / 10** — Authored team availability and risks, implemented `It2` order services (`CU10–CU12`) & `It3` patient appointment self-service with own-care RBAC (`CU01–CU04`), and co-delivered Delivery 2 (`P3`/`P2`/`P1`).
-
----
+**9.0 / 10** — Authored the team availability model and risk matrix, delivered the order backend (`CU10–CU12`, `CU16`) and the full patient self-service stack (`CU01–CU04`) with black-box tests, and contributed in all three Delivery 2 repositories.
 
 ## 5. Mina Özdoğan — Maven expert
 
