@@ -72,8 +72,6 @@ Transition asks for an executable desktop application wired to the real server s
 | Runnable desktop application, end-to-end tests and User Manual | Hatim | 13/12/2026 | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/226 |
 | Aggregated Javadoc/JXR site and Testing Plan | Hatim | 13/12/2026 | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/227 |
 | Wiki Testing Part and Transition pages | Hatim | 14/12/2026 | #219, #228 |
-| Final review of the analysis diagrams of each member's own use cases | All members | 14/12/2026 | — |
-| Final pass over the minutes and the Wiki Decisions page | Felipe | 14/12/2026 | — |
 | Delivery 2: JUnit tests on the `hotfix` branches | All pairs | 12/12/2026 | #89, #90, #91 |
 | Release `v1.0.0` | Hatim | 15/12/2026 | https://github.com/hatimbenayad/2026-ISO2-A.05/issues/220 |
 
