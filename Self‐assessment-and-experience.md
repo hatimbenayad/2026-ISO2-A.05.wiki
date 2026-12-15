@@ -229,41 +229,47 @@ Maven expert, analysis, and architecture lead. I analyzed the Patient actor func
 
 ---
 
-## 6. Ayça Görgülü — Maven expert
+## 6. Ayça Görgülü - Maven expert
 
 ### 6.1 Role and responsibilities
-Maven expert, requirements, and testing lead. I was responsible for analyzing the Physician functional requirements (`RF10–RF18`), authoring the Physician client use case diagram, decoupling external system boundaries (removing RIS/PACS from the client tier), writing the official justification table resolving Issue #28, and defining JUnit 6 test case design standards.
+Maven expert. I analyzed the Physician functional requirements (`RF10–RF18`) and authored the Physician client use case diagram, modeled the BCE communication diagrams of `CU14`, `CU15` and `CU17`, implemented the diagnostic report service (`CU14`) and the billing and tariffs stack (`CU24–CU26`: server service, black-box test suite and Swing views), and kept diagram files consistent in the repository. In Delivery 2 I worked in Pair 2 with Mina Özdoğan: the `Testing-P2` evaluator and CLI (Step 1), the `Testing-P1` test design PDF (Step 2) and the `Testing-P3` JUnit suites on `hotfix` (Step 3).
 
 ### 6.2 Contributions (with evidence)
 | Area | What I did | Evidence |
 |---|---|---|
-| Physician Use Cases | Analyzed RF10–RF18 and authored Physician client use case diagram | [PR #21](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/21), [Issue #8](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/8), `docs/diagrams/use-cases/client/Physician/` |
-| Architectural Refactoring | Removed external RIS/PACS actor from client interface to enforce server boundary | commit `a8be6f2`, [PR #21](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/21) |
-| Inheritance Justification | Authored the comprehensive Physician–Patient inheritance justification table | [Issue #28](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/28) |
-| Test Case Design Standards | Formulated test partition strategies based on Lab S.04.01 (BVA & Equivalence) | `docs/testing/`, [DECISIONS.md](https://github.com/hatimbenayad/2026-ISO2-A.05/blob/develop/DECISIONS.md) |
-| Quality Assurance Review | Reviewed and approved master client assembly and generalization integration | [PR #51](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/51), [PR #54](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/54) |
-| Construction I & II (`CU14–CU17`, `CU24–CU26`) | Implemented `DiagnosticReportService`, `BillingService`, tariffs/invoicing Swing views, black-box EP/BVA suite & `CU17`/`CU14` diagram fixes | [PR #198](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/198), [PR #202](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/202), [PR #203](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/203), [PR #210](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/210), [PR #214](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/214) |
-| Delivery 2 (`P1`, `P2`, `P3`) | Co-authored `Testing-P2` `develop` code, `P1` Theory PDF, and `P3` JUnit `hotfix` (`31` tests) | [`Testing-P1`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P1), [`Testing-P2`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P2), [`Testing-P3`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P3) |
+| Physician use cases | Analyzed RF10–RF18 and authored the Physician client use case diagram; removed RIS/PACS from the client diagram (it belongs to the server diagram) | [PR #21](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/21), [Issue #8](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/8), commit `a8be6f2` |
+| Physician–Patient applicability | Wrote the CU01–CU09 applicability table for the Physician, used for the generalization scope in D-007/D-018 | [Issue #28](https://github.com/hatimbenayad/2026-ISO2-A.05/issues/28) |
+| Analysis (BCE communication diagrams) | `CU14` Manage diagnostic report, `CU15` View medical images, and the redrawn `CU17` Document incident (the old file contained CU16 because #68/#69 had swapped titles) | [PR #105](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/105), [PR #106](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/106), [PR #214](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/214) |
+| Diagram maintenance | Renamed `CU14-communication.vpp`, removed the duplicate `Physician/Physician/` folder, fixed the CU32 and actor labels of the SysAdmin diagram | [PR #210](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/210), [PR #235](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/235) |
+| Construction I (`CU14`) | `DiagnosticReportService` (reports and clinical incidents) with its unit tests | [PR #109](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/109) (Issue #84) |
+| Construction II (`CU24–CU26`) | Server `BillingService`, black-box EP/BVA test design and JUnit suite, client billing Swing views | [PR #198](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/198), [PR #202](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/202), [PR #203](https://github.com/hatimbenayad/2026-ISO2-A.05/pull/203), `docs/testing/it3-billing-tariffs-test-design.md` |
+| Delivery 2 · Step 1 (`Testing-P2`) | `ScholarshipEvaluator` (priority-ordered rules) and the decoupled `ScholarshipCLI` | [`Testing-P2`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P2) commits `1127806`, `163bd82` |
+| Delivery 2 · Step 2 (`Testing-P1`) | Test design PDF with Mina: assumptions justified from Pair 1's issues, technique per test value, pairwise suite built with the class algorithm (AETG, 37 cases, minimum size) and checked with PICT, MC/DC on boundary values, and a mutation analysis of 18 mutants executed against the code | [`ISO2-2026-GrupoA05-Testing-P1.pdf`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P1/blob/hotfix/docs/ISO2-2026-GrupoA05-Testing-P1.pdf) |
+| Delivery 2 · Step 3 (`Testing-P3`) | `SensorReadingTest` (EQ01–EQ02, EQ04–EQ09) and `GreenhouseCLITest` (CL1–CL5 and the end-of-input defect); with Mina's suite, 31 tests and JaCoCo ≥ 80% on `hotfix` | [`Testing-P3`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P3) commits `91f1ff3`, `a00a9ea` |
+| Maven | Ran `mvn verify` with the JaCoCo gate before every push; added the Maven `target/` folder to `.gitignore` in `Testing-P3` | `Testing-P3` commit `5657cc1` |
 
 ### 6.3 What went well
-- The inheritance justification table provided definitive evidence for why physicians specialize patients, saving the project from maintaining 9 duplicate use cases.
-- Removing RIS/PACS from the client diagram enforced clean architectural layering early in Inception.
+- Drawing the BCE communication diagrams before coding made the `CU14` service straightforward: the control's checks and the entities were already decided.
+- Designing the billing black-box cases (EP/BVA) before writing the JUnit suite meant every test had a clear reason and an expected value.
+- In the P1 test design, executing every test case and every mutant against the real code caught wrong claims early and turned the coverage discussion into measured results.
 
 ### 6.4 What went wrong or was difficult
-- Reviewing clinical workflows to confirm that physicians only inherit patient rights for their *own* medical appointments required careful reading of the SESCAM specification.
-- Travel constraints during early November required strictly asynchronous coordination.
+- Some issue specifications were wrong (`#68`/`#69` had swapped titles), so the `CU17` diagram had to be redrawn late.
+- Commit author configuration: some commits were first made with the wrong email or account and had to be corrected.
+- Visual Paradigm `.vpp` files are binary, so small label fixes always meant re-exporting the image and checking that nothing else changed.
 
 ### 6.5 What I learned
-- **Software configuration management:** How branch naming conventions (`feature/name`) streamline automated PR tracking.
-- **Unified Process / planning:** How black-box test design (Equivalence Partitioning and Boundary Value Analysis) must precede implementation.
-- **Working with AI agents under human control:** AI can rapidly generate test boilerplate, but humans must establish the input partition boundaries and expected outcomes.
-- **Teamwork and coordination:** Effective use of GitHub issue comments to resolve architectural debates with formal evidence.
+- **Software configuration management:** Git Flow in practice (`feature/`, `docs/`, `hotfix` branches, PRs into `develop`, keeping branches after merge), cross-repository issue references, and rewriting my own unpublished-by-others commits safely with `--force-with-lease`.
+- **Unified Process / planning:** how analysis (BCE diagrams) feeds design and code in the next iteration, and how wrong specifications propagate if they are not reviewed.
+- **Testing:** equivalence classes, boundary values, pairwise with the AETG algorithm, MC/DC, and mutation testing as a way to judge whether coverage actually finds faults.
+- **Working with AI agents under human control:** AI speeds up boilerplate and checks, but the test values, assumptions and expected results must be decided and verified by us.
 
 ### 6.6 What I would do differently
-- Author black-box test matrices simultaneously with use case specification tables to accelerate the testing phase.
+- Review the issue specifications against the use case catalogue before starting a diagram.
+- Configure Git (name and university email) once at the start, globally, to avoid author problems.
 
 ### 6.7 Self-grade of my contribution
-**9.0 / 10** — Authored the physician use case model, resolved `#28` inheritance bounds, delivered diagnostic reporting & Billing/Tariffs (`CU14–CU17`, `CU24–CU26`), fixed `CU14`/`CU17`/`CU30` diagrams, and co-delivered Delivery 2 (`P2`/`P1`/`P3`).
+**9.0 / 10** — Physician requirements and use case model, the `CU14`, `CU15` and `CU17` communication diagrams, the `CU14` and `CU24–CU26` implementation and tests, and Pair 2's work in all three steps of Delivery 2.
 
 ---
 
